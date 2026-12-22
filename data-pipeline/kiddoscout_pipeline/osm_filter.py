@@ -65,6 +65,8 @@ CATEGORY_ZH = {
     "trail": "步道",
 }
 INDOOR = {"library", "museum", "aquarium", "indoorPlay"}
+# Mapped as an attraction, pool or playground, but the name says it is under a roof.
+INDOOR_NAMES = re.compile(r"\bindoor\b|\burban air\b|\bplay gym\b|\btrampoline\b", re.I)
 
 
 # ------------------------------------------------------------------ tags → category
@@ -511,6 +513,8 @@ def make_place(el: Dict[str, Any], cat: str, lat: float, lon: float, city: Dict[
     if cat in ("waterPark", "pool") and tags.get("indoor") == "yes":
         setting = "indoor"
     if cat == "attraction" and re.search(r"cave|cavern", name_en, re.I):
+        setting = "indoor"
+    if INDOOR_NAMES.search(name_en):
         setting = "indoor"
     place: Dict[str, Any] = {
         "id": f"osm-{el['type']}-{el['id']}",

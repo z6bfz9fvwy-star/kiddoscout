@@ -74,3 +74,12 @@ class DailyHoursTests(unittest.TestCase):
     def test_stated_months(self):
         self.assertEqual(nz.stated_months("for children 0–36 months and caregivers"), (0, 36))
         self.assertIsNone(nz.stated_months("ages 3-5"))
+
+
+class IndoorNameTests(unittest.TestCase):
+    def test_names(self):
+        from kiddoscout_pipeline.osm_filter import INDOOR_NAMES as rx
+        for n in ("Urban Air Adventure Park", "Indoor Swimming Pool", "Little Land Play Gym of Leander"):
+            self.assertTrue(rx.search(n), n)
+        for n in ("Zilker Metropolitan Park", "Jungle Gym Park"):
+            self.assertFalse(rx.search(n), n)
