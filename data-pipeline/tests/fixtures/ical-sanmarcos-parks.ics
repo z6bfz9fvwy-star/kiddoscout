@@ -1,0 +1,2223 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17961
+DTEND;TZID=America/Chicago:20270426T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270426T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17961
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17960
+DTEND;TZID=America/Chicago:20270419T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270419T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17960
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17959
+DTEND;TZID=America/Chicago:20270412T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270412T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17959
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, April 7 and 21. \n https://www.s
+ anmarcostx.gov/calendar.aspx?EID=17998
+DTEND;TZID=America/Chicago:20270407T130000
+DTSTAMP;TZID=America/Chicago:20261211T135502
+DTSTART;TZID=America/Chicago:20270407T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T135502
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17998
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17958
+DTEND;TZID=America/Chicago:20270405T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270405T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17958
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:What is a fun\, new trivia based program offered at the San Mar
+ cos Activity Center to those 60 and above? If you answered Super Senior 
+ “Jeopardy\,” you would be correct.  This group social will include pla
+ ying a "Jeopardy like" trivia game from JeopardyLabs.com. Super Senior "J
+ eopardy" is will now be held every month! It will take place at 1:00 PM on
+  Wednesday\, March 31\, 2027. Participants take turns choosing category an
+ d amount of the question. Each participant can answer each question. Point
+ s will be awarded for correct questions and deducted for incorrect answers
+ .  Points are not awarded or deducted for unanswered questions. Registrati
+ on is not  required. For more information\, visit www.sanmarcostx.gov/gopa
+ rks and look for Super Senior Jeopardy under the Active Older Adults tab o
+ r call 512-555-0100.  Super Senior Jeopardy and JeopardyLabs.com is not 
+ affiliated with Jeopardy!® or Sony Pictures Digital Inc. Jeopardy!® is a
+  registered trademark of Sony Pictures.  \n \n https://www.sanmarcostx.gov
+ /calendar.aspx?EID=17944
+DTEND;TZID=America/Chicago:20270331T150000
+DTSTAMP;TZID=America/Chicago:20261211T130132
+DTSTART;TZID=America/Chicago:20270331T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130132
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Super Senior Jeopardy
+UID:17944
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Whether you’re a seasoned player or new to this sport\,  join
+  us once a month for 60+ Indoor Cornhole at the San Marcos Activity Center
+ . Cornhole is similar to horseshoes except you use wooden boxes called cor
+ nhole platforms and corn bags\, instead of horseshoes and stakes. Contesta
+ nts take turns pitching their bags at the platform until a contestant reac
+ hes the score of 21 points. A bag in the hole scores 3 points\, while one 
+ on the platform scores 1 point. Benefits of playing Cornhole include incre
+ ased mobility and leg strength\, depth perception and vision\, and balance
+  and hip mobility.  Registration is not required. For information\, visit 
+ sanmarcostx.gov/goparks or call 512-555-0100. Cornhole will be held at 1:0
+ 0 PM on Tuesday\,  March 30. https://www.sanmarcostx.gov/calendar.aspx?EID
+ =17943
+DTEND;TZID=America/Chicago:20270330T150000
+DTSTAMP;TZID=America/Chicago:20261211T125958
+DTSTART;TZID=America/Chicago:20270330T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T125958
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Indoor Cornhole 
+UID:17943
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17957
+DTEND;TZID=America/Chicago:20270329T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270329T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17957
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17956
+DTEND;TZID=America/Chicago:20270322T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270322T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17956
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for our lunch program\, SMASH Sack Lunch Social and Bin
+ go!  Each meeting\, participants will need to bring their own sack lunch t
+ o eat while socializing with friends before we play Bingo.  The Sack Lunch
+  Social will begin at 12:30 PM and Bingo will begin at 1:00 PM. Water and 
+ tea will be provided as well as bingo prizes and other goodies. Location: 
+ San Marcos Activity Center from 12:30-2 PM.  FREE!  For more information\,
+  call 393-8400.  The next Sack Lunch Social and Bingo is Thursday\, March 
+  18. https://www.sanmarcostx.gov/calendar.aspx?EID=17942
+DTEND;TZID=America/Chicago:20270318T140000
+DTSTAMP;TZID=America/Chicago:20261211T124509
+DTSTART;TZID=America/Chicago:20270318T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T124509
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ SMASH Sack Lunch Social & Bingo 
+UID:17942
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, March 3 and 17. \n https://www.s
+ anmarcostx.gov/calendar.aspx?EID=17936
+DTEND;TZID=America/Chicago:20270317T130000
+DTSTAMP;TZID=America/Chicago:20261211T121545
+DTSTART;TZID=America/Chicago:20270317T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T121545
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17936
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ready for a fun-filled morning? Join us for Domino Bingo on Tue
+ sday\, March 16 at 11:00 AM at the San Marcos Activity Center! This free e
+ vent for ages 60 and above\, sponsored by PAM Health\, offers a twist on a
+  classic game. Participants will be seated 4 to a table and will draw 7 do
+ minoes each. The caller will pick a domino from their set and announce it.
+  If one of your dominoes is called\, you place it in the center of your ta
+ ble. The first person to have all their dominoes in the center of the tabl
+ e wins! Come test your luck and enjoy some friendly competition—you migh
+ t just walk away with a prize! We can't wait to see you there. https://www
+ .sanmarcostx.gov/calendar.aspx?EID=17941
+DTEND;TZID=America/Chicago:20270316T123000
+DTSTAMP;TZID=America/Chicago:20261211T123857
+DTSTART;TZID=America/Chicago:20270316T110000
+LAST-MODIFIED;TZID=America/Chicago:20261211T123857
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Domino Bingo
+UID:17941
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17955
+DTEND;TZID=America/Chicago:20270315T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270315T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17955
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us every month for a SMASH Social Club\, Bowling Social\, 
+ now on a Thursday.  The City of San Marcos Parks and Recreation and Sunset
+  Bowling Lanes are hosting a Bowling Social each month.  These bowling eve
+ nts are for ages 60 and above and will be held from 2-4 PM at Sunset Bowli
+ ng Lanes\, 1304 HWY 123\, San Marcos\, TX.  The fee for this event is $6.0
+ 0/ person and includes shoe rental and 2 games of bowling.  We do ask that
+  you RSVP to contact@example.org \, call 512-555-0100 or register for
+  this event by visiting www.sanmarcostx.gov/activesmtx and clicking on act
+ ivities\, so we can get a head count to reserve enough lanes.  The $6.00 c
+ ost will be paid to Sunset Bowling on the day of the event. For more infor
+ mation call 393-8400.  Bring a friend\, it will be a SMASH!  Next Social -
+  Thursday\, March 11! https://www.sanmarcostx.gov/calendar.aspx?EID=17940
+DTEND;TZID=America/Chicago:20270311T160000
+DTSTAMP;TZID=America/Chicago:20261211T122914
+DTSTART;TZID=America/Chicago:20270311T140000
+LAST-MODIFIED;TZID=America/Chicago:20261211T122914
+LOCATION: - 1304 HWY 123  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:60+ S.M.A.S.H.  Bowling Social 
+UID:17940
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:60+ Trivia Time\, is a pub style trivia game at the San Marcos 
+ Activity Center!  Participants will answer multiple choice questions on va
+ riety of topics through Kahoot\, a web based\, trivia hosting platform.  A
+  mobile device\, such as a smart phone\, a tablet\, or laptop computer\, i
+ s required to play.  Each participant will use their device to select thei
+ r answers. Kahoot will keep track of individual scores. Points are awarded
+  for correct answers and additional points are awarded to players that ans
+ wer the questions the fastest. The topic for the first round will be chose
+ n by the host and additional topics will be chosen by the winner of the pr
+ evious round. Registration for Trivia Time is not required. You will not h
+ ave to download anything to your device. Play on any smart phone\, tablet 
+ or laptop\, via a web browser. Trivia Time will take place at 1:00 PM on W
+ ednesday\, March 10. \n https://www.sanmarcostx.gov/calendar.aspx?EID=1793
+ 9
+DTEND;TZID=America/Chicago:20270310T150000
+DTSTAMP;TZID=America/Chicago:20261211T122748
+DTSTART;TZID=America/Chicago:20270310T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T122748
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Trivia Time
+UID:17939
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17954
+DTEND;TZID=America/Chicago:20270308T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270308T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17954
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Step by Step Painting is now sponsored by Pegasus Landing of Sa
+ n Marcos! We would like to thank them for their support of this popular pr
+ ogram.  Participants will be guided step by step through the creation of a
+ n acrylic painting\, led by our skilled art instructor\, Roxana Tuff.  Thi
+ s is a free event and all supplies will be provided by Pegasus Landing of 
+ San Marcos and San Marcos Parks and Recreation.  Step by Step Painting wil
+ l take place at 10:00 AM on Thursday\, March 4\, 2027 at the Paul Laurence
+  Dunbar Center. Registration is required and is limited to 36. Register fo
+ r Step By Step Painting by visiting sanmarcostx.gov/goparks and searching 
+ under the Active Older Adults tab or by calling 512-555-0100.  This progra
+ m fills up fast and has people on a waitlist. If you register and are unab
+ le to come\, please withdraw so others may attend.   \n https://www.sanmar
+ costx.gov/calendar.aspx?EID=17938
+DTEND;TZID=America/Chicago:20270304T130000
+DTSTAMP;TZID=America/Chicago:20261211T122044
+DTSTART;TZID=America/Chicago:20270304T100000
+LAST-MODIFIED;TZID=America/Chicago:20261211T122044
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:60+ Step By Step Painting sponsored by Pegasus Landing San Marcos
+UID:17938
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Will you be the next one to shout “BINGO”? You’ll never k
+ now unless you join us for our monthly Bingo program. Each month\, we prov
+ ide Bingo with great prizes and light refreshments\, so join us for tons o
+ f fun\, B4 and after. Registration for Bingo is no longer required. Partic
+ ipants must agree that they have read and understand the City of San Marco
+ s Parks and Recreation Department Release and Waiver of Liability and will
+  have to sign the waiver when attending Bingo. Each person will be given 3
+  Bingo cards to play each game.  Bingo will take place at 2:00 PM at the S
+ an Marcos Activity Center. Upcoming Dates for Bingo: Wednesday\, March 3. 
+ https://www.sanmarcostx.gov/calendar.aspx?EID=17937
+DTEND;TZID=America/Chicago:20270303T150000
+DTSTAMP;TZID=America/Chicago:20261211T121919
+DTSTART;TZID=America/Chicago:20270303T140000
+LAST-MODIFIED;TZID=America/Chicago:20261211T121919
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Active Older Adult Bingo
+UID:17937
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, March 3 and 17. \n https://www.s
+ anmarcostx.gov/calendar.aspx?EID=17935
+DTEND;TZID=America/Chicago:20270303T130000
+DTSTAMP;TZID=America/Chicago:20261211T121447
+DTSTART;TZID=America/Chicago:20270303T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T121447
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17935
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for Exploring Our World - Past\, Present and Beyond wit
+ h Aging is Cool. Instructors from Aging Is Cool will present a new and fas
+ cinating topic every other month at the San Marcos Activity Center. Topics
+  will span history\, science\, nature\, and the unexplained\, offering som
+ ething interesting for everyone! These engaging presentations will bring t
+ he past to life\, uncover the wonders of our world and beyond\, and explor
+ e the fascinating people\, traditions\, discoveries\, and events that have
+  shaped our world. Join us every other month on a Tuesday afternoon from 3
+ :00–4:00 PM at the San Marcos Activity Center for an hour of learning\, 
+ discovery\, and fun! The next topic for our newest program\, Exploring Our
+  World - Past\, Present and Beyond with Aging Is Cool\, will be NASA.  It
+  will take place at 3:00 PM on Tuesday\, March 2\, 2027 at the San Marcos 
+ Activity Center.  Registration is not required. You do not need to be a m
+ ember of the Activity Center to participate.  https://www.sanmarcostx.gov
+ /calendar.aspx?EID=17934
+DTEND;TZID=America/Chicago:20270302T160000
+DTSTAMP;TZID=America/Chicago:20261211T115310
+DTSTART;TZID=America/Chicago:20270302T150000
+LAST-MODIFIED;TZID=America/Chicago:20261211T115310
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Exploring Our World - Past\, Present and Beyond with Aging is Cool
+UID:17934
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17953
+DTEND;TZID=America/Chicago:20270301T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270301T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17953
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:What is a fun\, new trivia based program offered at the San Mar
+ cos Activity Center to those 60 and above? If you answered Super Senior 
+ “Jeopardy\,” you would be correct.  This group social will include pla
+ ying a "Jeopardy like" trivia game from JeopardyLabs.com. Super Senior "J
+ eopardy" is will now be held every month! It will take place at 1:00 PM on
+  Wednesday\, February 24\, 2027. Participants take turns choosing category
+  and amount of the question. Each participant can answer each question. Po
+ ints will be awarded for correct questions and deducted for incorrect answ
+ ers.  Points are not awarded or deducted for unanswered questions. Registr
+ ation is not  required. For more information\, visit www.sanmarcostx.gov/g
+ oparks and look for Super Senior Jeopardy under the Active Older Adults ta
+ b or call 512-555-0100.  Super Senior Jeopardy and JeopardyLabs.com is n
+ ot affiliated with Jeopardy!® or Sony Pictures Digital Inc. Jeopardy!® i
+ s a registered trademark of Sony Pictures.  \n \n https://www.sanmarcostx.
+ gov/calendar.aspx?EID=17933
+DTEND;TZID=America/Chicago:20270224T150000
+DTSTAMP;TZID=America/Chicago:20261211T113306
+DTSTART;TZID=America/Chicago:20270224T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T113306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Super Senior Jeopardy
+UID:17933
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Whether you’re a seasoned player or new to this sport\,  join
+  us once a month for 60+ Indoor Cornhole at the San Marcos Activity Center
+ . Cornhole is similar to horseshoes except you use wooden boxes called cor
+ nhole platforms and corn bags\, instead of horseshoes and stakes. Contesta
+ nts take turns pitching their bags at the platform until a contestant reac
+ hes the score of 21 points. A bag in the hole scores 3 points\, while one 
+ on the platform scores 1 point. Benefits of playing Cornhole include incre
+ ased mobility and leg strength\, depth perception and vision\, and balance
+  and hip mobility.  Registration is not required. For information\, visit 
+ sanmarcostx.gov/goparks or call 512-555-0100. Cornhole will be held at 1:0
+ 0 PM on Tuesday\, February 23. https://www.sanmarcostx.gov/calendar.aspx?E
+ ID=17932
+DTEND;TZID=America/Chicago:20270223T150000
+DTSTAMP;TZID=America/Chicago:20261211T113130
+DTSTART;TZID=America/Chicago:20270223T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T113130
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Indoor Cornhole 
+UID:17932
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17952
+DTEND;TZID=America/Chicago:20270222T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270222T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17952
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17997
+DTEND;TZID=America/Chicago:20270222T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270222T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17997
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17996
+DTEND;TZID=America/Chicago:20270219T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270219T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17996
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us every month for a SMASH Social Club\, Bowling Social\, 
+ now on a Thursday.  The City of San Marcos Parks and Recreation and Sunset
+  Bowling Lanes are hosting a Bowling Social each month.  These bowling eve
+ nts are for ages 60 and above and will be held from 2-4 PM at Sunset Bowli
+ ng Lanes\, 1304 HWY 123\, San Marcos\, TX.  The fee for this event is $6.0
+ 0/ person and includes shoe rental and 2 games of bowling.  We do ask that
+  you RSVP to contact@example.org \, call 512-555-0100 or register for
+  this event by visiting www.sanmarcostx.gov/activesmtx and clicking on act
+ ivities\, so we can get a head count to reserve enough lanes.  The $6.00 c
+ ost will be paid to Sunset Bowling on the day of the event. For more infor
+ mation call 393-8400.  Bring a friend\, it will be a SMASH!  Next Social -
+  Thursday\, February 18! https://www.sanmarcostx.gov/calendar.aspx?EID=179
+ 31
+DTEND;TZID=America/Chicago:20270218T160000
+DTSTAMP;TZID=America/Chicago:20261211T112932
+DTSTART;TZID=America/Chicago:20270218T140000
+LAST-MODIFIED;TZID=America/Chicago:20261211T112932
+LOCATION: - 1304 HWY 123  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:60+ S.M.A.S.H.  Bowling Social 
+UID:17931
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17995
+DTEND;TZID=America/Chicago:20270218T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270218T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17995
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:60+ Trivia Time\, is a pub style trivia game at the San Marcos 
+ Activity Center!  Participants will answer multiple choice questions on va
+ riety of topics through Kahoot\, a web based\, trivia hosting platform.  A
+  mobile device\, such as a smart phone\, a tablet\, or laptop computer\, i
+ s required to play.  Each participant will use their device to select thei
+ r answers. Kahoot will keep track of individual scores. Points are awarded
+  for correct answers and additional points are awarded to players that ans
+ wer the questions the fastest. The topic for the first round will be chose
+ n by the host and additional topics will be chosen by the winner of the pr
+ evious round. Registration for Trivia Time is not required. You will not h
+ ave to download anything to your device. Play on any smart phone\, tablet 
+ or laptop\, via a web browser. Trivia Time will take place at 1:00 PM on W
+ ednesday\, February 17. \n https://www.sanmarcostx.gov/calendar.aspx?EID=1
+ 7930
+DTEND;TZID=America/Chicago:20270217T150000
+DTSTAMP;TZID=America/Chicago:20261211T112636
+DTSTART;TZID=America/Chicago:20270217T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T112636
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Trivia Time
+UID:17930
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, February 3 and 17. \n https://ww
+ w.sanmarcostx.gov/calendar.aspx?EID=17927
+DTEND;TZID=America/Chicago:20270217T130000
+DTSTAMP;TZID=America/Chicago:20261211T111944
+DTSTART;TZID=America/Chicago:20270217T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T111944
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17927
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17994
+DTEND;TZID=America/Chicago:20270217T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270217T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17994
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ready for a fun-filled morning? Join us for Domino Bingo on Tue
+ sday\, February 16 at 11:00 AM at the San Marcos Activity Center! This fre
+ e event for ages 60 and above\, sponsored by PAM Health\, offers a twist o
+ n a classic game. Participants will be seated 4 to a table and will draw 7
+  dominoes each. The caller will pick a domino from their set and announce 
+ it. If one of your dominoes is called\, you place it in the center of your
+  table. The first person to have all their dominoes in the center of the t
+ able wins! Come test your luck and enjoy some friendly competition—you m
+ ight just walk away with a prize! We can't wait to see you there. https://
+ www.sanmarcostx.gov/calendar.aspx?EID=17929
+DTEND;TZID=America/Chicago:20270216T123000
+DTSTAMP;TZID=America/Chicago:20261211T112441
+DTSTART;TZID=America/Chicago:20270216T110000
+LAST-MODIFIED;TZID=America/Chicago:20261211T112441
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Domino Bingo
+UID:17929
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17993
+DTEND;TZID=America/Chicago:20270216T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270216T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17993
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Golden Sweetheart's Ball is a special Valentine’s celebra
+ tion for couples and singles in San Marcos and surrounding communities pri
+ marily for those aged 50 or above. Exceptions will be made for those under
+  50 if accompanying a guest that is 50 or above. It includes an elegant da
+ nce with  great music\, door prizes and a catered dinner. Attire is dressy
+  to semi-formal and the dress code will be enforced. https://www.sanmarcos
+ tx.gov/calendar.aspx?EID=17866
+DTEND;TZID=America/Chicago:20270212T220000
+DTSTAMP;TZID=America/Chicago:20261201T141840
+DTSTART;TZID=America/Chicago:20270212T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T141840
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Golden Sweetheart's Ball
+UID:17866
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17991
+DTEND;TZID=America/Chicago:20270212T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270212T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17991
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for our lunch program\, SMASH Sack Lunch Social and Bin
+ go!  Each meeting\, participants will need to bring their own sack lunch t
+ o eat while socializing with friends before we play Bingo.  The Sack Lunch
+  Social will begin at 12:30 PM and Bingo will begin at 1:00 PM. Water and 
+ tea will be provided as well as bingo prizes and other goodies. Location: 
+ San Marcos Activity Center from 12:30-2 PM.  FREE!  For more information\,
+  call 393-8400.  The next Sack Lunch Social and Bingo is Thursday\, Februa
+ ry 11. https://www.sanmarcostx.gov/calendar.aspx?EID=17928
+DTEND;TZID=America/Chicago:20270211T140000
+DTSTAMP;TZID=America/Chicago:20261211T112159
+DTSTART;TZID=America/Chicago:20270211T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T112159
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ SMASH Sack Lunch Social & Bingo 
+UID:17928
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17990
+DTEND;TZID=America/Chicago:20270211T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270211T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17990
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17989
+DTEND;TZID=America/Chicago:20270210T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270210T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17989
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17988
+DTEND;TZID=America/Chicago:20270209T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270209T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17988
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17950
+DTEND;TZID=America/Chicago:20270208T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270208T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17950
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17987
+DTEND;TZID=America/Chicago:20270208T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270208T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17987
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17986
+DTEND;TZID=America/Chicago:20270205T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270205T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17986
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Feeling creative? Join us for Let’s Get Crafty.  Every other 
+ month we will gather together to work on a craft project.  For the meeting
+  in February\, participants will be crafting a decoupage candle holder Thi
+ s is a free event and all supplies will be provided by Austin Retina Assoc
+ iates  and San Marcos Parks and Recreation. Let’s Get Crafty will be hel
+ d at 10:00 AM on Thursday\, February 4\, 2027 at the  Paul Laurence Dunbar
+  Center located at 801 W. MLK. Registration is required and is limited to 
+ 36. Register for Let’s Get Crafty by visiting www.sanmarcostx.gov/gopark
+ s and clicking on the Active Older Adult tab\, calling 512-555-0100 or sto
+ pping by the San Marcos Activity Center.  This program will fill up fast a
+ nd will have people on a waitlist. If you register and are unable to atten
+ d\, please withdraw so others may attend.   \nLet’s Get Crafty is sponso
+ red by Austin Retina Associates! \n https://www.sanmarcostx.gov/calendar.a
+ spx?EID=17924
+DTEND;TZID=America/Chicago:20270204T123000
+DTSTAMP;TZID=America/Chicago:20261211T095617
+DTSTART;TZID=America/Chicago:20270204T100000
+LAST-MODIFIED;TZID=America/Chicago:20261211T095617
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Let's Get Crafty sponsored by Austin Retina Associates
+UID:17924
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17985
+DTEND;TZID=America/Chicago:20270204T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270204T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17985
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Will you be the next one to shout “BINGO”? You’ll never k
+ now unless you join us for our monthly Bingo program. Each month\, we prov
+ ide Bingo with great prizes and light refreshments\, so join us for tons o
+ f fun\, B4 and after. Registration for Bingo is no longer required. Partic
+ ipants must agree that they have read and understand the City of San Marco
+ s Parks and Recreation Department Release and Waiver of Liability and will
+  have to sign the waiver when attending Bingo. Each person will be given 3
+  Bingo cards to play each game.  Bingo will take place at 2:00 PM at the S
+ an Marcos Activity Center. Upcoming Dates for Bingo: Wednesday\, February 
+ 3. https://www.sanmarcostx.gov/calendar.aspx?EID=17925
+DTEND;TZID=America/Chicago:20270203T150000
+DTSTAMP;TZID=America/Chicago:20261211T111530
+DTSTART;TZID=America/Chicago:20270203T140000
+LAST-MODIFIED;TZID=America/Chicago:20261211T111530
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Active Older Adult Bingo
+UID:17925
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, February 3 and 17. \n https://ww
+ w.sanmarcostx.gov/calendar.aspx?EID=17926
+DTEND;TZID=America/Chicago:20270203T130000
+DTSTAMP;TZID=America/Chicago:20261211T111706
+DTSTART;TZID=America/Chicago:20270203T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T111706
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17926
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17984
+DTEND;TZID=America/Chicago:20270203T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270203T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17984
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17983
+DTEND;TZID=America/Chicago:20270202T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270202T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17983
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17949
+DTEND;TZID=America/Chicago:20270201T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270201T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17949
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17982
+DTEND;TZID=America/Chicago:20270201T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270201T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17982
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17981
+DTEND;TZID=America/Chicago:20270129T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270129T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17981
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17980
+DTEND;TZID=America/Chicago:20270128T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270128T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17980
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:What is a fun\, new trivia based program offered at the San Mar
+ cos Activity Center to those 60 and above? If you answered Super Senior 
+ “Jeopardy\,” you would be correct.  This group social will include pla
+ ying a "Jeopardy like" trivia game from JeopardyLabs.com. Super Senior "J
+ eopardy" is will now be held every month! It will take place at 1:00 PM on
+  Wednesday\, January 27\, 2027. Participants take turns choosing category 
+ and amount of the question. Each participant can answer each question. Poi
+ nts will be awarded for correct questions and deducted for incorrect answe
+ rs.  Points are not awarded or deducted for unanswered questions. Registra
+ tion is not  required. For more information\, visit www.sanmarcostx.gov/go
+ parks and look for Super Senior Jeopardy under the Active Older Adults tab
+  or call 512-555-0100.  Super Senior Jeopardy and JeopardyLabs.com is no
+ t affiliated with Jeopardy!® or Sony Pictures Digital Inc. Jeopardy!® is
+  a registered trademark of Sony Pictures.  \n \n https://www.sanmarcostx.g
+ ov/calendar.aspx?EID=17921
+DTEND;TZID=America/Chicago:20270127T150000
+DTSTAMP;TZID=America/Chicago:20261211T094745
+DTSTART;TZID=America/Chicago:20270127T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T094745
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Super Senior Jeopardy
+UID:17921
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17979
+DTEND;TZID=America/Chicago:20270127T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270127T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17979
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Whether you’re a seasoned player or new to this sport\,  join
+  us once a month for 60+ Indoor Cornhole at the San Marcos Activity Center
+ . Cornhole is similar to horseshoes except you use wooden boxes called cor
+ nhole platforms and corn bags\, instead of horseshoes and stakes. Contesta
+ nts take turns pitching their bags at the platform until a contestant reac
+ hes the score of 21 points. A bag in the hole scores 3 points\, while one 
+ on the platform scores 1 point. Benefits of playing Cornhole include incre
+ ased mobility and leg strength\, depth perception and vision\, and balance
+  and hip mobility.  Registration is not required. For information\, visit 
+ sanmarcostx.gov/goparks or call 512-555-0100. Cornhole will be held at 1:0
+ 0 PM on Tuesday\, January 26. https://www.sanmarcostx.gov/calendar.aspx?EI
+ D=17922
+DTEND;TZID=America/Chicago:20270126T150000
+DTSTAMP;TZID=America/Chicago:20261211T094914
+DTSTART;TZID=America/Chicago:20270126T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T094914
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Indoor Cornhole 
+UID:17922
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17978
+DTEND;TZID=America/Chicago:20270126T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270126T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17978
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17948
+DTEND;TZID=America/Chicago:20270125T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270125T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17948
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17977
+DTEND;TZID=America/Chicago:20270125T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270125T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17977
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17976
+DTEND;TZID=America/Chicago:20270122T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270122T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17976
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Step by Step Painting is now sponsored by Pegasus Landing of Sa
+ n Marcos! We would like to thank them for their support of this popular pr
+ ogram.  Participants will be guided step by step through the creation of a
+ n acrylic painting\, led by our skilled art instructor\, Roxana Tuff.  Thi
+ s is a free event and all supplies will be provided by Pegasus Landing of 
+ San Marcos and San Marcos Parks and Recreation.  Step by Step Painting wil
+ l take place at 10:00 AM on Thursday\, January 21\, 2027 at the Paul Laure
+ nce Dunbar Center. Registration is required and is limited to 36. Register
+  for Step By Step Painting by visiting sanmarcostx.gov/goparks and searchi
+ ng under the Active Older Adults tab or by calling 512-555-0100.  This pro
+ gram fills up fast and has people on a waitlist. If you register and are u
+ nable to come\, please withdraw so others may attend.   \n https://www.san
+ marcostx.gov/calendar.aspx?EID=17917
+DTEND;TZID=America/Chicago:20270121T130000
+DTSTAMP;TZID=America/Chicago:20261211T092814
+DTSTART;TZID=America/Chicago:20270121T100000
+LAST-MODIFIED;TZID=America/Chicago:20261211T092814
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:60+ Step By Step Painting sponsored by Pegasus Landing San Marcos
+UID:17917
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17975
+DTEND;TZID=America/Chicago:20270121T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270121T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17975
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:60+ Trivia Time\, is a pub style trivia game at the San Marcos 
+ Activity Center!  Participants will answer multiple choice questions on va
+ riety of topics through Kahoot\, a web based\, trivia hosting platform.  A
+  mobile device\, such as a smart phone\, a tablet\, or laptop computer\, i
+ s required to play.  Each participant will use their device to select thei
+ r answers. Kahoot will keep track of individual scores. Points are awarded
+  for correct answers and additional points are awarded to players that ans
+ wer the questions the fastest. The topic for the first round will be chose
+ n by the host and additional topics will be chosen by the winner of the pr
+ evious round. Registration for Trivia Time is not required. You will not h
+ ave to download anything to your device. Play on any smart phone\, tablet 
+ or laptop\, via a web browser. Trivia Time will take place at 1:00 PM on W
+ ednesday\, January 20. \n https://www.sanmarcostx.gov/calendar.aspx?EID=17
+ 920
+DTEND;TZID=America/Chicago:20270120T150000
+DTSTAMP;TZID=America/Chicago:20261211T094628
+DTSTART;TZID=America/Chicago:20270120T130000
+LAST-MODIFIED;TZID=America/Chicago:20261211T094628
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Trivia Time
+UID:17920
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, January 6 and 20. \n https://www
+ .sanmarcostx.gov/calendar.aspx?EID=17923
+DTEND;TZID=America/Chicago:20270120T130000
+DTSTAMP;TZID=America/Chicago:20261211T095047
+DTSTART;TZID=America/Chicago:20270120T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T095047
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17923
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17974
+DTEND;TZID=America/Chicago:20270120T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270120T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17974
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ready for a fun-filled morning? Join us for Domino Bingo on Tue
+ sday\,  January 19 at 11:00 AM at the San Marcos Activity Center! This fre
+ e event for ages 60 and above\, sponsored by PAM Health\, offers a twist o
+ n a classic game. Participants will be seated 4 to a table and will draw 7
+  dominoes each. The caller will pick a domino from their set and announce 
+ it. If one of your dominoes is called\, you place it in the center of your
+  table. The first person to have all their dominoes in the center of the t
+ able wins! Come test your luck and enjoy some friendly competition—you m
+ ight just walk away with a prize! We can't wait to see you there. https://
+ www.sanmarcostx.gov/calendar.aspx?EID=17919
+DTEND;TZID=America/Chicago:20270119T123000
+DTSTAMP;TZID=America/Chicago:20261211T093304
+DTSTART;TZID=America/Chicago:20270119T110000
+LAST-MODIFIED;TZID=America/Chicago:20261211T093304
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Domino Bingo
+UID:17919
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17973
+DTEND;TZID=America/Chicago:20270119T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270119T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17973
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17971
+DTEND;TZID=America/Chicago:20270115T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270115T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17971
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for our lunch program\, SMASH Sack Lunch Social and Bin
+ go!  Each meeting\, participants will need to bring their own sack lunch t
+ o eat while socializing with friends before we play Bingo.  The Sack Lunch
+  Social will begin at 12:30 PM and Bingo will begin at 1:00 PM. Water and 
+ tea will be provided as well as bingo prizes and other goodies. Location: 
+ San Marcos Activity Center from 12:30-2 PM.  FREE!  For more information\,
+  call 393-8400.  The next Sack Lunch Social and Bingo is Thursday\, Januar
+ y 14. https://www.sanmarcostx.gov/calendar.aspx?EID=17915
+DTEND;TZID=America/Chicago:20270114T140000
+DTSTAMP;TZID=America/Chicago:20261211T091304
+DTSTART;TZID=America/Chicago:20270114T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T091304
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ SMASH Sack Lunch Social & Bingo 
+UID:17915
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17970
+DTEND;TZID=America/Chicago:20270114T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270114T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17970
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17969
+DTEND;TZID=America/Chicago:20270113T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270113T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17969
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17968
+DTEND;TZID=America/Chicago:20270112T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270112T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17968
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17946
+DTEND;TZID=America/Chicago:20270111T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270111T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17946
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17967
+DTEND;TZID=America/Chicago:20270111T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270111T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17967
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Parks and Recreation invites dads (or other father figures) to 
+ bring your kiddos to Donuts & Dinos with Dad. We will provide light treats
+ \, games\, crafts and keepsakes for you and your family to enjoy! https://
+ www.sanmarcostx.gov/calendar.aspx?EID=17865
+DTEND;TZID=America/Chicago:20270109T130000
+DTSTAMP;TZID=America/Chicago:20261201T140239
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T140239
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Donuts and Dinos with Dad
+UID:17865
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Volunteer event where we respectfully remove and dismantle the 
+ wreaths placed on the graves of Veterans resting in the City Cemetery. Ple
+ ase bring gloves\, a broomstick\, and wear clothes appropriate for working
+  outside.  \n https://www.sanmarcostx.gov/calendar.aspx?EID=17911
+DTEND;TZID=America/Chicago:20270109T235900
+DTSTAMP;TZID=America/Chicago:20261202T132336
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20261202T132336
+LOCATION:San Marcos City Cemetery - 1001 Old Ranch Road 12  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Wreaths Out Day
+UID:17911
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17966
+DTEND;TZID=America/Chicago:20270108T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270108T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17966
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us every month for a SMASH Social Club\, Bowling Social\, 
+ now on a Thursday.  The City of San Marcos Parks and Recreation and Sunset
+  Bowling Lanes are hosting a Bowling Social each month.  These bowling eve
+ nts are for ages 60 and above and will be held from 2-4 PM at Sunset Bowli
+ ng Lanes\, 1304 HWY 123\, San Marcos\, TX.  The fee for this event is $6.0
+ 0/ person and includes shoe rental and 2 games of bowling.  We do ask that
+  you RSVP to contact@example.org \, call 512-555-0100 or register for
+  this event by visiting www.sanmarcostx.gov/activesmtx and clicking on act
+ ivities\, so we can get a head count to reserve enough lanes.  The $6.00 c
+ ost will be paid to Sunset Bowling on the day of the event. For more infor
+ mation call 393-8400.  Bring a friend\, it will be a SMASH!  Next Social -
+  Thursday\, January 7! https://www.sanmarcostx.gov/calendar.aspx?EID=17918
+DTEND;TZID=America/Chicago:20270107T160000
+DTSTAMP;TZID=America/Chicago:20261211T093038
+DTSTART;TZID=America/Chicago:20270107T140000
+LAST-MODIFIED;TZID=America/Chicago:20261211T093038
+LOCATION: - 1304 HWY 123  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:60+ S.M.A.S.H.  Bowling Social 
+UID:17918
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17965
+DTEND;TZID=America/Chicago:20270107T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270107T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17965
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Will you be the next one to shout “BINGO”? You’ll never k
+ now unless you join us for our monthly Bingo program. Each month\, we prov
+ ide Bingo with great prizes and light refreshments\, so join us for tons o
+ f fun\, B4 and after. Registration for Bingo is no longer required. Partic
+ ipants must agree that they have read and understand the City of San Marco
+ s Parks and Recreation Department Release and Waiver of Liability and will
+  have to sign the waiver when attending Bingo. Each person will be given 3
+  Bingo cards to play each game.  Bingo will take place at 2:00 PM at the S
+ an Marcos Activity Center. Upcoming Dates for Bingo: Wednesday\, January 6
+ . https://www.sanmarcostx.gov/calendar.aspx?EID=17913
+DTEND;TZID=America/Chicago:20270106T150000
+DTSTAMP;TZID=America/Chicago:20261211T090839
+DTSTART;TZID=America/Chicago:20270106T140000
+LAST-MODIFIED;TZID=America/Chicago:20261211T090839
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Active Older Adult Bingo
+UID:17913
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to Fyzical Therapy & Balance's Fight the Fall\, balance
+  and fall prevention class.  At FYZICAL\, fall prevention is one of the co
+ rnerstones of their mission. Their clinics across the country join togethe
+ r to “Fight the Fall” by spreading awareness of the danger of falls an
+ d how falls can be prevented.  Join us from 12 to 1 PM at the San Marcos 
+ Activity Center on the 1st and 3rd Wednesday of each month to fight your r
+ isk of falling. Each meeting will focus on static and dynamic balance\, ho
+ me safety\, balance strategies\, and education. Instructors will assess e
+ ach person's level of confidence\, and instruct in strengthening and stra
+ tegies that are specific for balance and general stability. Wear loose\, c
+ omfortable clothing with rubber-soled shoes. You can register for Fight th
+ e Fall by visiting www.sanmarcostx.gov/goparks and clicking on the Active 
+ Older Adult tab\, calling 512-555-0100 or stopping by the San Marcos Activ
+ ity Center.  Upcoming dates: Wednesday\, January 6 and 20. \n https://www
+ .sanmarcostx.gov/calendar.aspx?EID=17914
+DTEND;TZID=America/Chicago:20270106T130000
+DTSTAMP;TZID=America/Chicago:20261211T091058
+DTSTART;TZID=America/Chicago:20270106T120000
+LAST-MODIFIED;TZID=America/Chicago:20261211T091058
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Fight the Fall Conducted by Fyzical Therapy & Balance
+UID:17914
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17964
+DTEND;TZID=America/Chicago:20270106T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270106T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17964
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for Exploring Our World - Past\, Present and Beyond wit
+ h Aging is Cool. Instructors from Aging Is Cool will present a new and fas
+ cinating topic every other month at the San Marcos Activity Center. Topics
+  will span history\, science\, nature\, and the unexplained\, offering som
+ ething interesting for everyone! These engaging presentations will bring t
+ he past to life\, uncover the wonders of our world and beyond\, and explor
+ e the fascinating people\, traditions\, discoveries\, and events that have
+  shaped our world. Join us every other month on a Tuesday afternoon from 3
+ :00–4:00 PM at the San Marcos Activity Center for an hour of learning\, 
+ discovery\, and fun! The first topic for our newest program\, Exploring Ou
+ r World - Past\, Present and Beyond with Aging Is Cool\, will be the Wild 
+ West.  It will take place at 3:00 PM on Tuesday\, January 5\, 2027 at the
+  San Marcos Activity Center.  Registration is not required. You do not ne
+ ed to be a member of the Activity Center to participate.  https://www.san
+ marcostx.gov/calendar.aspx?EID=17916
+DTEND;TZID=America/Chicago:20270105T160000
+DTSTAMP;TZID=America/Chicago:20261211T115216
+DTSTART;TZID=America/Chicago:20270105T150000
+LAST-MODIFIED;TZID=America/Chicago:20261211T115216
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Exploring Our World - Past\, Present and Beyond with Aging is Cool
+UID:17916
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17963
+DTEND;TZID=America/Chicago:20270105T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270105T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17963
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17945
+DTEND;TZID=America/Chicago:20270104T160000
+DTSTAMP;TZID=America/Chicago:20261211T130306
+DTSTART;TZID=America/Chicago:20270104T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130306
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17945
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for January and February is offered Monday
+  through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six court
+ s for Pickleball\, which has allowed us to designate three courts as compe
+ titive courts and three courts as recreation courts.  This has helped us a
+ ccommodate our growing number of advanced and beginner level Pickleball pl
+ ayers.  \n \nPickleball is free for Activity Center members. Non-members a
+ re charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 6
+ 0 and above.  For more information\, call 512-555-0100.  \n \nPickleball i
+ s under the supervision of the Athletics Division of Parks and Recreation.
+  Pickleball Open Play rules\, guidelines\, and times are subject to change
+  without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=17962
+DTEND;TZID=America/Chicago:20270104T113000
+DTSTAMP;TZID=America/Chicago:20261211T130905
+DTSTART;TZID=America/Chicago:20270104T083000
+LAST-MODIFIED;TZID=America/Chicago:20261211T130905
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17962
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Start the year off right with this free event for all ages! A 1
+ .1 mile trail run (or hop\, soar\, leap\, walk) of discoveries where you w
+ ill learn how local wildlife spends the winter. Dress up like your favorit
+ e woodland creature for extra fun and prizes! No reservation necessary\; r
+ efreshments and finisher "medal" provided to all those who complete the co
+ urse. Meet at Ramon Lucio Park and bring a reusable water bottle (water pr
+ ovided). No city streets will be utilized for this run. https://www.sanmar
+ costx.gov/calendar.aspx?EID=17864
+DTEND;TZID=America/Chicago:20270101T150000
+DTSTAMP;TZID=America/Chicago:20261201T134752
+DTSTART;TZID=America/Chicago:20270101T130000
+LAST-MODIFIED;TZID=America/Chicago:20261201T134752
+LOCATION:Ramon Lucio Park - 601 S CM Allen Parkway  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Day One Kid's Run
+UID:17864
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for November and December is offered Monda
+ y through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six cour
+ ts for Pickleball\, which has allowed us to designate three courts as comp
+ etitive courts and three courts as recreation courts.  This has helped us 
+ accommodate our growing number of advanced and beginner level Pickleball p
+ layers.  \n \nPickleball is free for Activity Center members. Non-members 
+ are charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 
+ 60 and above.  For more information\, call 512-555-0100.  \n \nPickleball 
+ is under the supervision of the Athletics Division of Parks and Recreation
+ . Pickleball Open Play rules\, guidelines\, and times are subject to chang
+ e without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=1785
+ 7
+DTEND;TZID=America/Chicago:20261231T113000
+DTSTAMP;TZID=America/Chicago:20261028T162348
+DTSTART;TZID=America/Chicago:20261231T083000
+LAST-MODIFIED;TZID=America/Chicago:20261028T162348
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17857
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for November and December is offered Monda
+ y through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six cour
+ ts for Pickleball\, which has allowed us to designate three courts as comp
+ etitive courts and three courts as recreation courts.  This has helped us 
+ accommodate our growing number of advanced and beginner level Pickleball p
+ layers.  \n \nPickleball is free for Activity Center members. Non-members 
+ are charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 
+ 60 and above.  For more information\, call 512-555-0100.  \n \nPickleball 
+ is under the supervision of the Athletics Division of Parks and Recreation
+ . Pickleball Open Play rules\, guidelines\, and times are subject to chang
+ e without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=1785
+ 6
+DTEND;TZID=America/Chicago:20261230T113000
+DTSTAMP;TZID=America/Chicago:20261028T162348
+DTSTART;TZID=America/Chicago:20261230T083000
+LAST-MODIFIED;TZID=America/Chicago:20261028T162348
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17856
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for November and December is offered Monda
+ y through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six cour
+ ts for Pickleball\, which has allowed us to designate three courts as comp
+ etitive courts and three courts as recreation courts.  This has helped us 
+ accommodate our growing number of advanced and beginner level Pickleball p
+ layers.  \n \nPickleball is free for Activity Center members. Non-members 
+ are charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 
+ 60 and above.  For more information\, call 512-555-0100.  \n \nPickleball 
+ is under the supervision of the Athletics Division of Parks and Recreation
+ . Pickleball Open Play rules\, guidelines\, and times are subject to chang
+ e without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=1785
+ 5
+DTEND;TZID=America/Chicago:20261229T113000
+DTSTAMP;TZID=America/Chicago:20261028T162348
+DTSTART;TZID=America/Chicago:20261229T083000
+LAST-MODIFIED;TZID=America/Chicago:20261028T162348
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17855
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17646
+DTEND;TZID=America/Chicago:20261228T160000
+DTSTAMP;TZID=America/Chicago:20260827T160019
+DTSTART;TZID=America/Chicago:20261228T123000
+LAST-MODIFIED;TZID=America/Chicago:20260827T160019
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17646
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for November and December is offered Monda
+ y through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six cour
+ ts for Pickleball\, which has allowed us to designate three courts as comp
+ etitive courts and three courts as recreation courts.  This has helped us 
+ accommodate our growing number of advanced and beginner level Pickleball p
+ layers.  \n \nPickleball is free for Activity Center members. Non-members 
+ are charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 
+ 60 and above.  For more information\, call 512-555-0100.  \n \nPickleball 
+ is under the supervision of the Athletics Division of Parks and Recreation
+ . Pickleball Open Play rules\, guidelines\, and times are subject to chang
+ e without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=1785
+ 4
+DTEND;TZID=America/Chicago:20261228T113000
+DTSTAMP;TZID=America/Chicago:20261028T162348
+DTSTART;TZID=America/Chicago:20261228T083000
+LAST-MODIFIED;TZID=America/Chicago:20261028T162348
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17854
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for November and December is offered Monda
+ y through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six cour
+ ts for Pickleball\, which has allowed us to designate three courts as comp
+ etitive courts and three courts as recreation courts.  This has helped us 
+ accommodate our growing number of advanced and beginner level Pickleball p
+ layers.  \n \nPickleball is free for Activity Center members. Non-members 
+ are charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 
+ 60 and above.  For more information\, call 512-555-0100.  \n \nPickleball 
+ is under the supervision of the Athletics Division of Parks and Recreation
+ . Pickleball Open Play rules\, guidelines\, and times are subject to chang
+ e without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=1785
+ 1
+DTEND;TZID=America/Chicago:20261223T113000
+DTSTAMP;TZID=America/Chicago:20261028T162348
+DTSTART;TZID=America/Chicago:20261223T083000
+LAST-MODIFIED;TZID=America/Chicago:20261028T162348
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17851
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at the San Marcos Discovery Center as we make holiday g
+ ifts and ornaments from items collected sustainably from nature. Program i
+ s come and go but projects must be completed by noon. Arrive early for the
+  best selection of craft supplies. Projects are appropriate for ages 4 and
+  up. Free\, no registration required. \n https://www.sanmarcostx.gov/calen
+ dar.aspx?EID=17910
+DTEND;TZID=America/Chicago:20261223T120000
+DTSTAMP;TZID=America/Chicago:20261201T161631
+DTSTART;TZID=America/Chicago:20261223T080000
+LAST-MODIFIED;TZID=America/Chicago:20261201T161631
+LOCATION:San Marcos Discovery Center - 430 Riverside Drive  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Hollyday Gifts From Nature
+UID:17910
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pickleball Open Play for November and December is offered Monda
+ y through Friday from 8:30 - 11:30 AM for ages 18 and up. We have six cour
+ ts for Pickleball\, which has allowed us to designate three courts as comp
+ etitive courts and three courts as recreation courts.  This has helped us 
+ accommodate our growing number of advanced and beginner level Pickleball p
+ layers.  \n \nPickleball is free for Activity Center members. Non-members 
+ are charged the daily use rate $6.00 for adults 18 to 59\, $3.00 for ages 
+ 60 and above.  For more information\, call 512-555-0100.  \n \nPickleball 
+ is under the supervision of the Athletics Division of Parks and Recreation
+ . Pickleball Open Play rules\, guidelines\, and times are subject to chang
+ e without notice.   \n https://www.sanmarcostx.gov/calendar.aspx?EID=1785
+ 0
+DTEND;TZID=America/Chicago:20261222T113000
+DTSTAMP;TZID=America/Chicago:20261028T162348
+DTSTART;TZID=America/Chicago:20261222T083000
+LAST-MODIFIED;TZID=America/Chicago:20261028T162348
+LOCATION:<p>San Marcos Activity Center Gym</p> - 501 E Hopkins Street  San 
+ Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Pickleball Open Play
+UID:17850
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stop by and check out one of our most popular\, and longest run
+ ning program\, Game Day! The Game Day group meets most Mondays (except Cit
+ y Holidays) from 12:30 PM to 4:00 PM at the San Marcos Activity Center. Ga
+ me materials for Bridge\, Mexican Train Dominoes\, Mahjong and Hand & Foot
+  are provided.  We will add new games at your request! New participants ar
+ e always welcome. Registration for Game Day is no longer required. We ask 
+ that participants please arrive on time to get in on a game.  We have had 
+ a steady number of people show up for Mahjong so we have officially added 
+ it to our Game Day offerings. If you would like to play Mahjong\, please j
+ oin us for Game Day https://www.sanmarcostx.gov/calendar.aspx?EID=17645
+DTEND;TZID=America/Chicago:20261221T160000
+DTSTAMP;TZID=America/Chicago:20260827T160019
+DTSTART;TZID=America/Chicago:20261221T123000
+LAST-MODIFIED;TZID=America/Chicago:20260827T160019
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:60+ Game Day
+UID:17645
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
+END:VEVENT
+END:VCALENDAR

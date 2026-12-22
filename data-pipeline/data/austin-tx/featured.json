@@ -1,0 +1,6 @@
+{
+  "_doc": "places: ids forced featured=true (in addition to places.json flags). eventTitlePatterns: regexes; matching event titles are featured.",
+  "places": [],
+  "eventTitlePatterns": ["free first sunday", "trail of lights", "egg hunt", "family day", "festival", "parade", "nutcracker", "holiday lights"],
+  "attributions": ["Austin park addresses and splash pads: City of Austin Parks and Recreation"]
+}

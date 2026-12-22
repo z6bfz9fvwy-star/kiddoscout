@@ -1,0 +1,1461 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8085
+DTEND;TZID=America/Chicago:20270529T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270529T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8085
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8010
+DTEND;TZID=America/Chicago:20270526T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270526T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8010
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8094
+DTEND;TZID=America/Chicago:20270525T113000
+DTSTAMP;TZID=America/Chicago:20260828T120718
+DTSTART;TZID=America/Chicago:20270525T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120718
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8094
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8084
+DTEND;TZID=America/Chicago:20270522T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270522T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8084
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8028
+DTEND;TZID=America/Chicago:20270521T173000
+DTSTAMP;TZID=America/Chicago:20260828T114239
+DTSTART;TZID=America/Chicago:20270521T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114239
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8028
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8009
+DTEND;TZID=America/Chicago:20270519T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270519T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8009
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8083
+DTEND;TZID=America/Chicago:20270515T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270515T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8083
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧪🔬 Our STEAM Challenge has NEW activities every 2nd &
+  4th Friday!  \n \nKids ages 8–12 are invited to explore science\, techn
+ ology\, engineering\, art\, and math through fun\, hands-on challenges. Co
+ me see what challenge awaits you! 🤩🚀🧠🎨 https://www.tay
+ lortx.gov/calendar.aspx?EID=8046
+DTEND;TZID=America/Chicago:20270514T173000
+DTSTAMP;TZID=America/Chicago:20260828T115439
+DTSTART;TZID=America/Chicago:20270514T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T115439
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:STEAM Challenge
+UID:8046
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8008
+DTEND;TZID=America/Chicago:20270512T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270512T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8008
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8037
+DTEND;TZID=America/Chicago:20270511T113000
+DTSTAMP;TZID=America/Chicago:20260828T114636
+DTSTART;TZID=America/Chicago:20270511T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114636
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8037
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8082
+DTEND;TZID=America/Chicago:20270508T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270508T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8082
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8019
+DTEND;TZID=America/Chicago:20270507T173000
+DTSTAMP;TZID=America/Chicago:20260828T114135
+DTSTART;TZID=America/Chicago:20270507T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114135
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8019
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8007
+DTEND;TZID=America/Chicago:20270505T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270505T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8007
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8081
+DTEND;TZID=America/Chicago:20270501T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270501T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8081
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8006
+DTEND;TZID=America/Chicago:20270428T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270428T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8006
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8093
+DTEND;TZID=America/Chicago:20270427T113000
+DTSTAMP;TZID=America/Chicago:20260828T120718
+DTSTART;TZID=America/Chicago:20270427T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120718
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8093
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8080
+DTEND;TZID=America/Chicago:20270424T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270424T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8080
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8005
+DTEND;TZID=America/Chicago:20270421T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270421T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8005
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8079
+DTEND;TZID=America/Chicago:20270417T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270417T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8079
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8027
+DTEND;TZID=America/Chicago:20270416T173000
+DTSTAMP;TZID=America/Chicago:20260828T114239
+DTSTART;TZID=America/Chicago:20270416T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114239
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8027
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8004
+DTEND;TZID=America/Chicago:20270414T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270414T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8004
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8036
+DTEND;TZID=America/Chicago:20270413T113000
+DTSTAMP;TZID=America/Chicago:20260828T114636
+DTSTART;TZID=America/Chicago:20270413T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114636
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8036
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8078
+DTEND;TZID=America/Chicago:20270410T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270410T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8078
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧪🔬 Our STEAM Challenge has NEW activities every 2nd &
+  4th Friday!  \n \nKids ages 8–12 are invited to explore science\, techn
+ ology\, engineering\, art\, and math through fun\, hands-on challenges. Co
+ me see what challenge awaits you! 🤩🚀🧠🎨 https://www.tay
+ lortx.gov/calendar.aspx?EID=8045
+DTEND;TZID=America/Chicago:20270409T173000
+DTSTAMP;TZID=America/Chicago:20260828T115439
+DTSTART;TZID=America/Chicago:20270409T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T115439
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:STEAM Challenge
+UID:8045
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8003
+DTEND;TZID=America/Chicago:20270407T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270407T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8003
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8077
+DTEND;TZID=America/Chicago:20270403T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270403T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8077
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8018
+DTEND;TZID=America/Chicago:20270402T173000
+DTSTAMP;TZID=America/Chicago:20260828T114135
+DTSTART;TZID=America/Chicago:20270402T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114135
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8018
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8002
+DTEND;TZID=America/Chicago:20270331T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270331T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8002
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8076
+DTEND;TZID=America/Chicago:20270327T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270327T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8076
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8001
+DTEND;TZID=America/Chicago:20270324T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270324T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8001
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8092
+DTEND;TZID=America/Chicago:20270323T113000
+DTSTAMP;TZID=America/Chicago:20260828T120718
+DTSTART;TZID=America/Chicago:20270323T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120718
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8092
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8075
+DTEND;TZID=America/Chicago:20270320T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270320T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8075
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8026
+DTEND;TZID=America/Chicago:20270319T173000
+DTSTAMP;TZID=America/Chicago:20260828T114239
+DTSTART;TZID=America/Chicago:20270319T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114239
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8026
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=8000
+DTEND;TZID=America/Chicago:20270317T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270317T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:8000
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8074
+DTEND;TZID=America/Chicago:20270313T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270313T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8074
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧪🔬 Our STEAM Challenge has NEW activities every 2nd &
+  4th Friday!  \n \nKids ages 8–12 are invited to explore science\, techn
+ ology\, engineering\, art\, and math through fun\, hands-on challenges. Co
+ me see what challenge awaits you! 🤩🚀🧠🎨 https://www.tay
+ lortx.gov/calendar.aspx?EID=8044
+DTEND;TZID=America/Chicago:20270312T173000
+DTSTAMP;TZID=America/Chicago:20260828T115439
+DTSTART;TZID=America/Chicago:20270312T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T115439
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:STEAM Challenge
+UID:8044
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7999
+DTEND;TZID=America/Chicago:20270310T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270310T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7999
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8035
+DTEND;TZID=America/Chicago:20270309T113000
+DTSTAMP;TZID=America/Chicago:20260828T114636
+DTSTART;TZID=America/Chicago:20270309T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114636
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8035
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8073
+DTEND;TZID=America/Chicago:20270306T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270306T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8073
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8017
+DTEND;TZID=America/Chicago:20270305T173000
+DTSTAMP;TZID=America/Chicago:20260828T114135
+DTSTART;TZID=America/Chicago:20270305T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114135
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8017
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7998
+DTEND;TZID=America/Chicago:20270303T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270303T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7998
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8072
+DTEND;TZID=America/Chicago:20270227T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270227T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8072
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7997
+DTEND;TZID=America/Chicago:20270224T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270224T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7997
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8091
+DTEND;TZID=America/Chicago:20270223T113000
+DTSTAMP;TZID=America/Chicago:20260828T120718
+DTSTART;TZID=America/Chicago:20270223T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120718
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8091
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8071
+DTEND;TZID=America/Chicago:20270220T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270220T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8071
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8025
+DTEND;TZID=America/Chicago:20270219T173000
+DTSTAMP;TZID=America/Chicago:20260828T114239
+DTSTART;TZID=America/Chicago:20270219T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114239
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8025
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7996
+DTEND;TZID=America/Chicago:20270217T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270217T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7996
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8070
+DTEND;TZID=America/Chicago:20270213T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270213T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8070
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧪🔬 Our STEAM Challenge has NEW activities every 2nd &
+  4th Friday!  \n \nKids ages 8–12 are invited to explore science\, techn
+ ology\, engineering\, art\, and math through fun\, hands-on challenges. Co
+ me see what challenge awaits you! 🤩🚀🧠🎨 https://www.tay
+ lortx.gov/calendar.aspx?EID=8043
+DTEND;TZID=America/Chicago:20270212T173000
+DTSTAMP;TZID=America/Chicago:20260828T115439
+DTSTART;TZID=America/Chicago:20270212T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T115439
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:STEAM Challenge
+UID:8043
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7995
+DTEND;TZID=America/Chicago:20270210T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270210T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7995
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8034
+DTEND;TZID=America/Chicago:20270209T113000
+DTSTAMP;TZID=America/Chicago:20260828T114636
+DTSTART;TZID=America/Chicago:20270209T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114636
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8034
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8069
+DTEND;TZID=America/Chicago:20270206T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270206T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8069
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8016
+DTEND;TZID=America/Chicago:20270205T173000
+DTSTAMP;TZID=America/Chicago:20260828T114135
+DTSTART;TZID=America/Chicago:20270205T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114135
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8016
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7994
+DTEND;TZID=America/Chicago:20270203T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270203T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7994
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8068
+DTEND;TZID=America/Chicago:20270130T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270130T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8068
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7993
+DTEND;TZID=America/Chicago:20270127T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270127T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7993
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8090
+DTEND;TZID=America/Chicago:20270126T113000
+DTSTAMP;TZID=America/Chicago:20260828T120718
+DTSTART;TZID=America/Chicago:20270126T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120718
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8090
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8067
+DTEND;TZID=America/Chicago:20270123T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270123T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8067
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7992
+DTEND;TZID=America/Chicago:20270120T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270120T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7992
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8066
+DTEND;TZID=America/Chicago:20270116T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270116T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8066
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8024
+DTEND;TZID=America/Chicago:20270115T173000
+DTSTAMP;TZID=America/Chicago:20260828T114239
+DTSTART;TZID=America/Chicago:20270115T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114239
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8024
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7991
+DTEND;TZID=America/Chicago:20270113T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270113T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7991
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8033
+DTEND;TZID=America/Chicago:20270112T113000
+DTSTAMP;TZID=America/Chicago:20260828T114636
+DTSTART;TZID=America/Chicago:20270112T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114636
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8033
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8065
+DTEND;TZID=America/Chicago:20270109T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8065
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧪🔬 Our STEAM Challenge has NEW activities every 2nd &
+  4th Friday!  \n \nKids ages 8–12 are invited to explore science\, techn
+ ology\, engineering\, art\, and math through fun\, hands-on challenges. Co
+ me see what challenge awaits you! 🤩🚀🧠🎨 https://www.tay
+ lortx.gov/calendar.aspx?EID=8042
+DTEND;TZID=America/Chicago:20270108T173000
+DTSTAMP;TZID=America/Chicago:20260828T115439
+DTSTART;TZID=America/Chicago:20270108T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T115439
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:STEAM Challenge
+UID:8042
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7990
+DTEND;TZID=America/Chicago:20270106T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20270106T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7990
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧘‍♀️✨ Take a moment to relax and rejuvenate with o
+ ur weekly Chair Yoga at the library on Mondays and Thursdays at 9:30am! \n
+  \nThis free class is open to all experience levels—whether you're a beg
+ inner or a seasoned yogi\, everyone is welcome. \n \nCome stretch\, breath
+ e\, and enjoy some mindful movement with us. \n🪑💚  https://www.t
+ aylortx.gov/calendar.aspx?EID=7195
+DTEND;TZID=America/Chicago:20270104T103000
+DTSTAMP;TZID=America/Chicago:20260420T155731
+DTSTART;TZID=America/Chicago:20270104T093000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155731
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Chair Yoga
+UID:7195
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8064
+DTEND;TZID=America/Chicago:20270102T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20270102T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8064
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🤖✨ Join us for Robotics at the Library! ✨🤖 \n \nA
+ re you a coding beginner or already love all things tech? This program is 
+ a fun way to explore STEAM\, problem-solving\, creativity\, and robotics f
+ or kids ages 8–16! 🚀 \n \nJoin us on the 1st and 3rd Fridays at 4:3
+ 0 PM to learn the basics of coding and robotics with Ozobot Evos! 💻
+ ⚙️ Come see what you can build\, program\, and make move! 🤖💡
+  https://www.taylortx.gov/calendar.aspx?EID=8015
+DTEND;TZID=America/Chicago:20270101T173000
+DTSTAMP;TZID=America/Chicago:20260828T114135
+DTSTART;TZID=America/Chicago:20270101T163000
+LAST-MODIFIED;TZID=America/Chicago:20260828T114135
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:ROBOTICS
+UID:8015
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👥✨ Senior Social will take place on Wednesdays & Fridays
+  at 2:00 PM! \n \nSeniors are invited to gather at the library for an afte
+ rnoon of conversation\, games\, and connection. Whether you’re looking t
+ o meet new friends or just enjoy a relaxed social hour\, this free event i
+ s the perfect place to do so! \n \nWe can’t wait to see you there! �
+ � https://www.taylortx.gov/calendar.aspx?EID=7299
+DTEND;TZID=America/Chicago:20270101T160000
+DTSTAMP;TZID=America/Chicago:20260420T155644
+DTSTART;TZID=America/Chicago:20270101T140000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155644
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Senior Social
+UID:7299
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us every Thursday from 5:30–7:30 PM in the Small Confere
+ nce Room for Hooks & Needles. Whether you’re a beginner or a seasoned pr
+ o\, you’re invited! \n \nDon’t have your own supplies? No problem! Che
+ ck out a crochet or knitting kit from our Library of Things with your libr
+ ary card and jump right in. https://www.taylortx.gov/calendar.aspx?EID=758
+ 8
+DTEND;TZID=America/Chicago:20261231T193000
+DTSTAMP;TZID=America/Chicago:20260414T100615
+DTSTART;TZID=America/Chicago:20261231T173000
+LAST-MODIFIED;TZID=America/Chicago:20260414T100615
+LOCATION: - 801 Vance St  Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Hooks & Needles
+UID:7588
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7351
+DTEND;TZID=America/Chicago:20261231T113000
+DTSTAMP;TZID=America/Chicago:20260105T124251
+DTSTART;TZID=America/Chicago:20261231T103000
+LAST-MODIFIED;TZID=America/Chicago:20260105T124251
+LOCATION:<p>Library Conference Room</p> - 801 Vance St  Taylor TX 76574-326
+ 8
+SEQUENCE:0
+SUMMARY:Chair Massage
+UID:7351
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧘‍♀️✨ Take a moment to relax and rejuvenate with o
+ ur weekly Chair Yoga at the library on Mondays and Thursdays at 9:30am! \n
+  \nThis free class is open to all experience levels—whether you're a beg
+ inner or a seasoned yogi\, everyone is welcome. \n \nCome stretch\, breath
+ e\, and enjoy some mindful movement with us. \n🪑💚  https://www.t
+ aylortx.gov/calendar.aspx?EID=7194
+DTEND;TZID=America/Chicago:20261231T103000
+DTSTAMP;TZID=America/Chicago:20260420T155731
+DTSTART;TZID=America/Chicago:20261231T093000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155731
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Chair Yoga
+UID:7194
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👥✨ Senior Social will take place on Wednesdays & Fridays
+  at 2:00 PM! \n \nSeniors are invited to gather at the library for an afte
+ rnoon of conversation\, games\, and connection. Whether you’re looking t
+ o meet new friends or just enjoy a relaxed social hour\, this free event i
+ s the perfect place to do so! \n \nWe can’t wait to see you there! �
+ � https://www.taylortx.gov/calendar.aspx?EID=7298
+DTEND;TZID=America/Chicago:20261230T160000
+DTSTAMP;TZID=America/Chicago:20260420T155644
+DTSTART;TZID=America/Chicago:20261230T140000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155644
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Senior Social
+UID:7298
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7989
+DTEND;TZID=America/Chicago:20261230T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20261230T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7989
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧘‍♀️✨ Take a moment to relax and rejuvenate with o
+ ur weekly Chair Yoga at the library on Mondays and Thursdays at 9:30am! \n
+  \nThis free class is open to all experience levels—whether you're a beg
+ inner or a seasoned yogi\, everyone is welcome. \n \nCome stretch\, breath
+ e\, and enjoy some mindful movement with us. \n🪑💚  https://www.t
+ aylortx.gov/calendar.aspx?EID=7193
+DTEND;TZID=America/Chicago:20261228T103000
+DTSTAMP;TZID=America/Chicago:20260420T155731
+DTSTART;TZID=America/Chicago:20261228T093000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155731
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Chair Yoga
+UID:7193
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us each Saturday for Lego building the whole family can en
+ joy! ✨ https://www.taylortx.gov/calendar.aspx?EID=8063
+DTEND;TZID=America/Chicago:20261226T110000
+DTSTAMP;TZID=America/Chicago:20260828T120205
+DTSTART;TZID=America/Chicago:20261226T100000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120205
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:LEGOs at the Library!
+UID:8063
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for a hands-on\, themed\, educational STEAM Challenge w
+ here participants will experiment and challenge themselves through fun and
+  creative activities. https://www.taylortx.gov/calendar.aspx?EID=7731
+DTEND;TZID=America/Chicago:20261225T173000
+DTSTAMP;TZID=America/Chicago:20260420T163011
+DTSTART;TZID=America/Chicago:20261225T163000
+LAST-MODIFIED;TZID=America/Chicago:20260420T163011
+LOCATION:<p>Taylor Public Library</p> - Taylor Public Library 801 Vance St 
+ Taylor TX 76574
+SEQUENCE:0
+SUMMARY:STEAM Challenge
+UID:7731
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👥✨ Senior Social will take place on Wednesdays & Fridays
+  at 2:00 PM! \n \nSeniors are invited to gather at the library for an afte
+ rnoon of conversation\, games\, and connection. Whether you’re looking t
+ o meet new friends or just enjoy a relaxed social hour\, this free event i
+ s the perfect place to do so! \n \nWe can’t wait to see you there! �
+ � https://www.taylortx.gov/calendar.aspx?EID=7297
+DTEND;TZID=America/Chicago:20261225T160000
+DTSTAMP;TZID=America/Chicago:20260420T155644
+DTSTART;TZID=America/Chicago:20261225T140000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155644
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Senior Social
+UID:7297
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us every Thursday from 5:30–7:30 PM in the Small Confere
+ nce Room for Hooks & Needles. Whether you’re a beginner or a seasoned pr
+ o\, you’re invited! \n \nDon’t have your own supplies? No problem! Che
+ ck out a crochet or knitting kit from our Library of Things with your libr
+ ary card and jump right in. https://www.taylortx.gov/calendar.aspx?EID=758
+ 7
+DTEND;TZID=America/Chicago:20261224T193000
+DTSTAMP;TZID=America/Chicago:20260414T100615
+DTSTART;TZID=America/Chicago:20261224T173000
+LAST-MODIFIED;TZID=America/Chicago:20260414T100615
+LOCATION: - 801 Vance St  Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Hooks & Needles
+UID:7587
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7350
+DTEND;TZID=America/Chicago:20261224T113000
+DTSTAMP;TZID=America/Chicago:20260105T124251
+DTSTART;TZID=America/Chicago:20261224T103000
+LAST-MODIFIED;TZID=America/Chicago:20260105T124251
+LOCATION:<p>Library Conference Room</p> - 801 Vance St  Taylor TX 76574-326
+ 8
+SEQUENCE:0
+SUMMARY:Chair Massage
+UID:7350
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:🧘‍♀️✨ Take a moment to relax and rejuvenate with o
+ ur weekly Chair Yoga at the library on Mondays and Thursdays at 9:30am! \n
+  \nThis free class is open to all experience levels—whether you're a beg
+ inner or a seasoned yogi\, everyone is welcome. \n \nCome stretch\, breath
+ e\, and enjoy some mindful movement with us. \n🪑💚  https://www.t
+ aylortx.gov/calendar.aspx?EID=7192
+DTEND;TZID=America/Chicago:20261224T103000
+DTSTAMP;TZID=America/Chicago:20260420T155731
+DTSTART;TZID=America/Chicago:20261224T093000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155731
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Chair Yoga
+UID:7192
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👥✨ Senior Social will take place on Wednesdays & Fridays
+  at 2:00 PM! \n \nSeniors are invited to gather at the library for an afte
+ rnoon of conversation\, games\, and connection. Whether you’re looking t
+ o meet new friends or just enjoy a relaxed social hour\, this free event i
+ s the perfect place to do so! \n \nWe can’t wait to see you there! �
+ � https://www.taylortx.gov/calendar.aspx?EID=7296
+DTEND;TZID=America/Chicago:20261223T160000
+DTSTAMP;TZID=America/Chicago:20260420T155644
+DTSTART;TZID=America/Chicago:20261223T140000
+LAST-MODIFIED;TZID=America/Chicago:20260420T155644
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Senior Social
+UID:7296
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for preschool aged Storytimes with different themes and
+  crafts every week! https://www.taylortx.gov/calendar.aspx?EID=7988
+DTEND;TZID=America/Chicago:20261223T113000
+DTSTAMP;TZID=America/Chicago:20260828T113005
+DTSTART;TZID=America/Chicago:20261223T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T113005
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Storytime
+UID:7988
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:👶📚Baby Storytime! 📚👶 \n \nThis special stor
+ ytime is designed just for our littlest library friends! 🥰 Join us fo
+ r singing\, reading\, movement\, and playful activities that help build im
+ portant early literacy skills while creating special moments together. �
+ �📖✨ https://www.taylortx.gov/calendar.aspx?EID=8089
+DTEND;TZID=America/Chicago:20261222T113000
+DTSTAMP;TZID=America/Chicago:20260828T120718
+DTSTART;TZID=America/Chicago:20261222T103000
+LAST-MODIFIED;TZID=America/Chicago:20260828T120718
+LOCATION: - Taylor Public Library 801 Vance St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Baby Storytime!
+UID:8089
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1459
+DTEND;TZID=America/Chicago:20120411T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120411T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1459
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1458
+DTEND;TZID=America/Chicago:20120404T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120404T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1458
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1457
+DTEND;TZID=America/Chicago:20120328T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120328T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1457
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1456
+DTEND;TZID=America/Chicago:20120321T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120321T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1456
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1455
+DTEND;TZID=America/Chicago:20120314T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120314T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1455
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1454
+DTEND;TZID=America/Chicago:20120307T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120307T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1454
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1453
+DTEND;TZID=America/Chicago:20120229T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120229T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1453
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1448
+DTEND;TZID=America/Chicago:20120227T160000
+DTSTAMP;TZID=America/Chicago:20120131T153700
+DTSTART;TZID=America/Chicago:20120227T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153700
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Monday Tax Assistance at the Library
+UID:1448
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1452
+DTEND;TZID=America/Chicago:20120222T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120222T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1452
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1447
+DTEND;TZID=America/Chicago:20120220T160000
+DTSTAMP;TZID=America/Chicago:20120131T153700
+DTSTART;TZID=America/Chicago:20120220T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153700
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Monday Tax Assistance at the Library
+UID:1447
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1461
+DTEND;TZID=America/Chicago:20120220T235900
+DTSTAMP;TZID=America/Chicago:20120205T092834
+DTSTART;TZID=America/Chicago:20120218T060000
+LAST-MODIFIED;TZID=America/Chicago:20120205T092834
+LOCATION: -   Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Library closed for Presidents' Day Holiday\, Sat 2/18 through Mon 2
+ /20.
+UID:1461
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1451
+DTEND;TZID=America/Chicago:20120215T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120215T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1451
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1446
+DTEND;TZID=America/Chicago:20120213T160000
+DTSTAMP;TZID=America/Chicago:20120131T153700
+DTSTART;TZID=America/Chicago:20120213T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153700
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Monday Tax Assistance at the Library
+UID:1446
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1450
+DTEND;TZID=America/Chicago:20120208T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120208T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1450
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1445
+DTEND;TZID=America/Chicago:20120206T160000
+DTSTAMP;TZID=America/Chicago:20120131T153700
+DTSTART;TZID=America/Chicago:20120206T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153700
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Monday Tax Assistance at the Library
+UID:1445
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=1449
+DTEND;TZID=America/Chicago:20120201T160000
+DTSTAMP;TZID=America/Chicago:20120131T153827
+DTSTART;TZID=America/Chicago:20120201T120000
+LAST-MODIFIED;TZID=America/Chicago:20120131T153827
+LOCATION: - Taylor Public Library 801 Vance Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Wednesday Tax Assistance at the Library
+UID:1449
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=15
+END:VEVENT
+END:VCALENDAR

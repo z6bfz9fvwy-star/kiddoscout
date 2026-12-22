@@ -1,0 +1,81 @@
+name: daily-data
+
+on:
+  schedule:
+    - cron: "15 10 * * *"
+    - cron: "15 22 * * *"
+  workflow_dispatch:
+    inputs:
+      refresh_osm:
+        description: "Query Overpass even if the published OSM places are fresh"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "data-pipeline/**"
+      - ".github/workflows/daily.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: data-pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+      - name: Check hand-maintained events
+        run: |
+          python -m kiddoscout_pipeline check-picks
+          python -m kiddoscout_pipeline check-picks --file data/austin-tx/recurring.json
+      - name: Build bundle
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PAGES_URL_OVERRIDE: ${{ vars.PAGES_URL }}
+        run: |
+          # github.event.repository is empty on schedule runs, so derive the Pages URL from
+          # GITHUB_REPOSITORY (owner lower-cased; a "<owner>.github.io" repo is served at the root).
+          OWNER="$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          if [ -n "$PAGES_URL_OVERRIDE" ]; then
+            PAGES_URL="${PAGES_URL_OVERRIDE%/}"
+          elif [ "$(echo "$REPO" | tr '[:upper:]' '[:lower:]')" = "$OWNER.github.io" ]; then
+            PAGES_URL="https://$OWNER.github.io"
+          else
+            PAGES_URL="https://$OWNER.github.io/$REPO"
+          fi
+          echo "previous bundle: $PAGES_URL/v1/austin-tx.json"
+          EXTRA=""
+          if [ "${{ inputs.refresh_osm }}" = "true" ]; then EXTRA="--refresh-osm"; fi
+          python -m kiddoscout_pipeline build --region austin-tx --out ../site \
+            --previous "$PAGES_URL/v1/austin-tx.json" $EXTRA
+      - name: Validate output
+        run: python -m kiddoscout_pipeline validate ../site/v1/austin-tx.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

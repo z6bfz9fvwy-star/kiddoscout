@@ -1,0 +1,310 @@
+{
+ "_doc": "Venue aliases used by event sources. A venue with placeId resolves to that place; otherwise name/address/geo/cityId are used. 'addresses' match street lines glued into event locations. 'sources' limits an entry to specific source ids. Coordinates: OSM feature or Nominatim on the address published by the organiser (verified 2026-12-21); entries without geo could not be located reliably.",
+ "venues": [
+  {
+   "name": "Central Library",
+   "aliases": [
+    "Austin Central Library",
+    "Central"
+   ],
+   "placeId": "central-library",
+   "sources": [
+    "apl-rss"
+   ]
+  },
+  {
+   "name": "Laura Bush Community Library (Westbank)",
+   "aliases": [
+    "Laura's",
+    "Laura's Library"
+   ],
+   "placeId": "lauras-library"
+  },
+  {
+   "name": "Westbank Library",
+   "aliases": [
+    "Westbank",
+    "at Westbank"
+   ],
+   "placeId": "westbank-library",
+   "sources": [
+    "westbank-library"
+   ]
+  },
+  {
+   "name": "Lake Travis Community Library",
+   "aliases": [
+    "Lakeway Library",
+    "Lakeway"
+   ],
+   "placeId": "lake-travis-library",
+   "sources": [
+    "lake-travis-library"
+   ]
+  },
+  {
+   "name": "Taylor Public Library",
+   "aliases": [
+    "Taylor Public Library 801 Vance St Taylor TX 76574"
+   ],
+   "placeId": "taylor-library",
+   "addresses": [
+    "801 Vance St"
+   ]
+  },
+  {
+   "name": "Round Rock Public Library",
+   "aliases": [
+    "Library",
+    "Main Library"
+   ],
+   "placeId": "round-rock-library",
+   "sources": [
+    "round-rock-library"
+   ]
+  },
+  {
+   "name": "Old Settlers Park",
+   "aliases": [
+    "Old Settlers Park at Palm Valley"
+   ],
+   "placeId": "old-settlers-park"
+  },
+  {
+   "name": "Play for All Abilities Park",
+   "aliases": [
+    "Play for All Park"
+   ],
+   "placeId": "play-for-all-park"
+  },
+  {
+   "name": "Bullock Texas State History Museum",
+   "aliases": [
+    "Bullock Museum",
+    "Texas State History Museum"
+   ],
+   "placeId": "bullock-museum"
+  },
+  {
+   "name": "Zilker Park",
+   "aliases": [
+    "Zilker Metropolitan Park"
+   ],
+   "placeId": "zilker-park"
+  },
+  {
+   "name": "Menchaca Road Branch",
+   "aliases": [
+    "Manchaca Road Branch",
+    "Austin Public Library - Manchaca Road Branch"
+   ],
+   "address": {
+    "line1": "5500 Menchaca Rd",
+    "city": "Austin",
+    "zip": "78745"
+   },
+   "geo": {
+    "lat": 30.21663,
+    "lon": -97.797346
+   },
+   "cityId": "austin"
+  },
+  {
+   "name": "West Library",
+   "aliases": [
+    "West",
+    "West Meeting Room"
+   ],
+   "sources": [
+    "lake-travis-library"
+   ],
+   "address": {
+    "line1": "21209 State Hwy 71 W",
+    "city": "Spicewood",
+    "zip": "78669"
+   },
+   "cityId": "lakeway"
+  },
+  {
+   "name": "City Hall Trail",
+   "aliases": [
+    "Lakeway City Hall"
+   ],
+   "addresses": [
+    "1102 Lohmans Crossing"
+   ],
+   "address": {
+    "line1": "1102 Lohmans Crossing",
+    "city": "Lakeway",
+    "zip": "78734"
+   },
+   "geo": {
+    "lat": 30.364712,
+    "lon": -97.980944
+   },
+   "cityId": "lakeway"
+  },
+  {
+   "name": "Lakeway Activity Center",
+   "aliases": [
+    "Activity Center"
+   ],
+   "addresses": [
+    "105 Cross Creek"
+   ],
+   "sources": [
+    "lakeway-city"
+   ],
+   "address": {
+    "line1": "105 Cross Creek",
+    "city": "Lakeway",
+    "zip": "78734"
+   },
+   "geo": {
+    "lat": 30.362923,
+    "lon": -97.979688
+   },
+   "cityId": "lakeway"
+  },
+  {
+   "name": "Dell Hall at the Long Center",
+   "aliases": [
+    "Dell Hall",
+    "Long Center",
+    "The Long Center for the Performing Arts",
+    "Long Center for the Performing Arts"
+   ],
+   "addresses": [
+    "701 W Riverside"
+   ],
+   "address": {
+    "line1": "701 W Riverside Dr",
+    "city": "Austin",
+    "zip": "78704"
+   },
+   "geo": {
+    "lat": 30.260259,
+    "lon": -97.751245
+   },
+   "cityId": "austin"
+  },
+  {
+   "name": "Scott Mentzer Pool",
+   "addresses": [
+    "901 Old Austin Hutto"
+   ],
+   "address": {
+    "line1": "901 Old Austin Hutto Rd",
+    "city": "Pflugerville",
+    "zip": "78660"
+   },
+   "geo": {
+    "lat": 30.442895,
+    "lon": -97.607019
+   },
+   "cityId": "pflugerville"
+  },
+  {
+   "name": "Hutto Public Library",
+   "aliases": [
+    "Hutto Public Library, located inside Hutto City Hall"
+   ],
+   "addresses": [
+    "500 W Live Oak St",
+    "500 West Live Oak Street"
+   ],
+   "placeId": "hutto-library"
+  },
+  {
+   "name": "Georgetown Public Library",
+   "aliases": [
+    "Georgetown Library"
+   ],
+   "placeId": "georgetown-library"
+  },
+  {
+   "name": "Bee Cave Public Library",
+   "aliases": [
+    "Bee Cave Library",
+    "Bee Cave Public Library"
+   ],
+   "placeId": "bee-cave-library",
+   "addresses": [
+    "4000 Galleria Pkwy",
+    "4000 Galleria Parkway"
+   ]
+  },
+  {
+   "name": "Elgin Public Library",
+   "aliases": [
+    "Elgin Library"
+   ],
+   "address": {
+    "line1": "404 N Main St",
+    "city": "Elgin",
+    "zip": "78621"
+   },
+   "cityId": "elgin",
+   "addresses": [
+    "404 N Main"
+   ],
+   "geo": {
+    "lat": 30.350732,
+    "lon": -97.372066
+   }
+  },
+  {
+   "name": "Wimberley Village Library",
+   "addresses": [
+    "400 FM 2325"
+   ],
+   "address": {
+    "line1": "400 FM 2325",
+    "city": "Wimberley",
+    "zip": "78676"
+   },
+   "geo": {
+    "lat": 30.002647,
+    "lon": -98.104036
+   },
+   "cityId": "wimberley"
+  },
+  {
+   "name": "Georgetown Recreation Center",
+   "aliases": [
+    "Georgetown Recreation Center Gym 2",
+    "Georgetown Recreation Center Multipurpose Room"
+   ],
+   "address": {
+    "line1": "1003 N Austin Ave",
+    "city": "Georgetown",
+    "zip": "78626"
+   },
+   "geo": {
+    "lat": 30.651193,
+    "lon": -97.67357
+   },
+   "cityId": "georgetown"
+  },
+  {
+   "name": "Elgin Recreation Center",
+   "aliases": [
+    "Elgin Recreation Studio Room",
+    "Elgin Recreation Center Studio Room",
+    "Elgin Recreation Center - Studio Room",
+    "Elgin Recreation Center Studio"
+   ],
+   "addresses": [
+    "361 State Hwy 95",
+    "361 N Hwy 95",
+    "361 N. HWY 95"
+   ],
+   "address": {
+    "line1": "361 N State Hwy 95",
+    "city": "Elgin",
+    "zip": "78621"
+   },
+   "cityId": "elgin"
+  }
+ ]
+}

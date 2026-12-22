@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:Downtown Connections is a quarterly gathering for Downtown Tayl
+ or businesses and partners to connect\, share updates\, discuss opportunit
+ ies\, and stay informed about downtown happenings. Enjoy networking and re
+ freshments while strengthening our downtown community! https://www.taylort
+ x.gov/calendar.aspx?EID=8206
+DTEND;TZID=America/Chicago:20271011T103000
+DTSTAMP;TZID=America/Chicago:20261214T133238
+DTSTART;TZID=America/Chicago:20271011T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T133238
+LOCATION:<p>The Howard Theatre - 306 N Main St\, Taylor\, TX 76574</p> - Th
+ e Howard Theatre 306 N Main St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Downtown Connections
+UID:8206
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Downtown Connections is a quarterly gathering for Downtown Tayl
+ or businesses and partners to connect\, share updates\, discuss opportunit
+ ies\, and stay informed about downtown happenings. Enjoy networking and re
+ freshments while strengthening our downtown community! https://www.taylort
+ x.gov/calendar.aspx?EID=8204
+DTEND;TZID=America/Chicago:20270809T103000
+DTSTAMP;TZID=America/Chicago:20261214T132933
+DTSTART;TZID=America/Chicago:20270809T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T132933
+LOCATION:<p>To be announced</p> -   Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Downtown Connections
+UID:8204
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Downtown Connections is a quarterly gathering for Downtown Tayl
+ or businesses and partners to connect\, share updates\, discuss opportunit
+ ies\, and stay informed about downtown happenings. Enjoy networking and re
+ freshments while strengthening our downtown community! https://www.taylort
+ x.gov/calendar.aspx?EID=8203
+DTEND;TZID=America/Chicago:20270510T103000
+DTSTAMP;TZID=America/Chicago:20261214T132749
+DTSTART;TZID=America/Chicago:20270510T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T132749
+LOCATION:<p>Black Sparrow Music Parlor</p><p>113 W 2nd Street</p><p>Taylor\
+ , TX 76574</p> - Black Sparrow Music Parlor 113 W 2nd St Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Downtown Connections
+UID:8203
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Downtown Connections is a quarterly gathering for Downtown Tayl
+ or businesses and partners to connect\, share updates\, discuss opportunit
+ ies\, and stay informed about downtown happenings. Enjoy networking and re
+ freshments while strengthening our downtown community! https://www.taylort
+ x.gov/calendar.aspx?EID=8202
+DTEND;TZID=America/Chicago:20270208T103000
+DTSTAMP;TZID=America/Chicago:20261214T132512
+DTSTART;TZID=America/Chicago:20270208T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T132512
+LOCATION:<p>McCrory Timmerman Building - 201 N Main St\, Suite # 202 Taylor
+ \, Texas 76574</p> - 201 N Main St Suite #202 Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Downtown Connections
+UID:8202
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7486
+DTEND;TZID=America/Chicago:20270206T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20270206T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7486
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7485
+DTEND;TZID=America/Chicago:20270130T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20270130T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7485
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7484
+DTEND;TZID=America/Chicago:20270123T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20270123T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7484
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us on Martin Luther King\, Jr. Day for the Greater Taylor 
+ Area MLK Celebration March! Walk alongside our community as we honor Dr. K
+ ing's legacy of unity\, equality\, and service. \n📍 Lineup: 8:45 AM a
+ t Dickey Givens Community Center \n🚶 March Begins: 9:00 AM \n🏁 M
+ arch Ends: Heritage Square \nFollowing the march\, join us for a Celebrati
+ on Program at 10:00 AM at St. Mary's Gym\, with refreshments provided afte
+ rward. \nLet's come together to honor the dream and celebrate the power of
+  community! \n https://www.taylortx.gov/calendar.aspx?EID=8166
+DTEND;TZID=America/Chicago:20270118T120000
+DTSTAMP;TZID=America/Chicago:20261111T095438
+DTSTART;TZID=America/Chicago:20270118T090000
+LAST-MODIFIED;TZID=America/Chicago:20261111T095438
+LOCATION:<p>Dickey Givens Community Center\, Heritage Square\, St. Mary&apo
+ s\;s Gym</p> -   Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Greater Taylor Area Rev. Dr. Martin Luther King Jr March and Celebr
+ ation
+UID:8166
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7483
+DTEND;TZID=America/Chicago:20270116T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20270116T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7483
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7482
+DTEND;TZID=America/Chicago:20270109T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7482
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7481
+DTEND;TZID=America/Chicago:20270102T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20270102T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7481
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.taylortx.gov/calendar.aspx?EID=7480
+DTEND;TZID=America/Chicago:20261226T130000
+DTSTAMP;TZID=America/Chicago:20260202T165812
+DTSTART;TZID=America/Chicago:20261226T100000
+LAST-MODIFIED;TZID=America/Chicago:20260202T165812
+LOCATION: - Farmers Pavillion 400 Porter Street Taylor TX 76574
+SEQUENCE:0
+SUMMARY:Heritage Square Farmers Market
+UID:7480
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=16
+END:VEVENT
+END:VCALENDAR

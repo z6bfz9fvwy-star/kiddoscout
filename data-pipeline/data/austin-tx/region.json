@@ -1,0 +1,379 @@
+{
+ "id": "austin-tx",
+ "name": {
+  "en": "Austin Area",
+  "zh": "Austin 地区"
+ },
+ "timeZone": "America/Chicago",
+ "center": {
+  "lat": 30.2649,
+  "lon": -97.7474
+ },
+ "defaultHome": {
+  "lat": 30.4394,
+  "lon": -97.62
+ },
+ "bbox": [
+  29.8,
+  -98.2,
+  30.86,
+  -97.25
+ ],
+ "_note": "Pipeline-only keys stripped from the bundle: bbox, radiusMiles (OSM points without addr:city must fall inside a city's radius, else dropped as outside the region), aliases (nearby communities / spellings whose addr:city maps to that city), postalCities (USPS city names legitimately used by addresses inside that city, e.g. Wells Branch and West Lake Hills addresses say 'Austin'). Centers geocoded with Nominatim 2026-12-21.",
+ "areas": [
+  {
+   "id": "north",
+   "name": {
+    "en": "North",
+    "zh": "北部"
+   },
+   "cities": [
+    {
+     "id": "pflugerville",
+     "name": {
+      "en": "Pflugerville"
+     },
+     "center": {
+      "lat": 30.4394,
+      "lon": -97.62
+     },
+     "radiusMiles": 5
+    },
+    {
+     "id": "round-rock",
+     "name": {
+      "en": "Round Rock"
+     },
+     "center": {
+      "lat": 30.5086,
+      "lon": -97.6788
+     },
+     "radiusMiles": 6,
+     "aliases": [
+      "Brushy Creek"
+     ]
+    },
+    {
+     "id": "hutto",
+     "name": {
+      "en": "Hutto"
+     },
+     "center": {
+      "lat": 30.5428,
+      "lon": -97.5469
+     },
+     "radiusMiles": 4
+    },
+    {
+     "id": "georgetown",
+     "name": {
+      "en": "Georgetown"
+     },
+     "center": {
+      "lat": 30.637,
+      "lon": -97.6776
+     },
+     "radiusMiles": 8
+    },
+    {
+     "id": "taylor",
+     "name": {
+      "en": "Taylor"
+     },
+     "center": {
+      "lat": 30.5729,
+      "lon": -97.4141
+     },
+     "radiusMiles": 5
+    },
+    {
+     "id": "wells-branch",
+     "name": {
+      "en": "Wells Branch"
+     },
+     "center": {
+      "lat": 30.4461,
+      "lon": -97.6772
+     },
+     "radiusMiles": 1.5,
+     "postalCities": [
+      "Austin"
+     ]
+    },
+    {
+     "id": "jarrell",
+     "name": {
+      "en": "Jarrell"
+     },
+     "center": {
+      "lat": 30.8249,
+      "lon": -97.6045
+     },
+     "radiusMiles": 3
+    }
+   ]
+  },
+  {
+   "id": "east",
+   "name": {
+    "en": "East",
+    "zh": "东部"
+   },
+   "cities": [
+    {
+     "id": "manor",
+     "name": {
+      "en": "Manor"
+     },
+     "center": {
+      "lat": 30.3421,
+      "lon": -97.5559
+     },
+     "radiusMiles": 4
+    },
+    {
+     "id": "elgin",
+     "name": {
+      "en": "Elgin"
+     },
+     "center": {
+      "lat": 30.3495,
+      "lon": -97.3711
+     },
+     "radiusMiles": 5
+    },
+    {
+     "id": "bastrop",
+     "name": {
+      "en": "Bastrop"
+     },
+     "center": {
+      "lat": 30.1105,
+      "lon": -97.3153
+     },
+     "radiusMiles": 5
+    }
+   ]
+  },
+  {
+   "id": "northwest",
+   "name": {
+    "en": "Northwest",
+    "zh": "西北"
+   },
+   "cities": [
+    {
+     "id": "cedar-park",
+     "name": {
+      "en": "Cedar Park"
+     },
+     "center": {
+      "lat": 30.5217,
+      "lon": -97.8278
+     },
+     "radiusMiles": 5
+    },
+    {
+     "id": "leander",
+     "name": {
+      "en": "Leander"
+     },
+     "center": {
+      "lat": 30.5736,
+      "lon": -97.8567
+     },
+     "radiusMiles": 6,
+     "aliases": [
+      "Volente"
+     ]
+    },
+    {
+     "id": "liberty-hill",
+     "name": {
+      "en": "Liberty Hill"
+     },
+     "center": {
+      "lat": 30.6649,
+      "lon": -97.9225
+     },
+     "radiusMiles": 6
+    },
+    {
+     "id": "lago-vista",
+     "name": {
+      "en": "Lago Vista"
+     },
+     "center": {
+      "lat": 30.4602,
+      "lon": -97.9883
+     },
+     "radiusMiles": 6,
+     "aliases": [
+      "Jonestown",
+      "Point Venture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central",
+   "name": {
+    "en": "Central",
+    "zh": "中部"
+   },
+   "cities": [
+    {
+     "id": "austin",
+     "name": {
+      "en": "Austin"
+     },
+     "center": {
+      "lat": 30.2649,
+      "lon": -97.7474
+     },
+     "radiusMiles": 14,
+     "aliases": [
+      "Del Valle",
+      "Sunset Valley",
+      "Manchaca",
+      "Manor Austin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "west",
+   "name": {
+    "en": "West",
+    "zh": "西部"
+   },
+   "cities": [
+    {
+     "id": "lakeway",
+     "name": {
+      "en": "Lakeway"
+     },
+     "center": {
+      "lat": 30.3645,
+      "lon": -97.9875
+     },
+     "radiusMiles": 5,
+     "aliases": [
+      "Spicewood",
+      "The Hills",
+      "Hudson Bend",
+      "Briarcliff"
+     ]
+    },
+    {
+     "id": "bee-cave",
+     "name": {
+      "en": "Bee Cave"
+     },
+     "center": {
+      "lat": 30.3085,
+      "lon": -97.945
+     },
+     "radiusMiles": 3
+    },
+    {
+     "id": "west-lake-hills",
+     "name": {
+      "en": "West Lake Hills"
+     },
+     "center": {
+      "lat": 30.2877,
+      "lon": -97.8068
+     },
+     "radiusMiles": 1.5,
+     "aliases": [
+      "Rollingwood",
+      "West Lake Hills",
+      "Westlake Hills"
+     ],
+     "postalCities": [
+      "Austin"
+     ]
+    },
+    {
+     "id": "dripping-springs",
+     "name": {
+      "en": "Dripping Springs"
+     },
+     "center": {
+      "lat": 30.1902,
+      "lon": -98.0867
+     },
+     "radiusMiles": 12,
+     "aliases": [
+      "Driftwood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "south",
+   "name": {
+    "en": "South",
+    "zh": "南部"
+   },
+   "cities": [
+    {
+     "id": "buda",
+     "name": {
+      "en": "Buda"
+     },
+     "center": {
+      "lat": 30.0825,
+      "lon": -97.8417
+     },
+     "radiusMiles": 4
+    },
+    {
+     "id": "kyle",
+     "name": {
+      "en": "Kyle"
+     },
+     "center": {
+      "lat": 29.9893,
+      "lon": -97.8772
+     },
+     "radiusMiles": 5
+    },
+    {
+     "id": "san-marcos",
+     "name": {
+      "en": "San Marcos"
+     },
+     "center": {
+      "lat": 29.8826,
+      "lon": -97.9406
+     },
+     "radiusMiles": 6
+    },
+    {
+     "id": "lockhart",
+     "name": {
+      "en": "Lockhart"
+     },
+     "center": {
+      "lat": 29.8832,
+      "lon": -97.6736
+     },
+     "radiusMiles": 4
+    },
+    {
+     "id": "wimberley",
+     "name": {
+      "en": "Wimberley"
+     },
+     "center": {
+      "lat": 29.9977,
+      "lon": -98.0988
+     },
+     "radiusMiles": 4
+    }
+   ]
+  }
+ ]
+}

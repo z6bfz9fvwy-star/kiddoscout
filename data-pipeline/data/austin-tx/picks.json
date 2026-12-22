@@ -1,0 +1,3635 @@
+{
+  "_doc": "Same format as recurring.json. Every entry: sourceUrl + verifiedAt (+ verifiedBy when two independent sources were used because the organiser page was unavailable). span {from,to} = one multi-day all-day card; dates/rule = dated sessions. Titles keep venue/show/brand names in English.",
+  "events": [
+    {
+      "id": "zilker-holiday-tree-2026",
+      "title": {
+        "en": "Zilker Holiday Tree",
+        "zh": "Zilker Holiday Tree 圣诞灯树"
+      },
+      "summary": {
+        "en": "Austin's giant Moonlight-Tower holiday tree on the south side of Zilker Park, lit nightly through Jan 1. Free; visit 6–10 p.m. (park curfew).",
+        "zh": "Zilker Park 南侧由 Moonlight Tower 改成的巨型圣诞灯树，每晚亮灯到 1 月 1 日。免费，开放 18:00–22:00（公园宵禁）。"
+      },
+      "span": {
+        "from": "2026-11-29",
+        "to": "2027-01-01"
+      },
+      "placeId": "zilker-park",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.austintexas.gov/department/zilker-holiday-tree",
+      "sourceUrl": "https://www.austintexas.gov/department/zilker-holiday-tree",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "austin-trail-of-lights-2026",
+      "title": {
+        "en": "Austin Trail of Lights",
+        "zh": "Austin Trail of Lights 灯光步道"
+      },
+      "summary": {
+        "en": "Walk-through light trail in Zilker Park with nightly live music, s'mores and Santa visits. Runs through Dec 23; tickets required.",
+        "zh": "Zilker Park 的步行灯光步道，每晚有现场音乐、烤棉花糖和圣诞老人。开到 12 月 23 日，需购票。"
+      },
+      "span": {
+        "from": "2026-12-21",
+        "to": "2026-12-23"
+      },
+      "placeId": "zilker-park",
+      "eventCategories": [
+        "holiday",
+        "festival"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets required — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "required",
+      "url": "https://austintrailoflights.org/",
+      "sourceUrl": "https://austintrailoflights.org/",
+      "featured": true,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "georgetown-square-lights-2026",
+      "title": {
+        "en": "Holiday Lights on the Georgetown Square",
+        "zh": "Georgetown Square 节日灯光"
+      },
+      "summary": {
+        "en": "The historic courthouse and downtown Square stay lit every evening through Jan 1. Free to stroll.",
+        "zh": "历史法院和市中心广场每晚亮灯到 1 月 1 日，免费散步观赏。"
+      },
+      "span": {
+        "from": "2026-11-27",
+        "to": "2027-01-01"
+      },
+      "venueName": "Williamson County Courthouse (Georgetown Square)",
+      "venueAddress": "710 S Main St, Georgetown, TX 78626",
+      "city": "Georgetown",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://georgetowntexas.gov/news_detail_T29_R844.php",
+      "sourceUrl": "https://georgetowntexas.gov/news_detail_T29_R844.php",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "thinkery-nye-2026",
+      "title": {
+        "en": "Thinkery NYE Celebration",
+        "zh": "Thinkery 跨年庆祝（白天场）"
+      },
+      "summary": {
+        "en": "Kid-friendly New Year's Eve celebration at Thinkery with two sessions: 9–11 a.m. and 1–3 p.m. Tickets required.",
+        "zh": "Thinkery 的儿童跨年庆祝，分两场：9:00–11:00 和 13:00–15:00，需购票。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "times": [
+          {
+            "start": "09:00",
+            "end": "11:00"
+          },
+          {
+            "start": "13:00",
+            "end": "15:00"
+          }
+        ]
+      },
+      "placeId": "thinkery",
+      "eventCategories": [
+        "holiday",
+        "stem"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://thinkeryaustin.org/",
+      "sourceUrl": "https://thinkeryaustin.org/",
+      "featured": true,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "lights-on-the-lake-leander-2026",
+      "title": {
+        "en": "Lights on the Lake – Holiday Shores",
+        "zh": "Lights on the Lake 湖畔灯光步道"
+      },
+      "summary": {
+        "en": "Holiday light walk-through at Volente Beach Resort on Lake Travis, open Wednesday–Sunday (plus Dec 21–22) through Jan 3 with hourly entry after 5 p.m. Ages 2 and under free; boat rides booked separately.",
+        "zh": "Lake Travis 边 Volente Beach Resort 的节日灯光步道，到 1 月 3 日每周三至周日开放（12/21–22 加开），17:00 后每小时入场。2 岁及以下免费；游船另订。"
+      },
+      "span": {
+        "from": "2026-11-20",
+        "to": "2027-01-03"
+      },
+      "venueName": "Volente Beach Resort & Waterpark",
+      "venueAddress": "16107 FM 2769, Leander, TX 78641",
+      "city": "Leander",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Timed tickets; 2 and under free",
+          "zh": "分时段门票；2 岁及以下免费"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "required",
+      "url": "https://www.eventbrite.com/e/2026-christmas-event-lights-on-the-lake-holiday-shores-in-austin-tx-tickets-2004329746226",
+      "sourceUrl": "https://www.eventbrite.com/e/2026-christmas-event-lights-on-the-lake-holiday-shores-in-austin-tx-tickets-2004329746226",
+      "verifiedBy": "Organizer's own ticket page (Volente Beach and Beachside Billy's)",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "tfm-bell-saturdays",
+      "title": {
+        "en": "Texas Farmers' Market at Bell",
+        "zh": "Texas Farmers' Market at Bell 周六农夫市集"
+      },
+      "summary": {
+        "en": "Saturday farmers market at 200 S Bell Blvd, 9 a.m.–1 p.m., rain or shine; kids' activities on the second Saturday of each month. Holiday-week schedules aren't posted — check before you go.",
+        "zh": "200 S Bell Blvd 的周六农夫市集，9:00–13:00，风雨无阻；每月第二个周六有儿童活动。官网未注明节日周安排，出发前请确认。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "validFrom": "2026-12-21",
+      "validTo": "2027-02-04",
+      "venueName": "Texas Farmers' Market at Bell",
+      "venueAddress": "200 S Bell Blvd, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://texasfarmersmarket.org/bell",
+      "sourceUrl": "https://texasfarmersmarket.org/bell",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "tfm-mueller-sundays",
+      "title": {
+        "en": "Texas Farmers' Market at Mueller",
+        "zh": "Texas Farmers' Market at Mueller 周日农夫市集"
+      },
+      "summary": {
+        "en": "Year-round Sunday farmers market at 2006 Philomena St in Mueller, 10 a.m.–2 p.m., rain or shine.",
+        "zh": "Mueller 区 2006 Philomena St 的全年周日农夫市集，10:00–14:00，风雨无阻。"
+      },
+      "rule": {
+        "weekdays": [
+          7
+        ],
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "validFrom": "2026-12-21",
+      "validTo": "2027-02-04",
+      "venueName": "Texas Farmers' Market at Mueller",
+      "venueAddress": "2006 Philomena St, Austin, TX 78723",
+      "city": "Austin",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://texasfarmersmarket.org/mueller",
+      "sourceUrl": "https://texasfarmersmarket.org/mueller",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "pflugerville-coffee-pfuel-2027-01",
+      "title": {
+        "en": "Coffee & Pfuel Car Meetup",
+        "zh": "Coffee & Pfuel 老爷车聚会"
+      },
+      "summary": {
+        "en": "Classic-car meetup in Downtown Pflugerville on the first Saturday of the month, alongside the Pecan Street Collective makers market.",
+        "zh": "每月第一个周六在 Pflugerville 市中心的老爷车聚会，同时有 Pecan Street Collective 手作市集。"
+      },
+      "dates": [
+        "2027-01-02"
+      ],
+      "rule": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "venueName": "Downtown Pflugerville",
+      "venueAddress": "100 E Main St, Pflugerville, TX 78660",
+      "city": "Pflugerville",
+      "eventCategories": [
+        "festival",
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://explorepf.com/events/coffee-pfuel-car-meetup/",
+      "sourceUrl": "https://explorepf.com/events/coffee-pfuel-car-meetup/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "pecan-street-collective-2027-01",
+      "title": {
+        "en": "Pecan Street Collective Makers Market",
+        "zh": "Pecan Street Collective 手作市集"
+      },
+      "summary": {
+        "en": "Monthly first-Saturday makers market along Pecan St in Downtown Pflugerville, starting at 9 a.m. with the Coffee & Pfuel car meetup.",
+        "zh": "每月第一个周六在 Pflugerville 市中心 Pecan St 的手作市集，9 点开始，与 Coffee & Pfuel 老爷车聚会同时举行。"
+      },
+      "dates": [
+        "2027-01-02"
+      ],
+      "rule": {
+        "start": "09:00"
+      },
+      "venueName": "Downtown Pflugerville",
+      "venueAddress": "100 E Main St, Pflugerville, TX 78660",
+      "city": "Pflugerville",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://pecanstreetcollective.com/",
+      "sourceUrl": "https://pecanstreetcollective.com/",
+      "verifiedBy": "pecanstreetcollective.com (first-Saturday schedule, 9 a.m.) + explorepf.com Coffee & Pfuel listing (Jan 2, 2027, in partnership with the market)",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "venueName": "ZACH Theatre",
+      "venueAddress": "202 S Lamar Blvd, Austin, TX 78704",
+      "city": "Austin",
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://zachtheater.org/tickets/shows/",
+      "sourceUrl": "https://zachtheater.org/tickets/shows/",
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets — see showtimes on the website",
+          "zh": "需购票，场次见官网"
+        }
+      },
+      "id": "zach-campfire-2026",
+      "title": {
+        "en": "Campfire at ZACH Theatre",
+        "zh": "ZACH Theatre 幼儿剧 Campfire"
+      },
+      "summary": {
+        "en": "Show designed for children ages 0–5 in ZACH's JLA Studio; runs through Feb 28.",
+        "zh": "ZACH Theatre JLA Studio 专为 0–5 岁幼儿设计的演出，演到 2 月 28 日。"
+      },
+      "span": {
+        "from": "2026-09-13",
+        "to": "2027-02-28"
+      },
+      "eventCategories": [
+        "performance"
+      ],
+      "ages": {
+        "minMonths": 0,
+        "maxMonths": 71
+      },
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.263973,
+        "lon": -97.758737
+      }
+    },
+    {
+      "venueName": "ZACH Theatre",
+      "venueAddress": "202 S Lamar Blvd, Austin, TX 78704",
+      "city": "Austin",
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://zachtheater.org/tickets/shows/",
+      "sourceUrl": "https://zachtheater.org/tickets/shows/",
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets — see showtimes on the website",
+          "zh": "需购票，场次见官网"
+        }
+      },
+      "id": "zach-lion-witch-wardrobe-2026",
+      "title": {
+        "en": "The Lion, the Witch and the Wardrobe",
+        "zh": "舞台剧 The Lion, the Witch and the Wardrobe"
+      },
+      "summary": {
+        "en": "Stage adaptation of the Narnia classic on ZACH's Whisenhunt stage; runs through Feb 14.",
+        "zh": "ZACH Theatre Whisenhunt 剧场的纳尼亚经典改编舞台剧，演到 2 月 14 日。"
+      },
+      "span": {
+        "from": "2026-10-16",
+        "to": "2027-02-14"
+      },
+      "eventCategories": [
+        "performance"
+      ],
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.263973,
+        "lon": -97.758737
+      }
+    },
+    {
+      "venueName": "ZACH Theatre",
+      "venueAddress": "202 S Lamar Blvd, Austin, TX 78704",
+      "city": "Austin",
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://zachtheater.org/tickets/shows/",
+      "sourceUrl": "https://zachtheater.org/tickets/shows/",
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets — see showtimes on the website",
+          "zh": "需购票，场次见官网"
+        }
+      },
+      "id": "zach-charlie-brown-christmas-2026",
+      "title": {
+        "en": "A Charlie Brown Christmas",
+        "zh": "舞台剧 A Charlie Brown Christmas"
+      },
+      "summary": {
+        "en": "The Peanuts holiday story on ZACH's Kleberg stage; final shows Dec 27.",
+        "zh": "ZACH Theatre Kleberg 剧场的 Peanuts 圣诞故事，12 月 27 日最后一场。"
+      },
+      "span": {
+        "from": "2026-11-06",
+        "to": "2026-12-27"
+      },
+      "eventCategories": [
+        "performance",
+        "holiday"
+      ],
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "venueName": "ZACH Theatre",
+      "venueAddress": "202 S Lamar Blvd, Austin, TX 78704",
+      "city": "Austin",
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://zachtheater.org/tickets/shows/",
+      "sourceUrl": "https://zachtheater.org/tickets/shows/",
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets — see showtimes on the website",
+          "zh": "需购票，场次见官网"
+        }
+      },
+      "id": "zach-christmas-carol-2026",
+      "title": {
+        "en": "A Christmas Carol",
+        "zh": "舞台剧 A Christmas Carol"
+      },
+      "summary": {
+        "en": "ZACH's holiday production on the Topfer stage; final shows Dec 27.",
+        "zh": "ZACH Theatre Topfer 剧场的圣诞剧，12 月 27 日最后一场。"
+      },
+      "span": {
+        "from": "2026-11-18",
+        "to": "2026-12-27"
+      },
+      "eventCategories": [
+        "performance",
+        "holiday"
+      ],
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "long-center-ice-rink-2026",
+      "title": {
+        "en": "The Ice Rink at the Long Center",
+        "zh": "Long Center 户外溜冰场"
+      },
+      "summary": {
+        "en": "Outdoor skating by Lady Bird Lake through Jan 4. Weekdays 3–10 p.m.; weekends and holidays 10 a.m.–10 p.m. $25–33 includes skates and 60 minutes on the ice.",
+        "zh": "Lady Bird Lake 边的户外溜冰场，开到 1 月 4 日。工作日 15:00–22:00，周末和节假日 10:00–22:00。$25–33 含冰鞋和 60 分钟。"
+      },
+      "span": {
+        "from": "2026-11-21",
+        "to": "2027-01-04"
+      },
+      "venueName": "Long Center for the Performing Arts",
+      "city": "Austin",
+      "eventCategories": [
+        "sports",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "minUSD": 25,
+        "maxUSD": 33
+      },
+      "setting": "outdoor",
+      "registration": "recommended",
+      "url": "https://thelongcenter.org/icerink/",
+      "sourceUrl": "https://thelongcenter.org/icerink/",
+      "featured": true,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "light-park-round-rock-2026",
+      "title": {
+        "en": "The Light Park (Dell Diamond)",
+        "zh": "The Light Park 驾车灯光秀（Dell Diamond）"
+      },
+      "summary": {
+        "en": "Drive-thru holiday light show in the Dell Diamond parking lot, open nightly through Jan 3; gates open 5:30 p.m. One ticket per vehicle.",
+        "zh": "Dell Diamond 停车场的驾车节日灯光秀，每晚开放到 1 月 3 日，17:30 开门，每车一张票。"
+      },
+      "span": {
+        "from": "2026-11-06",
+        "to": "2027-01-03"
+      },
+      "venueName": "Dell Diamond parking lot",
+      "venueAddress": "3400 E Palm Valley Blvd, Round Rock, TX 78665",
+      "city": "Round Rock",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Per-vehicle ticket",
+          "zh": "按车收费"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "required",
+      "url": "https://thelightpark.com/",
+      "sourceUrl": "https://thelightpark.com/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "hot-wheels-monster-trucks-austin-2027",
+      "title": {
+        "en": "Hot Wheels Monster Trucks Live: Color Bash",
+        "zh": "Hot Wheels 怪兽卡车秀 Color Bash"
+      },
+      "summary": {
+        "en": "Monster-truck arena show at Moody Center: Sat Jan 9 at 12 p.m. and 7 p.m., Sun Jan 10 at 2 p.m.",
+        "zh": "Moody Center 的怪兽卡车表演：1 月 9 日周六 12:00 和 19:00，1 月 10 日周日 14:00。"
+      },
+      "dates": [
+        "2027-01-09"
+      ],
+      "rule": {
+        "times": [
+          {
+            "start": "12:00"
+          },
+          {
+            "start": "19:00"
+          }
+        ]
+      },
+      "venueName": "Moody Center",
+      "venueAddress": "2001 Robert Dedman Dr, Austin, TX 78712",
+      "city": "Austin",
+      "eventCategories": [
+        "performance",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets via Moody Center",
+          "zh": "在 Moody Center 购票"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://hotwheelsmonstertruckslive.com/latest-news/hot-wheels-monster-trucks-live-unveils-all-new-color-bash-theme-for-2027/",
+      "sourceUrl": "https://hotwheelsmonstertruckslive.com/latest-news/hot-wheels-monster-trucks-live-unveils-all-new-color-bash-theme-for-2027/",
+      "verifiedBy": "Tour announcement (Moody Center, Jan 9–10, 2027) + Ticketmaster event pages linked from moodycenteratx.com (Jan 9 12:00 & 19:00, Jan 10 14:00)",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "hot-wheels-monster-trucks-austin-2027-sun",
+      "title": {
+        "en": "Hot Wheels Monster Trucks Live: Color Bash",
+        "zh": "Hot Wheels 怪兽卡车秀 Color Bash"
+      },
+      "summary": {
+        "en": "Monster-truck arena show at Moody Center: Sunday matinee.",
+        "zh": "Moody Center 的怪兽卡车表演：周日下午场。"
+      },
+      "dates": [
+        "2027-01-10"
+      ],
+      "rule": {
+        "start": "14:00"
+      },
+      "venueName": "Moody Center",
+      "venueAddress": "2001 Robert Dedman Dr, Austin, TX 78712",
+      "city": "Austin",
+      "eventCategories": [
+        "performance",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets via Moody Center",
+          "zh": "在 Moody Center 购票"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://hotwheelsmonstertruckslive.com/latest-news/hot-wheels-monster-trucks-live-unveils-all-new-color-bash-theme-for-2027/",
+      "sourceUrl": "https://hotwheelsmonstertruckslive.com/latest-news/hot-wheels-monster-trucks-live-unveils-all-new-color-bash-theme-for-2027/",
+      "verifiedBy": "Same as Saturday entry",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "austin-mlk-march-festival-2027",
+      "title": {
+        "en": "MLK Community March & Festival",
+        "zh": "MLK 纪念日游行与节庆"
+      },
+      "summary": {
+        "en": "Rally at the MLK statue at UT Austin at 9:30 a.m., march to Huston-Tillotson University, then a festival 11 a.m.–3 p.m. at 900 Chicon St.",
+        "zh": "9:30 在 UT Austin 的 MLK 雕像集会，游行至 Huston-Tillotson University，11:00–15:00 在 900 Chicon St 举办节庆。"
+      },
+      "dates": [
+        "2027-01-18"
+      ],
+      "rule": {
+        "start": "09:30",
+        "end": "15:00"
+      },
+      "venueName": "Huston-Tillotson University",
+      "venueAddress": "900 Chicon St, Austin, TX 78702",
+      "city": "Austin",
+      "eventCategories": [
+        "festival",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://mlkcelebration.com/celebration-events/march-and-festival/",
+      "sourceUrl": "https://mlkcelebration.com/celebration-events/march-and-festival/",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "spare-time-pflugerville-nye-family-2026",
+      "title": {
+        "en": "Spare Time Texas NYE Family Fun Celebration",
+        "zh": "Spare Time Texas 家庭跨年派对"
+      },
+      "summary": {
+        "en": "Dec 31, 5–8:30 p.m.: bowling, laser tag, video games, pizza and pasta buffet, desserts and party favors. $38 ages 12 and under, $43 ages 13+, plus tax; laser tag requires 44 inches.",
+        "zh": "12 月 31 日 17:00–20:30：保龄球、laser tag、电玩、披萨意面自助、甜点和派对礼物。12 岁及以下 $38，13 岁以上 $43（另加税）；laser tag 需身高 44 英寸。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "17:00",
+        "end": "20:30"
+      },
+      "venueName": "Spare Time Texas",
+      "venueAddress": "1724 FM 685, Pflugerville, TX 78660",
+      "city": "Pflugerville",
+      "geo": {
+        "lat": 30.453696,
+        "lon": -97.603424
+      },
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "$38 kids / $43 ages 13+, plus tax",
+          "zh": "儿童 $38 / 13 岁以上 $43，另加税"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://sparetimetexas.com/special-events/nye-family-fun/",
+      "sourceUrl": "https://sparetimetexas.com/special-events/nye-family-fun/",
+      "verifiedAt": "2026-12-21",
+      "featured": true
+    },
+    {
+      "id": "bigfoot-classic-pflugerville-2027",
+      "title": {
+        "en": "Bigfoot Classic – Kids Dash and races",
+        "zh": "Bigfoot Classic 儿童跑和路跑"
+      },
+      "summary": {
+        "en": "Jan 9 at NE Metro Park: a short Kids Dash at 7:55 a.m. ($15 listed) before the 8 a.m. 1-mile and longer races. Register online.",
+        "zh": "1 月 9 日在 NE Metro Park：7:55 有短程 Kids Dash（标价 $15），8:00 起为 1 英里及更长距离路跑。需网上报名。"
+      },
+      "dates": [
+        "2027-01-09"
+      ],
+      "rule": {
+        "start": "07:55"
+      },
+      "venueName": "NE Metro Park",
+      "venueAddress": "15500 Sun Light Near Way, Pflugerville, TX 78660",
+      "city": "Pflugerville",
+      "geo": {
+        "lat": 30.424137,
+        "lon": -97.591166
+      },
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Kids Dash $15; other distances cost more",
+          "zh": "Kids Dash $15；其他距离另计"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "required",
+      "url": "https://runsignup.com/Race/TX/Pflugerville/TheBigfootClassicAustin",
+      "sourceUrl": "https://runsignup.com/Race/TX/Pflugerville/TheBigfootClassicAustin",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "usa-fit-resolution-race-pflugerville-2027",
+      "title": {
+        "en": "USA FIT Pflugerville Resolution Race",
+        "zh": "USA FIT Pflugerville Resolution Race 新年路跑"
+      },
+      "summary": {
+        "en": "New-year race at Lake Pflugerville Park on Jan 3 at 7:30 a.m.; the organizer calls the 5K family-friendly for runners and walkers, with a 10-mile option.",
+        "zh": "1 月 3 日 7:30 在 Lake Pflugerville Park 举行的新年路跑；主办方称 5K 适合全家跑步或步行，另有 10 英里组。"
+      },
+      "dates": [
+        "2027-01-03"
+      ],
+      "rule": {
+        "start": "07:30"
+      },
+      "venueName": "Lake Pflugerville Park",
+      "venueAddress": "18216 Weiss Ln, Pflugerville, TX 78660",
+      "city": "Pflugerville",
+      "geo": {
+        "lat": 30.443453,
+        "lon": -97.564068
+      },
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Paid registration — see website",
+          "zh": "需付费报名，见官网"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "required",
+      "url": "https://usafitresolutionrace.com/",
+      "sourceUrl": "https://usafitresolutionrace.com/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "time-travel-race-pflugerville-2027",
+      "title": {
+        "en": "Time Travel Half Marathon/5K/10K with Kids Dash",
+        "zh": "Time Travel 路跑和 Kids Dash"
+      },
+      "summary": {
+        "en": "Costume-friendly race on Jan 31 at NE Metro Park: Kids Dash at 8:55 a.m., then 5K, 10K and half marathon at 9. Register online.",
+        "zh": "1 月 31 日在 NE Metro Park 的变装主题路跑：8:55 Kids Dash，9:00 起 5K、10K 和半马。需网上报名。"
+      },
+      "dates": [
+        "2027-01-31"
+      ],
+      "rule": {
+        "start": "08:55"
+      },
+      "venueName": "NE Metro Park (Skate Park)",
+      "venueAddress": "15500 Sun Light Near Way, Pflugerville, TX 78660",
+      "city": "Pflugerville",
+      "geo": {
+        "lat": 30.424137,
+        "lon": -97.591166
+      },
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Paid registration — see website",
+          "zh": "需付费报名，见官网"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "required",
+      "url": "https://runsignup.com/Race/TX/Pflugerville/TimeTravelHalfMarathonand5k10kAustin",
+      "sourceUrl": "https://runsignup.com/Race/TX/Pflugerville/TimeTravelHalfMarathonand5k10kAustin",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "round-rock-hometown-holiday-shows-2026",
+      "title": {
+        "en": "Hometown Holiday Shows in Downtown Round Rock",
+        "zh": "Round Rock 市中心节日音乐演出"
+      },
+      "summary": {
+        "en": "City-presented free live music around Prete Plaza and East Main Street, about 5–8:30 p.m., with downtown light installations. Shows run five nights a week through Dec 23; check the calendar for your night.",
+        "zh": "市政府主办的免费现场音乐，在 Prete Plaza 和 East Main Street 一带，约 17:00–20:30，市中心有灯光装置。到 12 月 23 日每周演五晚，出发前请查日历。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2026-12-23"
+      },
+      "venueName": "Prete Main Street Plaza",
+      "venueAddress": "221 E Main St, Round Rock, TX 78664",
+      "city": "Round Rock",
+      "geo": {
+        "lat": 30.508472,
+        "lon": -97.676707
+      },
+      "eventCategories": [
+        "holiday",
+        "performance"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "registration": "none",
+      "url": "https://www.roundrocktexas.gov/events/",
+      "sourceUrl": "https://www.roundrocktexas.gov/events/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "kalahari-round-rock-nye-2026",
+      "title": {
+        "en": "Kalahari New Year's Eve Grand Buffet and Party",
+        "zh": "Kalahari 跨年自助晚餐和派对"
+      },
+      "summary": {
+        "en": "Dec 31 buffet 6:30–8:30 p.m. with a family-friendly after party, DJ and midnight balloon drop. $95 ages 11+, $40 ages 3–10, free 2 and under, plus service charge and tax.",
+        "zh": "12 月 31 日 18:30–20:30 自助晚餐，含适合全家的 after party、DJ 和午夜气球雨。11 岁以上 $95，3–10 岁 $40，2 岁及以下免费，另加服务费和税。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "18:30"
+      },
+      "venueName": "Kalahari Resorts & Conventions",
+      "venueAddress": "3001 Kalahari Blvd, Round Rock, TX 78665",
+      "city": "Round Rock",
+      "geo": {
+        "lat": 30.520007,
+        "lon": -97.631974
+      },
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "$95 adults / $40 ages 3–10, plus fees",
+          "zh": "成人 $95 / 3–10 岁 $40，另加费用"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.kalahariresorts.com/texas-round-rock/things-to-do/holiday-happenings/new-years-eve-celebration/",
+      "sourceUrl": "https://www.kalahariresorts.com/texas-round-rock/things-to-do/holiday-happenings/new-years-eve-celebration/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "bass-pro-round-rock-santas-wonderland-2026",
+      "title": {
+        "en": "Santa's Wonderland at Bass Pro Shops",
+        "zh": "Bass Pro Shops 的 Santa's Wonderland"
+      },
+      "summary": {
+        "en": "Free 4×6 photo with Santa plus holiday activities through Christmas Eve. Reserve a time online up to seven days ahead; walk-ins are accepted first come, first served.",
+        "zh": "到平安夜为止，可免费与圣诞老人合影（4×6 照片）并参加节日活动。可提前 7 天网上预约；也接受现场排队。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2026-12-24"
+      },
+      "venueName": "Bass Pro Shops Round Rock",
+      "venueAddress": "200 Bass Pro Dr, Round Rock, TX 78665",
+      "city": "Round Rock",
+      "geo": {
+        "lat": 30.571027,
+        "lon": -97.689737
+      },
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "registration": "recommended",
+      "url": "https://stores.basspro.com/us/tx/round-rock/200-bass-pro-dr.html",
+      "sourceUrl": "https://about.basspro.com/newsroom/stories/santas-wonderland-at-bass-pro-shops-and-cabelas/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "round-rock-farmers-market-saturdays",
+      "title": {
+        "en": "Round Rock Farmers Market",
+        "zh": "Round Rock Farmers Market 周六农夫市集"
+      },
+      "summary": {
+        "en": "Year-round Saturday market, 10 a.m.–2 p.m., rain or shine, with local food and handmade goods at Rock Creek Center. Closed on Christmas Day.",
+        "zh": "全年周六市集，10:00–14:00，风雨无阻，在 Rock Creek Center 出售本地食品和手作。圣诞节当天休市。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "venueName": "Rock Creek Center",
+      "venueAddress": "2111 N IH-35, Round Rock, TX 78664",
+      "city": "Round Rock",
+      "geo": {
+        "lat": 30.529622,
+        "lon": -97.690101
+      },
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "registration": "none",
+      "url": "https://www.roundrockfarmersmarket.com/",
+      "sourceUrl": "https://www.roundrockfarmersmarket.com/",
+      "verifiedAt": "2026-12-21",
+      "isRecurringProgram": true
+    },
+    {
+      "id": "georgetown-palace-wonderful-life-2026",
+      "title": {
+        "en": "A Wonderful Life at Georgetown Palace Theatre",
+        "zh": "A Wonderful Life 音乐剧（Georgetown Palace Theatre）"
+      },
+      "summary": {
+        "en": "Holiday musical inspired by the classic film, on the historic Springer Stage through Dec 30 (added show Dec 27 at 7:30 p.m.). Performances are on selected dates; check the ticket page.",
+        "zh": "改编自经典电影的节日音乐剧，在历史悠久的 Springer Stage 演到 12 月 30 日（12/27 19:30 加场）。仅部分日期有演出，请查购票页面。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2026-12-30"
+      },
+      "venueName": "Georgetown Palace Theatre",
+      "venueAddress": "810 S Austin Ave, Georgetown, TX 78626",
+      "city": "Georgetown",
+      "geo": {
+        "lat": 30.63614,
+        "lon": -97.678342
+      },
+      "eventCategories": [
+        "performance",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.georgetownpalace.org/",
+      "sourceUrl": "https://www.georgetownpalace.org/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sweet-eats-christmas-at-the-farm-2026",
+      "title": {
+        "en": "Christmas at the Farm at Sweet Eats Adventure Farm",
+        "zh": "Sweet Eats Adventure Farm 农场圣诞"
+      },
+      "summary": {
+        "en": "Daily 9 a.m.–6 p.m. through Dec 24: live reindeer, Santa (11–5, bring your own camera), wagon rides, petting zoo and 30+ farm attractions. General admission required.",
+        "zh": "到 12 月 24 日每天 9:00–18:00：真驯鹿、圣诞老人（11:00–17:00，可自带相机拍照）、马车、动物互动和 30 多项农场游乐。需购门票。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2026-12-24"
+      },
+      "venueName": "Sweet Eats Adventure Farm",
+      "venueAddress": "14400 E State Highway 29, Georgetown, TX 78626",
+      "city": "Georgetown",
+      "eventCategories": [
+        "holiday",
+        "festival"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "General admission ticket required",
+          "zh": "需购门票"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "recommended",
+      "url": "https://www.sweeteats.com/christmas-festival-santa-austin-texas/",
+      "sourceUrl": "https://www.sweeteats.com/christmas-festival-santa-austin-texas/",
+      "verifiedAt": "2026-12-21",
+      "featured": true
+    },
+    {
+      "id": "sweet-eats-breakfast-with-santa-2026",
+      "title": {
+        "en": "Breakfast with Santa at Sweet Eats Adventure Farm",
+        "zh": "Sweet Eats Adventure Farm 与圣诞老人共进早餐"
+      },
+      "summary": {
+        "en": "Hour-long breakfast buffet with Santa at 10 a.m. on Dec 22–24. $16.99 ages 12 and under, $19.99 adults; farm general admission is extra.",
+        "zh": "12 月 22–24 日 10:00 与圣诞老人共进约一小时自助早餐。12 岁及以下 $16.99，成人 $19.99；农场门票另购。"
+      },
+      "dates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "11:00"
+      },
+      "venueName": "Sweet Eats Adventure Farm",
+      "venueAddress": "14400 E State Highway 29, Georgetown, TX 78626",
+      "city": "Georgetown",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "$16.99 child / $19.99 adult, plus admission",
+          "zh": "儿童 $16.99 / 成人 $19.99，另加门票"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.sweeteats.com/christmas-festival-santa-austin-texas/",
+      "sourceUrl": "https://www.sweeteats.com/christmas-festival-santa-austin-texas/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "african-childrens-choir-georgetown-2027",
+      "title": {
+        "en": "African Children's Choir concert",
+        "zh": "African Children's Choir 儿童合唱团音乐会"
+      },
+      "summary": {
+        "en": "The touring African Children's Choir performs at St. John's Methodist Church on Jan 24 at 6:30 p.m. Check the church or choir for admission details.",
+        "zh": "巡演中的 African Children's Choir 1 月 24 日 18:30 在 St. John's Methodist Church 演出。入场方式请向教会或合唱团确认。"
+      },
+      "dates": [
+        "2027-01-24"
+      ],
+      "rule": {
+        "start": "18:30"
+      },
+      "venueName": "St. John's Methodist Church",
+      "venueAddress": "311 E University Ave, Georgetown, TX 78626",
+      "city": "Georgetown",
+      "geo": {
+        "lat": 30.633841,
+        "lon": -97.674547
+      },
+      "eventCategories": [
+        "performance"
+      ],
+      "setting": "indoor",
+      "registration": "none",
+      "url": "https://africanchildrenschoir.com/event/georgetown-tx/",
+      "sourceUrl": "https://africanchildrenschoir.com/event/georgetown-tx/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "hooky-hutto-nye-family-fest-2026",
+      "title": {
+        "en": "Hooky Hutto NYE Family Fest",
+        "zh": "Hooky Hutto 家庭跨年派对"
+      },
+      "summary": {
+        "en": "Dec 31, 3–6 p.m.: bowling, arcade games, kids' buffet, mocktails, crafts and an early balloon drop at Hooky Entertainment. Ticketed.",
+        "zh": "12 月 31 日 15:00–18:00，Hooky Entertainment 有保龄球、电玩、儿童自助餐、无酒精特饮、手工和提前气球雨。需购票。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "15:00",
+        "end": "18:00"
+      },
+      "venueName": "Hooky Entertainment Hutto",
+      "venueAddress": "150 Alliance Blvd, Suite 100, Hutto, TX 78634",
+      "city": "Hutto",
+      "geo": {
+        "lat": 30.540576,
+        "lon": -97.567093
+      },
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://hookyentertainment.com/hutto/offers-and-promotions/",
+      "sourceUrl": "https://hookyentertainment.com/hutto/offers-and-promotions/",
+      "verifiedAt": "2026-12-21",
+      "verifiedBy": "Hooky Hutto offers page (Dec 31, 3-6 p.m.) + Taylor Press calendar of Dec 17, 2026 (https://www.taylorpress.net/article/12754,upcoming-events)"
+    },
+    {
+      "id": "hutto-library-noon-years-2026",
+      "title": {
+        "en": "Noon Year's Party at Hutto Public Library",
+        "zh": "Hutto Public Library 中午跨年派对"
+      },
+      "summary": {
+        "en": "Free kids' countdown to noon on Dec 31, starting at 11 a.m., with crafts and music.",
+        "zh": "12 月 31 日 11:00 起的免费儿童中午跨年倒数，有手工和音乐。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "11:00",
+        "end": "12:00"
+      },
+      "venueName": "Hutto Public Library",
+      "venueAddress": "500 W Live Oak St, Hutto, TX 78634",
+      "city": "Hutto",
+      "geo": {
+        "lat": 30.545312,
+        "lon": -97.552038
+      },
+      "eventCategories": [
+        "holiday",
+        "artsCrafts"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "registration": "none",
+      "url": "https://www.taylorpress.net/article/12754,upcoming-events",
+      "sourceUrl": "https://www.taylorpress.net/article/12754,upcoming-events",
+      "verifiedAt": "2026-12-21",
+      "verifiedBy": "Taylor Press calendar of Dec 17, 2026 (11 a.m., free) + austin.kidsoutandabout.com/content/childrens-noon-years-eve-party (11 a.m.-12 p.m.)"
+    },
+    {
+      "id": "hutto-farmers-market-sundays-2027",
+      "title": {
+        "en": "Hutto Farmers Market (Sundays)",
+        "zh": "Hutto Farmers Market 周日农夫市集"
+      },
+      "summary": {
+        "en": "New Sunday market from Farmer George Markets, 11 a.m.–3 p.m. at the Lowe's on Ed Schmidt Blvd, opening Jan 3, 2027.",
+        "zh": "Farmer George Markets 新开的周日市集，11:00–15:00，在 Ed Schmidt Blvd 的 Lowe's，2027 年 1 月 3 日开市。"
+      },
+      "rule": {
+        "weekdays": [
+          7
+        ],
+        "start": "11:00",
+        "end": "15:00"
+      },
+      "validFrom": "2027-01-03",
+      "validTo": "2027-02-04",
+      "venueName": "Lowe's Home Improvement (Hutto Farmers Market)",
+      "venueAddress": "201 Ed Schmidt Blvd, Hutto, TX 78634",
+      "city": "Hutto",
+      "geo": {
+        "lat": 30.543502,
+        "lon": -97.56311
+      },
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "registration": "none",
+      "url": "https://www.roundrockfarmersmarket.com/",
+      "sourceUrl": "https://www.roundrockfarmersmarket.com/",
+      "verifiedAt": "2026-12-21",
+      "isRecurringProgram": true
+    },
+    {
+      "id": "zach-peter-pan-goes-wrong-2027",
+      "title": {
+        "en": "ZACH Theatre: Peter Pan Goes Wrong",
+        "zh": "ZACH Theatre《Peter Pan Goes Wrong》"
+      },
+      "summary": {
+        "en": "Slapstick comedy from the creators of The Play That Goes Wrong, with Cathy Rigby as narrator. Best for school-age kids; runs Jan 27–Feb 28.",
+        "zh": "《The Play That Goes Wrong》原班团队的爆笑闹剧，Cathy Rigby 担任旁白，适合学龄儿童。1 月 27 日至 2 月 28 日。"
+      },
+      "span": {
+        "from": "2027-01-27",
+        "to": "2027-02-28"
+      },
+      "venueName": "ZACH Theatre - Topfer Theatre",
+      "venueAddress": "202 S Lamar Blvd, Austin, TX 78704",
+      "city": "Austin",
+      "eventCategories": [
+        "performance"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.zachtheater.org/tickets/shows/",
+      "sourceUrl": "https://www.zachtheater.org/tickets/shows/",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.2641011,
+        "lon": -97.757766
+      }
+    },
+    {
+      "id": "ballet-austin-nutcracker-2026",
+      "title": {
+        "en": "Ballet Austin: The Nutcracker",
+        "zh": "Ballet Austin: The Nutcracker 芭蕾舞剧"
+      },
+      "summary": {
+        "en": "Final performances with the Austin Symphony Orchestra: Dec 22 at 2 and 7:30 p.m., Dec 23 at 2 p.m. Every attendee, any age, needs a ticket.",
+        "zh": "本季最后几场，Austin Symphony Orchestra 现场伴奏：12/22 14:00 和 19:30，12/23 14:00。任何年龄都需购票。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2026-12-23"
+      },
+      "venueName": "Long Center for the Performing Arts",
+      "venueAddress": "701 W Riverside Dr, Austin, TX 78704",
+      "city": "Austin",
+      "eventCategories": [
+        "performance",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://thelongcenter.org/events/the-nutcracker2026/",
+      "sourceUrl": "https://thelongcenter.org/calendar/",
+      "verifiedAt": "2026-12-21",
+      "featured": true,
+      "geo": {
+        "lat": 30.2602594,
+        "lon": -97.7512449
+      }
+    },
+    {
+      "id": "vortex-muttcracker-2026",
+      "title": {
+        "en": "The Mutt-Cracker (SWEET!) at The VORTEX",
+        "zh": "The VORTEX《The Mutt-Cracker》狗狗版胡桃夹子"
+      },
+      "summary": {
+        "en": "Circus Chickendog's holiday show with rescue dogs, juggling, unicycling and live Tchaikovsky, through Jan 2. Advance tickets recommended. (Skip the adults-only After Dark night.)",
+        "zh": "Circus Chickendog 的节日秀：救助犬表演、杂耍、独轮车和现场柴可夫斯基音乐，演到 1 月 2 日，建议提前购票。（After Dark 场仅限成人，请避开。）"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2027-01-02"
+      },
+      "venueName": "The VORTEX",
+      "venueAddress": "2307 Manor Rd, Austin, TX 78722",
+      "city": "Austin",
+      "eventCategories": [
+        "performance",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "recommended",
+      "url": "https://www.vortexrep.org/39-the-muttcracker-sweet",
+      "sourceUrl": "https://www.vortexrep.org/39-the-muttcracker-sweet",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.2838639,
+        "lon": -97.7174453
+      }
+    },
+    {
+      "id": "cirque-musica-holiday-wonderland-2026",
+      "title": {
+        "en": "Cirque Musica Holiday Wonderland",
+        "zh": "Cirque Musica Holiday Wonderland 节日马戏"
+      },
+      "summary": {
+        "en": "Christmas Eve matinee mixing circus acts with holiday music, 2 p.m. (doors 1 p.m.), about 2 hours with intermission.",
+        "zh": "平安夜下午场：马戏表演配节日音乐，14:00 开演（13:00 入场），含中场约 2 小时。"
+      },
+      "dates": [
+        "2026-12-24"
+      ],
+      "rule": {
+        "start": "14:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "performance",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.hebcenter.com/events/detail/cirque-musica-holiday-wonderland-2026",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/cirque-musica-holiday-wonderland-2026",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "spurs-superhero-night-2026-12-27",
+      "title": {
+        "en": "Austin Spurs Superhero Night: Free Kids Tickets",
+        "zh": "Austin Spurs 超级英雄之夜（儿童免费票）"
+      },
+      "summary": {
+        "en": "Sunday Funday game vs. Stockton Kings at 3 p.m. (doors 2) with free kids tickets, Avengers-inspired warmups, a cape giveaway and postgame free throws for fans 14 and under.",
+        "zh": "周日亲子场对阵 Stockton Kings，15:00 开赛（14:00 入场）：儿童免费票、复仇者主题热身、送披风，14 岁及以下赛后可上场罚球。"
+      },
+      "dates": [
+        "2026-12-27"
+      ],
+      "rule": {
+        "start": "15:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed; Sunday Funday free kids tickets — see website",
+          "zh": "需购票；Sunday Funday 有儿童免费票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.hebcenter.com/events/detail/austin-spurs-vs-stockton-kings-12-27-26",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/austin-spurs-vs-stockton-kings-12-27-26",
+      "verifiedAt": "2026-12-21",
+      "verifiedBy": "https://austin.gleague.nba.com/news/austin-spurs-announce-promotional-schedule-for-2026-27-season",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "spurs-riverdragon-night-2027-01-09",
+      "title": {
+        "en": "Austin Spurs vs. Coachella Valley Lakers",
+        "zh": "Austin Spurs 主场对 Coachella Valley Lakers"
+      },
+      "summary": {
+        "en": "G League basketball at 7 p.m. (doors 6). Riverdragon Night honors the franchise's origins, with a shield giveaway for fans.",
+        "zh": "G League 篮球赛，19:00 开赛（18:00 入场）。当晚为 Riverdragon 主题夜，向球队前身致敬，向球迷送盾牌。"
+      },
+      "dates": [
+        "2027-01-09"
+      ],
+      "rule": {
+        "start": "19:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.hebcenter.com/events/detail/austin-spurs-vs-coachella-valley-1-9-27",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/austin-spurs-vs-coachella-valley-1-9-27",
+      "verifiedAt": "2026-12-21",
+      "verifiedBy": "https://austin.gleague.nba.com/news/austin-spurs-announce-promotional-schedule-for-2026-27-season",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "spurs-harry-potter-night-2027-01-31",
+      "title": {
+        "en": "Austin Spurs Harry Potter Night",
+        "zh": "Austin Spurs Harry Potter 主题夜"
+      },
+      "summary": {
+        "en": "Sunday 3 p.m. home game vs. Stockton Kings with Harry Potter-inspired warmups and a choice of house hats.",
+        "zh": "周日 15:00 主场对阵 Stockton Kings，Harry Potter 主题热身，可选学院帽。"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://austin.gleague.nba.com/news/austin-spurs-announce-promotional-schedule-for-2026-27-season",
+      "sourceUrl": "https://austin.gleague.nba.com/news/austin-spurs-announce-promotional-schedule-for-2026-27-season",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      },
+      "dates": [
+        "2027-01-31"
+      ],
+      "rule": {
+        "start": "15:00"
+      },
+      "verifiedBy": "Spurs promotional schedule (theme) + https://www.hebcenter.com/events/detail/austin-spurs-vs-stockton-kings-1-31-27 (3 p.m.)"
+    },
+    {
+      "id": "texas-stars-kids-day-2027-01-03",
+      "title": {
+        "en": "Texas Stars Kids Day Hockey",
+        "zh": "Texas Stars 冰球 Kids Day 儿童日"
+      },
+      "summary": {
+        "en": "AHL hockey vs. Rockford IceHogs with a Kids Day theme and rubber duck giveaway. Puck drop 5 p.m., doors 4.",
+        "zh": "AHL 冰球赛对阵 Rockford IceHogs，儿童日主题并赠送橡皮鸭。17:00 开赛，16:00 入场。"
+      },
+      "dates": [
+        "2027-01-03"
+      ],
+      "rule": {
+        "start": "17:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.hebcenter.com/events/detail/rockford-icehogs-vs-texas-stars-1-3-27",
+      "sourceUrl": "https://www.texasstars.com/games",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "texas-stars-pirates-princesses-2027-01-17",
+      "title": {
+        "en": "Texas Stars Pirates & Princesses Night",
+        "zh": "Texas Stars 海盗与公主主题赛"
+      },
+      "summary": {
+        "en": "Renaissance Faire-themed hockey game (Pirates & Princesses edition) vs. Milwaukee Admirals, Sunday at 5 p.m.",
+        "zh": "文艺复兴集市主题（海盗与公主版）冰球赛，对阵 Milwaukee Admirals，周日 17:00。"
+      },
+      "dates": [
+        "2027-01-17"
+      ],
+      "rule": {
+        "start": "17:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.texasstars.com/games",
+      "sourceUrl": "https://www.texasstars.com/games",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "lovb-austin-vs-minnesota-2027-01-10",
+      "title": {
+        "en": "LOVB Austin vs. LOVB Minnesota Volleyball",
+        "zh": "LOVB Austin 职业女排对 Minnesota"
+      },
+      "summary": {
+        "en": "Pro women's volleyball with the back-to-back champions LOVB Austin, Sunday at 5 p.m. (doors 4).",
+        "zh": "卫冕两连冠的 LOVB Austin 职业女排主场，周日 17:00 开赛（16:00 入场）。"
+      },
+      "dates": [
+        "2027-01-10"
+      ],
+      "rule": {
+        "start": "17:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://www.hebcenter.com/events/detail/lovb-austin-vs-lovb-minnesota-1-10-27",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/lovb-austin-vs-lovb-minnesota-1-10-27",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "phantom-of-the-opera-bass-2027",
+      "title": {
+        "en": "The Phantom of the Opera (Broadway in Austin)",
+        "zh": "The Phantom of the Opera 音乐剧巡演"
+      },
+      "summary": {
+        "en": "Touring production at Bass Concert Hall, Jan 20–31. Recommended for ages 8+; has loud sounds, gunshots, pyrotechnics and depictions of violence. About 2.5 hours.",
+        "zh": "Bass Concert Hall 巡演，1 月 20–31 日。建议 8 岁以上；有巨响、枪声、烟火和暴力情节，时长约 2.5 小时。"
+      },
+      "span": {
+        "from": "2027-01-20",
+        "to": "2027-01-31"
+      },
+      "venueName": "Bass Concert Hall",
+      "venueAddress": "2350 Robert Dedman Dr, Austin, TX 78712",
+      "city": "Austin",
+      "eventCategories": [
+        "performance"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "registration": "required",
+      "url": "https://texasperformingarts.org/event/phantom-of-the-opera-broadway-austin-2027/",
+      "sourceUrl": "https://texasperformingarts.org/event/phantom-of-the-opera-broadway-austin-2027/",
+      "verifiedAt": "2026-12-21",
+      "ages": {
+        "minMonths": 96,
+        "maxMonths": 155
+      },
+      "geo": {
+        "lat": 30.2862364,
+        "lon": -97.731243
+      }
+    },
+    {
+      "id": "bullock-free-first-sunday-2027-01",
+      "title": {
+        "en": "H-E-B Free First Sunday at the Bullock Museum",
+        "zh": "Bullock Museum 每月首个周日免费日"
+      },
+      "summary": {
+        "en": "Free exhibit admission to the Texas history galleries and special exhibition, 10 a.m.–5 p.m.",
+        "zh": "10:00–17:00 德州历史展厅和特展免费入场。"
+      },
+      "dates": [
+        "2027-01-03"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "17:00"
+      },
+      "placeId": "bullock-museum",
+      "eventCategories": [
+        "freeDay"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "registration": "none",
+      "url": "https://www.thestoryoftexas.com/events/heb-free-first-sunday-20270103/",
+      "sourceUrl": "https://www.thestoryoftexas.com/events/heb-free-first-sunday-20270103/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "science-museum-free-fourth-sunday-2026-27",
+      "title": {
+        "en": "H-E-B Free Fourth Sunday: Texas Science & Natural History Museum",
+        "zh": "Texas Science & Natural History Museum 免费周日"
+      },
+      "summary": {
+        "en": "Free museum admission for the whole family, 1–5 p.m. on Dec 27 and Jan 24. Dinosaurs, fossils and Texas wildlife on the UT campus.",
+        "zh": "12/27 和 1/24 13:00–17:00 全家免费参观。UT 校园内的恐龙、化石和德州野生动物展。"
+      },
+      "dates": [
+        "2026-12-27",
+        "2027-01-24"
+      ],
+      "rule": {
+        "start": "13:00",
+        "end": "17:00"
+      },
+      "placeId": "texas-science-natural-history",
+      "eventCategories": [
+        "freeDay",
+        "stem"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "registration": "none",
+      "url": "https://sciencemuseum.utexas.edu/events-programs/?_sfm_inPast=0",
+      "sourceUrl": "https://sciencemuseum.utexas.edu/events-programs/?_sfm_inPast=0",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "blanton-free-tuesdays-2027",
+      "title": {
+        "en": "Free Tuesdays at the Blanton Museum of Art",
+        "zh": "Blanton Museum of Art 周二免费日"
+      },
+      "summary": {
+        "en": "General admission is free every Tuesday (10 a.m.–5 p.m.); get a free ticket online or at check-in. Kids 5 and under are always free.",
+        "zh": "每周二 10:00–17:00 免费入场，需在网上或前台领免费票。5 岁及以下儿童平时也免费。"
+      },
+      "rule": {
+        "weekdays": [
+          2
+        ],
+        "start": "10:00",
+        "end": "17:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-02",
+      "isRecurringProgram": true,
+      "venueName": "Blanton Museum of Art",
+      "venueAddress": "200 E Martin Luther King Jr Blvd, Austin, TX 78705",
+      "city": "Austin",
+      "eventCategories": [
+        "freeDay",
+        "artsCrafts"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "registration": "none",
+      "url": "https://blantonmuseum.org/visit/",
+      "sourceUrl": "https://blantonmuseum.org/visit/",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.2809591,
+        "lon": -97.7374617
+      }
+    },
+    {
+      "id": "ansc-science-storytime-2027-01",
+      "title": {
+        "en": "Science Storytime at Austin Nature & Science Center",
+        "zh": "Austin Nature & Science Center 科学故事会"
+      },
+      "summary": {
+        "en": "Free drop-in story time for ages 4 and under: a science story plus meeting an animal or touching a nature object. Monday at 9:30 a.m.; no registration.",
+        "zh": "4 岁及以下免费随到随听：科学故事，还能见小动物或摸自然标本。1/11 周一 9:30，无需报名。"
+      },
+      "dates": [
+        "2027-01-11"
+      ],
+      "rule": {
+        "start": "09:30"
+      },
+      "placeId": "austin-nature-science-center",
+      "eventCategories": [
+        "storytime",
+        "stem"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "registration": "none",
+      "url": "https://www.austintexas.gov/parks/austin-nature-science-center-camps-events-and-community-programs",
+      "sourceUrl": "https://www.austintexas.gov/parks/austin-nature-science-center-camps-events-and-community-programs",
+      "verifiedAt": "2026-12-21",
+      "ages": {
+        "minMonths": 0,
+        "maxMonths": 59
+      }
+    },
+    {
+      "id": "wildflower-center-fortlandia-2026",
+      "title": {
+        "en": "Fortlandia at the Wildflower Center",
+        "zh": "Wildflower Center 的 Fortlandia 儿童树屋堡垒展"
+      },
+      "summary": {
+        "en": "Kids explore artist-built forts in the Family Garden through Jan 31. Included with admission; closed Dec 24, 25, 31 and Jan 1.",
+        "zh": "孩子可钻进爬上艺术家设计的堡垒（Family Garden），展到 1 月 31 日。含在门票内；12/24、25、31 和 1/1 闭园。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2027-01-31"
+      },
+      "placeId": "wildflower-center",
+      "eventCategories": [
+        "nature"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Included with admission",
+          "zh": "含在门票内"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "none",
+      "url": "https://www.wildflower.org/event/fortlandia-2026/",
+      "sourceUrl": "https://www.wildflower.org/event/fortlandia-2026/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "austin-zoo-sango-birthday-2026",
+      "title": {
+        "en": "Lion Sango's 13th Birthday at Austin Zoo",
+        "zh": "Austin Zoo 狮子 Sango 13 岁生日会"
+      },
+      "summary": {
+        "en": "The rescue zoo marks lion Sango's 13th birthday on Monday, Dec 28 (zoo open 9 a.m.–3 p.m.). Activity time isn't listed; admission ticket needed.",
+        "zh": "这家救助动物园在 12/28（周一，9:00–15:00 开放）为狮子 Sango 庆 13 岁生日。活动具体时间未公布，需购门票。"
+      },
+      "span": {
+        "from": "2026-12-28",
+        "to": "2026-12-28"
+      },
+      "placeId": "austin-zoo",
+      "eventCategories": [
+        "nature"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Zoo admission required",
+          "zh": "需购动物园门票"
+        }
+      },
+      "setting": "outdoor",
+      "registration": "recommended",
+      "url": "https://austinzoo.org/events/",
+      "sourceUrl": "https://austinzoo.org/events/",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "luminations-wildflower-2026",
+      "title": {
+        "en": "Luminations at the Wildflower Center",
+        "zh": "Wildflower Center 的 Luminations 灯光夜"
+      },
+      "summary": {
+        "en": "Nighttime garden light show, Dec 22–23 and 26–31 (closed Dec 24–25). Entry 5:45–7:45 p.m., ends 9 p.m.; $30 adults, $20 ages 3–12, 2 and under free.",
+        "zh": "夜间花园灯光展，12 月 22–23 日和 26–31 日开放（12/24–25 关闭）。17:45–19:45 入场，21:00 结束；成人 $30，3–12 岁 $20，2 岁及以下免费。"
+      },
+      "dates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "17:45",
+        "end": "21:00"
+      },
+      "venueName": "Lady Bird Johnson Wildflower Center",
+      "venueAddress": "4801 La Crosse Ave, Austin, TX 78739",
+      "city": "Austin",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "minUSD": 20,
+        "maxUSD": 30
+      },
+      "setting": "outdoor",
+      "url": "https://www.wildflower.org/luminations",
+      "sourceUrl": "https://www.wildflower.org/luminations",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.185667,
+        "lon": -97.873404
+      }
+    },
+    {
+      "id": "mozarts-festival-of-lights-2026",
+      "title": {
+        "en": "Mozart's Festival of Lights",
+        "zh": "Mozart's 咖啡灯光秀"
+      },
+      "summary": {
+        "en": "Music-synced light show on Lake Austin at Mozart's Coffee Roasters, shows from 6 p.m. nightly through Jan 3. General admission ticket $8; under 18 months free.",
+        "zh": "Mozart's Coffee Roasters 湖边的音乐同步灯光秀，每晚 18:00 起，演到 1 月 3 日。普通门票 $8，18 个月以下免费。"
+      },
+      "span": {
+        "from": "2026-11-21",
+        "to": "2027-01-03"
+      },
+      "venueName": "Mozart's Coffee Roasters",
+      "venueAddress": "3825 Lake Austin Blvd, Austin, TX 78703",
+      "city": "Austin",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "$8 general admission",
+          "zh": "普通票 $8"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://mozartscoffee.com/pages/annual-christmas-light-show",
+      "sourceUrl": "https://mozartscoffee.com/pages/annual-christmas-light-show",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "recommended",
+      "geo": {
+        "lat": 30.295233,
+        "lon": -97.784382
+      }
+    },
+    {
+      "id": "longhorn-lights-2026",
+      "title": {
+        "en": "Longhorn Lights",
+        "zh": "Longhorn Lights 校园灯光"
+      },
+      "summary": {
+        "en": "Orange-and-white holiday lights on the UT Austin South Mall near 21st St and University Ave, 5–10 p.m. every night through Jan 1. Free.",
+        "zh": "UT Austin South Mall（21st St 与 University Ave 附近）的橙白节日灯光，每晚 17:00–22:00，亮到 1 月 1 日。免费。"
+      },
+      "span": {
+        "from": "2026-11-17",
+        "to": "2027-01-01"
+      },
+      "venueName": "UT Austin South Mall",
+      "city": "Austin",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.utexas.edu/longhornlights",
+      "sourceUrl": "https://www.utexas.edu/longhornlights",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.283921,
+        "lon": -97.739627
+      }
+    },
+    {
+      "id": "peppermint-in-the-park-2026",
+      "title": {
+        "en": "Peppermint in the Park",
+        "zh": "Peppermint in the Park 圣诞乐园"
+      },
+      "summary": {
+        "en": "Holiday event at COTALAND (Circuit of The Americas) running through Jan 3 on scheduled operating days; check the park calendar before going. Tickets sold online.",
+        "zh": "COTALAND（Circuit of The Americas）的节日活动，持续到 1 月 3 日，仅营业日开放，出发前请查官网日历。门票网上购买。"
+      },
+      "span": {
+        "from": "2026-11-20",
+        "to": "2027-01-03"
+      },
+      "venueName": "COTALAND at Circuit of The Americas",
+      "city": "Austin",
+      "eventCategories": [
+        "holiday",
+        "festival"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets required — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://cotaland.com/celebrate-the-holidays-at-cotaland-with-peppermint-in-the-park/",
+      "sourceUrl": "https://cotaland.com/celebrate-the-holidays-at-cotaland-with-peppermint-in-the-park/",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.135631,
+        "lon": -97.63662
+      }
+    },
+    {
+      "id": "blue-genie-art-bazaar-2026",
+      "title": {
+        "en": "Blue Genie Art Bazaar",
+        "zh": "Blue Genie Art Bazaar 节日艺术市集"
+      },
+      "summary": {
+        "en": "Indoor holiday art market with local and regional makers, open daily through Dec 24 (10 a.m.–10 p.m.; closes 4 p.m. Dec 24). Free entry and parking.",
+        "zh": "本地及周边手作人的室内节日艺术市集，每天开到 12 月 24 日（10:00–22:00，12/24 16:00 结束）。免费入场和停车。"
+      },
+      "span": {
+        "from": "2026-11-13",
+        "to": "2026-12-24"
+      },
+      "venueName": "Blue Genie Art Bazaar",
+      "venueAddress": "6100 Airport Blvd, Austin, TX 78752",
+      "city": "Austin",
+      "eventCategories": [
+        "market",
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "url": "https://bluegenieartbazaar.com/",
+      "sourceUrl": "https://calendar.austinchronicle.com/event/blue-genie-art-bazaar-26th-annual-holiday-market-14334925",
+      "verifiedBy": "calendar.austinchronicle.com listing (dates, hours, free) + zapplication.org organizer vendor call ID 14507 (open daily Nov 13–Dec 24, address)",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "austins-new-year-2026",
+      "title": {
+        "en": "Austin's New Year at Auditorium Shores",
+        "zh": "Austin's New Year 跨年庆祝（Auditorium Shores）"
+      },
+      "summary": {
+        "en": "The city's free all-ages New Year's Eve party with Shakey Graves headlining; gates 6 p.m., fireworks at midnight over Lady Bird Lake.",
+        "zh": "市政府主办的免费全年龄跨年活动，Shakey Graves 压轴演出；18:00 开门，午夜在 Lady Bird Lake 上空放烟花。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "18:00"
+      },
+      "venueName": "Auditorium Shores",
+      "venueAddress": "900 W Riverside Dr, Austin, TX 78704",
+      "city": "Austin",
+      "eventCategories": [
+        "holiday",
+        "festival",
+        "performance"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://theaustinnewsletter.com/guides/new-years-eve-in-austin",
+      "sourceUrl": "https://austin.culturemap.com/news/city-life/new-years-eve-events-2026/",
+      "verifiedBy": "austin.culturemap.com (free, venue address, Shakey Graves) + theaustinnewsletter.com (6 p.m. gates, midnight fireworks, free all ages); city page refused access",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.260241,
+        "lon": -97.750099
+      }
+    },
+    {
+      "id": "pinballz-noon-years-eve-lake-creek-2026",
+      "title": {
+        "en": "Noon Year's Eve at Pinballz Lake Creek",
+        "zh": "Pinballz Lake Creek 中午跨年派对"
+      },
+      "summary": {
+        "en": "Daytime countdown for kids on Dec 31: check-in from 10 a.m., balloon drop at noon. Kids $15, VIP $20 ($5 more at the door); adults need no ticket.",
+        "zh": "12 月 31 日的儿童中午倒数：10:00 起签到，12:00 气球雨。儿童 $15、VIP $20（现场购票加 $5），大人无需购票。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "venueName": "Pinballz Lake Creek",
+      "venueAddress": "13729 Research Blvd, Austin, TX 78750",
+      "city": "Austin",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "minUSD": 15,
+        "maxUSD": 25
+      },
+      "setting": "indoor",
+      "url": "https://pinballz.com/events/noon-years-eve-2026-pinballz-lake-creek/",
+      "sourceUrl": "https://pinballz.com/events/noon-years-eve-2026-pinballz-lake-creek/",
+      "verifiedAt": "2026-12-21",
+      "registration": "recommended",
+      "geo": {
+        "lat": 30.458927,
+        "lon": -97.79077
+      }
+    },
+    {
+      "id": "pinballz-noon-years-eve-kingdom-2026",
+      "title": {
+        "en": "Noon Year's Eve at Pinballz Kingdom",
+        "zh": "Pinballz Kingdom 中午跨年派对"
+      },
+      "summary": {
+        "en": "Daytime countdown for kids on Dec 31: check-in from 10 a.m., balloon drop at noon. Kids $15, VIP $20 ($5 more at the door); adults need no ticket.",
+        "zh": "12 月 31 日的儿童中午倒数：10:00 起签到，12:00 气球雨。儿童 $15、VIP $20（现场购票加 $5），大人无需购票。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "venueName": "Pinballz Kingdom",
+      "venueAddress": "15201 S IH-35, Buda, TX 78610",
+      "city": "Buda",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "minUSD": 15,
+        "maxUSD": 25
+      },
+      "setting": "indoor",
+      "url": "https://pinballz.com/events/noon-years-eve-2026-pinballz-kingdom/",
+      "sourceUrl": "https://pinballz.com/events/noon-years-eve-2026-pinballz-kingdom/",
+      "verifiedAt": "2026-12-21",
+      "registration": "recommended",
+      "geo": {
+        "lat": 30.057304,
+        "lon": -97.835366
+      }
+    },
+    {
+      "id": "sfc-sunset-valley-saturdays",
+      "title": {
+        "en": "SFC Farmers' Market at Sunset Valley",
+        "zh": "SFC Farmers' Market Sunset Valley 周六农夫市集"
+      },
+      "summary": {
+        "en": "Saturday farmers market at Toney Burger Center, 9 a.m.–1 p.m., year-round and rain or shine, with free parking. The downtown SFC market closed in December.",
+        "zh": "Toney Burger Center 的周六农夫市集，9:00–13:00，全年风雨无阻，免费停车。SFC 市中心市集已于 12 月停办。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "venueName": "Toney Burger Center",
+      "venueAddress": "3200 Jones Rd, Austin, TX 78745",
+      "city": "Austin",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://sustainablefoodcenter.org/farmers-market",
+      "sourceUrl": "https://sustainablefoodcenter.org/farmers-market",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.230461,
+        "lon": -97.809752
+      }
+    },
+    {
+      "id": "barton-creek-farmers-market-saturdays",
+      "title": {
+        "en": "Barton Creek Farmers Market",
+        "zh": "Barton Creek Farmers Market 周六农夫市集"
+      },
+      "summary": {
+        "en": "Saturday market with produce, prepared food and crafts at Barton Creek Square, 9 a.m.–1 p.m., rain or shine (skipped only if Christmas falls on a Saturday).",
+        "zh": "Barton Creek Square 的周六市集，有农产品、熟食和手工艺品，9:00–13:00，风雨无阻（仅当圣诞节是周六时停市）。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "venueName": "Barton Creek Square",
+      "venueAddress": "2901 S Capital of Texas Hwy, Austin, TX 78746",
+      "city": "Austin",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://bartoncreekfarmersmarket.org/",
+      "sourceUrl": "https://bartoncreekfarmersmarket.org/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.257812,
+        "lon": -97.80815
+      }
+    },
+    {
+      "id": "aarc-new-years-makers-market-2027",
+      "title": {
+        "en": "AARC New Year's Makers Market",
+        "zh": "AARC 新年手作市集"
+      },
+      "summary": {
+        "en": "Free family-friendly market with about 30 local AAPI creatives, makers and cottage bakers. Registration encouraged; limited free parking.",
+        "zh": "免费亲子市集，约 30 位本地亚太裔创作者、手作人和家庭烘焙摊主。建议提前登记；免费停车位有限。"
+      },
+      "dates": [
+        "2027-01-30"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "venueName": "Asian American Resource Center",
+      "venueAddress": "8401 Cameron Rd, Austin, TX 78754",
+      "city": "Austin",
+      "eventCategories": [
+        "market",
+        "festival"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.austintexas.gov/aarc/asian-american-resource-center-event-calendar",
+      "sourceUrl": "https://www.austintexas.gov/aarc/asian-american-resource-center-event-calendar",
+      "verifiedAt": "2026-12-21",
+      "registration": "recommended",
+      "geo": {
+        "lat": 30.339889,
+        "lon": -97.680891
+      }
+    },
+    {
+      "id": "aarc-indian-dance-festival-2027",
+      "title": {
+        "en": "Austin Indian Dance Festival",
+        "zh": "Austin Indian Dance Festival 印度舞蹈节"
+      },
+      "summary": {
+        "en": "Free, family-friendly showcase of local dance groups at the Asian American Resource Center, open to all.",
+        "zh": "Asian American Resource Center 的免费亲子舞蹈节，展示本地舞蹈团体，欢迎所有人。"
+      },
+      "dates": [
+        "2027-01-31"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "13:00"
+      },
+      "venueName": "Asian American Resource Center",
+      "venueAddress": "8401 Cameron Rd, Austin, TX 78754",
+      "city": "Austin",
+      "eventCategories": [
+        "festival",
+        "performance"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "url": "https://www.austintexas.gov/aarc/asian-american-resource-center-event-calendar",
+      "sourceUrl": "https://www.austintexas.gov/aarc/asian-american-resource-center-event-calendar",
+      "verifiedAt": "2026-12-21",
+      "registration": "recommended",
+      "geo": {
+        "lat": 30.339889,
+        "lon": -97.680891
+      }
+    },
+    {
+      "id": "mckinney-falls-first-day-hike-2027",
+      "title": {
+        "en": "First Day Hikes at McKinney Falls",
+        "zh": "McKinney Falls 元旦徒步"
+      },
+      "summary": {
+        "en": "New Year's Day guided afternoon hike on the 2.8-mile Onion Creek trail at your own pace. Free with park entry ($6 adults, 12 and under free).",
+        "zh": "元旦下午在 2.8 英里的 Onion Creek 步道按自己节奏徒步。活动免费，需付公园门票（成人 $6，12 岁及以下免费）。"
+      },
+      "dates": [
+        "2027-01-01"
+      ],
+      "rule": {
+        "start": "13:00",
+        "end": "14:30"
+      },
+      "venueName": "McKinney Falls State Park",
+      "city": "Austin",
+      "eventCategories": [
+        "festival",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Park entry: $6 adults, 12 and under free",
+          "zh": "公园门票：成人 $6，12 岁及以下免费"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://tpwd.texas.gov/calendar/mckinney-falls/first-day-hike-2027-afternoon-guided-hike",
+      "sourceUrl": "https://tpwd.texas.gov/calendar/mckinney-falls/first-day-hike-2027-afternoon-guided-hike",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.18381,
+        "lon": -97.723465
+      }
+    },
+    {
+      "id": "bastrop-river-of-lights-2026",
+      "title": {
+        "en": "Bastrop River of Lights",
+        "zh": "Bastrop River of Lights 河畔灯光"
+      },
+      "summary": {
+        "en": "Free holiday lights along the June Hill Pape Riverwalk at Fisherman's Park, nightly from dusk to about 10 p.m. through Jan 4.",
+        "zh": "Fisherman's Park 的 June Hill Pape Riverwalk 河畔节日灯光，每晚黄昏到约 22:00，亮到 1 月 4 日。免费。"
+      },
+      "span": {
+        "from": "2026-11-27",
+        "to": "2027-01-04"
+      },
+      "venueName": "Fisherman's Park",
+      "city": "Bastrop",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.discoverbastroptx.org/events/lost-pines-christmas/bastrop-river-of-lights/",
+      "sourceUrl": "https://www.discoverbastroptx.org/events/lost-pines-christmas/bastrop-river-of-lights/",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "bastrop-1832-farmers-market-saturdays",
+      "title": {
+        "en": "Bastrop 1832 Farmers Market",
+        "zh": "Bastrop 1832 Farmers Market 周六农夫市集"
+      },
+      "summary": {
+        "en": "Saturday farmers market at 1302 Chestnut St, 10 a.m.–2 p.m. Holiday-week changes aren't posted — check before you go.",
+        "zh": "1302 Chestnut St 的周六农夫市集，10:00–14:00。官网未注明节日周安排，出发前请确认。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "venueName": "Bastrop 1832 Farmers Market",
+      "venueAddress": "1302 Chestnut St, Bastrop, TX 78602",
+      "city": "Bastrop",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://www.discoverbastroptx.org/event/bastrop-1832-farmers-market/18/",
+      "sourceUrl": "https://www.discoverbastroptx.org/event/bastrop-1832-farmers-market/18/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.11095,
+        "lon": -97.31224
+      }
+    },
+    {
+      "id": "bastrop-mardi-gras-2027",
+      "title": {
+        "en": "Bastrop Mardi Gras Festival",
+        "zh": "Bastrop Mardi Gras 嘉年华"
+      },
+      "summary": {
+        "en": "Downtown festival on Saturday: 10 a.m. umbrella parade, gumbo cook-off, chicken chase at 12:30, live Cajun music and a 6 p.m. lighted parade.",
+        "zh": "周六市中心节庆：10:00 雨伞游行、gumbo 比赛、12:30 追鸡活动、现场 Cajun 音乐，18:00 灯光游行。"
+      },
+      "dates": [
+        "2027-01-23"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "22:00"
+      },
+      "venueName": "Historic Downtown Bastrop",
+      "city": "Bastrop",
+      "eventCategories": [
+        "festival"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Admission not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://www.discoverbastroptx.org/events/bastrop-mardi-gras-festival/",
+      "sourceUrl": "https://www.discoverbastroptx.org/events/bastrop-mardi-gras-festival/",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "bastrop-sp-holiday-scavenger-hunt-2026",
+      "title": {
+        "en": "Fa La La Through The Forest Scavenger Hunt",
+        "zh": "Bastrop State Park 节日寻宝"
+      },
+      "summary": {
+        "en": "Self-guided family hunt following clues on ornaments hidden around the park, through Jan 10. Start at headquarters; bring a camera and park maps.",
+        "zh": "自助亲子寻宝：按公园里挂饰上的线索一路找到宝藏，到 1 月 10 日。从公园总部出发，带上相机和地图。"
+      },
+      "span": {
+        "from": "2026-11-21",
+        "to": "2027-01-10"
+      },
+      "venueName": "Bastrop State Park",
+      "venueAddress": "100 Park Road 1A, Bastrop, TX 78602",
+      "city": "Bastrop",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Park entry: $5 per person 13+, 12 and under free",
+          "zh": "公园门票：13 岁及以上 $5，12 岁及以下免费"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://tpwd.texas.gov/calendar/bastrop/fa-la-la-through-pines-scavenger-hunt",
+      "sourceUrl": "https://tpwd.texas.gov/calendar/bastrop/fa-la-la-through-pines-scavenger-hunt",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.116358,
+        "lon": -97.212594
+      }
+    },
+    {
+      "id": "bastrop-sp-first-day-2027",
+      "title": {
+        "en": "First Day Hikes at Bastrop State Park",
+        "zh": "Bastrop State Park 元旦徒步"
+      },
+      "summary": {
+        "en": "Self-guided New Year's Day hikes from 8:30 a.m. with stickers for hikers, plus a drop-in bird sit with loaner binoculars until noon.",
+        "zh": "元旦 8:30 起自助徒步，走完可领贴纸；另有随到随参加的观鸟活动（可借望远镜），到中午结束。"
+      },
+      "dates": [
+        "2027-01-01"
+      ],
+      "rule": {
+        "start": "08:30",
+        "end": "17:00"
+      },
+      "venueName": "Bastrop State Park",
+      "venueAddress": "100 Park Road 1A, Bastrop, TX 78602",
+      "city": "Bastrop",
+      "eventCategories": [
+        "festival",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Park entry: $5 per person 13+, 12 and under free",
+          "zh": "公园门票：13 岁及以上 $5，12 岁及以下免费"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://tpwd.texas.gov/calendar/bastrop/first-day-hike",
+      "sourceUrl": "https://tpwd.texas.gov/calendar/bastrop/first-day-hike",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.116358,
+        "lon": -97.212594
+      }
+    },
+    {
+      "id": "lockhart-farmers-artisans-market-saturdays",
+      "title": {
+        "en": "Farmers and Artisans Market of Lockhart",
+        "zh": "Lockhart 农夫与手作市集"
+      },
+      "summary": {
+        "en": "Saturday market around the Caldwell County Courthouse, 9 a.m.–2:30 p.m. in winter, weather permitting. Holiday-week changes aren't posted.",
+        "zh": "Caldwell County Courthouse 周边的周六市集，冬季 9:00–14:30，视天气而定。官网未注明节日周安排。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "09:00",
+        "end": "14:30"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "venueName": "Caldwell County Courthouse Square",
+      "venueAddress": "Main St & Market St, Lockhart, TX 78644",
+      "city": "Lockhart",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://www.farmersartisansmarketlockhart.com/",
+      "sourceUrl": "https://www.farmersartisansmarketlockhart.com/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 29.88435,
+        "lon": -97.671832
+      }
+    },
+    {
+      "id": "lockhart-sp-first-day-2027",
+      "title": {
+        "en": "First Day Hikes at Lockhart State Park",
+        "zh": "Lockhart State Park 元旦徒步"
+      },
+      "summary": {
+        "en": "New Year's Day options include an easy half-mile bird walk at 8:30 a.m., a ranger bug walk at 2 p.m. and self-guided trails. All ages, no registration for the walks.",
+        "zh": "元旦可选：8:30 半英里轻松观鸟、14:00 护林员带队找昆虫，或自助走步道。全年龄，带队活动无需报名。"
+      },
+      "dates": [
+        "2027-01-01"
+      ],
+      "rule": {
+        "start": "08:30",
+        "end": "17:00"
+      },
+      "venueName": "Lockhart State Park",
+      "city": "Lockhart",
+      "eventCategories": [
+        "festival",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Park entry: $3 adults, 12 and under free",
+          "zh": "公园门票：成人 $3，12 岁及以下免费"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://tpwd.texas.gov/calendar/lockhart/hikes/copy2_of_bird-walk-1",
+      "sourceUrl": "https://tpwd.texas.gov/calendar/lockhart/hikes/copy2_of_bird-walk-1",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 29.851776,
+        "lon": -97.698313
+      }
+    },
+    {
+      "id": "lockhart-sp-rock-id-hike-2027",
+      "title": {
+        "en": "Rock ID Hike at Lockhart State Park",
+        "zh": "Lockhart State Park 认石头徒步"
+      },
+      "summary": {
+        "en": "Ranger hike to identify common Central Texas rocks, with ID guides provided. About 3/4 mile on moderate terrain; all ages, no registration.",
+        "zh": "护林员带队认识德州中部常见岩石，提供识别图鉴。约 3/4 英里中等难度路段，全年龄，无需报名。"
+      },
+      "dates": [
+        "2027-01-23"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "11:00"
+      },
+      "venueName": "Lockhart State Park",
+      "city": "Lockhart",
+      "eventCategories": [
+        "stem"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Park entry: $3 adults, 12 and under free",
+          "zh": "公园门票：成人 $3，12 岁及以下免费"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://tpwd.texas.gov/calendar/lockhart/hikes/rock-id-hike",
+      "sourceUrl": "https://tpwd.texas.gov/calendar/lockhart/hikes/rock-id-hike",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 29.851776,
+        "lon": -97.698313
+      }
+    },
+    {
+      "id": "san-marcos-mlk-family-education-day-2027",
+      "title": {
+        "en": "MLK Family Education Day",
+        "zh": "MLK 纪念亲子学习日"
+      },
+      "summary": {
+        "en": "Dunbar Heritage Association's learning day at San Marcos Public Library, where parents and kids take part together. Register online in advance.",
+        "zh": "Dunbar Heritage Association 在 San Marcos Public Library 举办的学习日，家长和孩子一起参加。需提前网上登记。"
+      },
+      "dates": [
+        "2027-01-16"
+      ],
+      "rule": {
+        "start": "10:30",
+        "end": "13:30"
+      },
+      "venueName": "San Marcos Public Library",
+      "venueAddress": "625 E Hopkins St, San Marcos, TX 78666",
+      "city": "San Marcos",
+      "eventCategories": [
+        "festival",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://dhasmtx.com/2026/12/03/mlk-walk-celebration-2027-still-here/",
+      "sourceUrl": "https://dhasmtx.com/2026/12/03/mlk-walk-celebration-2027-still-here/",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 29.885612,
+        "lon": -97.931658
+      }
+    },
+    {
+      "id": "san-marcos-mlk-walk-2027",
+      "title": {
+        "en": "San Marcos MLK Walk & Celebration",
+        "zh": "San Marcos MLK 纪念游行"
+      },
+      "summary": {
+        "en": "Wreath-laying at 9:30 a.m. at the LBJ/MLK Crossroads Memorial, silent walk to the courthouse square and a short program, then a reception with food and music.",
+        "zh": "9:30 在 LBJ/MLK Crossroads Memorial 献花圈，静默步行到法院广场举行简短仪式，之后有含餐食和音乐的招待会。"
+      },
+      "dates": [
+        "2027-01-18"
+      ],
+      "rule": {
+        "start": "09:30"
+      },
+      "venueName": "LBJ/MLK Crossroads Memorial",
+      "venueAddress": "MLK Dr & LBJ Dr, San Marcos, TX 78666",
+      "city": "San Marcos",
+      "eventCategories": [
+        "festival",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://dhasmtx.com/2026/12/03/mlk-walk-celebration-2027-still-here/",
+      "sourceUrl": "https://dhasmtx.com/2026/12/03/mlk-walk-celebration-2027-still-here/",
+      "verifiedBy": "dhasmtx.com (organizer, 2027 post) + stelos.org Bobcat Bucket List (Mon Jan 18, 2027, 9:30 a.m.)",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "kyle-library-noon-years-eve-2026",
+      "title": {
+        "en": "Noon Year's Eve at Kyle Public Library",
+        "zh": "Kyle Public Library 中午跨年派对"
+      },
+      "summary": {
+        "en": "Library dance party with crafts and activities for ages 0–12 on Dec 31.",
+        "zh": "12 月 31 日图书馆的儿童舞会，有手工和游戏，适合 0–12 岁。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "11:30"
+      },
+      "venueName": "Kyle Public Library",
+      "venueAddress": "550 Scott St, Kyle, TX 78640",
+      "city": "Kyle",
+      "ages": {
+        "minMonths": 0,
+        "maxMonths": 155
+      },
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://kyletxnews.com/tis-the-season-to-get-out-and-about-in-kyle/",
+      "sourceUrl": "https://kyletxnews.com/tis-the-season-to-get-out-and-about-in-kyle/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 29.987578,
+        "lon": -97.883067
+      }
+    },
+    {
+      "id": "emilyann-trail-of-lights-2026",
+      "title": {
+        "en": "EmilyAnn Trail of Lights",
+        "zh": "EmilyAnn Trail of Lights 灯光步道"
+      },
+      "summary": {
+        "en": "Free walk-through lights at EmilyAnn Theatre & Gardens, from 6 p.m. nightly through Dec 30 (walking trail only Dec 24–25). Suggested donation $20 per family.",
+        "zh": "EmilyAnn Theatre & Gardens 的免费步行灯光，每晚 18:00 起到 12 月 30 日（12/24–25 仅开放步道）。建议每户捐 $20。"
+      },
+      "span": {
+        "from": "2026-11-28",
+        "to": "2026-12-30"
+      },
+      "venueName": "EmilyAnn Theatre & Gardens",
+      "venueAddress": "1101 FM 2325, Wimberley, TX 78676",
+      "city": "Wimberley",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.emilyann.org/trailoflights.html",
+      "sourceUrl": "https://www.emilyann.org/trailoflights.html",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "western-wonderland-dripping-springs-2026",
+      "title": {
+        "en": "Western Wonderland",
+        "zh": "Western Wonderland 冬季乐园（Dripping Springs）"
+      },
+      "summary": {
+        "en": "Ice rink and trail of lights at Dripping Springs Ranch Park through Jan 3, usually 11 a.m.–9 p.m. (to 6 p.m. Dec 24 and Jan 1; closed Christmas Day). Skating is ticketed.",
+        "zh": "Dripping Springs Ranch Park 的溜冰场和灯光步道，到 1 月 3 日，通常 11:00–21:00（12/24 和 1/1 到 18:00，圣诞节关闭）。溜冰需购票。"
+      },
+      "span": {
+        "from": "2026-11-27",
+        "to": "2027-01-03"
+      },
+      "venueName": "Dripping Springs Ranch Park",
+      "venueAddress": "1042 Event Center Dr, Dripping Springs, TX 78620",
+      "city": "Dripping Springs",
+      "eventCategories": [
+        "holiday",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Skating ticketed — see website",
+          "zh": "溜冰需购票，见官网"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://www.drippingspringstx.gov/225/Western-Wonderland",
+      "sourceUrl": "https://www.drippingspringstx.gov/270/Hometown-Holidays",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.218886,
+        "lon": -98.087859
+      }
+    },
+    {
+      "id": "lakeway-trail-of-lights-2026",
+      "title": {
+        "en": "Lakeway Trail of Lights",
+        "zh": "Lakeway Trail of Lights 灯光步道"
+      },
+      "summary": {
+        "en": "Free light trail behind City Hall, nightly 6 p.m.–midnight through Jan 1. Use the City Hall lot for stroller access.",
+        "zh": "市政厅后的免费灯光步道，每晚 18:00–24:00，到 1 月 1 日。推婴儿车请从市政厅停车场进入。"
+      },
+      "span": {
+        "from": "2026-12-04",
+        "to": "2027-01-01"
+      },
+      "venueName": "Lakeway City Hall",
+      "venueAddress": "1102 Lohmans Crossing Rd, Lakeway, TX 78734",
+      "city": "Lakeway",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.lakeway-tx.gov/721/Trail-of-Lights",
+      "sourceUrl": "https://www.lakeway-tx.gov/721/Trail-of-Lights",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "lakeway-polar-bear-plunge-2026",
+      "title": {
+        "en": "Polar Bear Plunge",
+        "zh": "Lakeway 跨年冬泳滑梯"
+      },
+      "summary": {
+        "en": "New Year's Eve morning ride down the big slide into the pool at Lakeway Swim Center, with hot cocoa after.",
+        "zh": "12 月 31 日上午在 Lakeway Swim Center 从大滑梯滑入泳池，结束后喝热可可。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "venueName": "Lakeway Swim Center",
+      "venueAddress": "3103 Lakeway Blvd, Lakeway, TX 78734",
+      "city": "Lakeway",
+      "eventCategories": [
+        "holiday",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://www.lakeway-tx.gov/2034/Polar-Bear-Plunge",
+      "sourceUrl": "https://www.lakeway-tx.gov/2034/Polar-Bear-Plunge",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.351396,
+        "lon": -97.994205
+      }
+    },
+    {
+      "id": "bee-cave-on-ice-2026",
+      "title": {
+        "en": "Bee Cave on Ice",
+        "zh": "Bee Cave on Ice 户外溜冰场"
+      },
+      "summary": {
+        "en": "Seasonal rink behind Bee Cave City Hall through Jan 18; hours vary by day. $16 plus tax with skate rental.",
+        "zh": "Bee Cave 市政厅后的季节性溜冰场，开到 1 月 18 日，每天时间不同。$16（另加税），含冰鞋。"
+      },
+      "span": {
+        "from": "2026-11-13",
+        "to": "2027-01-18"
+      },
+      "venueName": "Bee Cave City Hall",
+      "venueAddress": "4000 Galleria Pkwy, Bee Cave, TX 78738",
+      "city": "Bee Cave",
+      "eventCategories": [
+        "sports",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "minUSD": 11,
+        "maxUSD": 16
+      },
+      "setting": "outdoor",
+      "url": "https://www.beecavetexas.gov/residents/events/bee_cave_on_ice/index.php",
+      "sourceUrl": "https://www.beecavetexas.gov/residents/events/bee_cave_on_ice/index.php",
+      "featured": true,
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.308389,
+        "lon": -97.939934
+      }
+    },
+    {
+      "id": "tinplate-trackers-train-exhibit-2026",
+      "title": {
+        "en": "Tinplate Trackers Holiday Model Train Exhibit",
+        "zh": "Tinplate Trackers 节日模型火车展"
+      },
+      "summary": {
+        "en": "Free model train display at Hill Country Galleria, Suite T-125, noon–5 p.m. on Dec 22–23, 26–27, 29–31 and Jan 1–3.",
+        "zh": "Hill Country Galleria T-125 的免费模型火车展，12/22–23、26–27、29–31 及 1/1–3 的 12:00–17:00 开放。"
+      },
+      "dates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "rule": {
+        "start": "12:00",
+        "end": "17:00"
+      },
+      "venueName": "Hill Country Galleria",
+      "venueAddress": "12700 Hill Country Blvd, Suite T-125, Bee Cave, TX 78738",
+      "city": "Bee Cave",
+      "eventCategories": [
+        "holiday",
+        "stem"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "url": "https://www.hillcountrygalleria.com/event/47044-tinplate-trackers-model-train-show",
+      "sourceUrl": "https://www.hillcountrygalleria.com/event/47044-tinplate-trackers-model-train-show",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.309169,
+        "lon": -97.939987
+      }
+    },
+    {
+      "id": "bee-cave-farmers-market-sundays",
+      "title": {
+        "en": "Bee Cave Farmers Market",
+        "zh": "Bee Cave Farmers Market 周日农夫市集"
+      },
+      "summary": {
+        "en": "Sunday market in the Hill Country Galleria central plaza, 10 a.m.–2 p.m., with local food, produce and baked goods.",
+        "zh": "Hill Country Galleria 中央广场的周日市集，10:00–14:00，有本地食品、蔬果和烘焙。"
+      },
+      "rule": {
+        "weekdays": [
+          7
+        ],
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "venueName": "Hill Country Galleria",
+      "venueAddress": "13420 Galleria Circle, Bee Cave, TX 78738",
+      "city": "Bee Cave",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "isRecurringProgram": true,
+      "url": "https://www.beecavefarmersmarket.com/",
+      "sourceUrl": "https://www.pennyvproductions.com/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none"
+    },
+    {
+      "id": "trail-of-cheer-crossover-2026",
+      "title": {
+        "en": "Trail of Cheer at The Fieldhouse",
+        "zh": "The Fieldhouse Trail of Cheer 节日步道"
+      },
+      "summary": {
+        "en": "Free walk-through of Christmas decorations and photo spots, no tickets needed. Open Mon–Thu 2 p.m.–midnight, Fri–Sun 11 a.m.–midnight through Jan 10; food and drinks sold on site.",
+        "zh": "免费的圣诞装饰步道和拍照点，无需门票。1 月 10 日前开放：周一至周四 14:00–24:00，周五至周日 11:00–24:00；现场另售餐饮。"
+      },
+      "span": {
+        "from": "2026-12-22",
+        "to": "2027-01-10"
+      },
+      "venueName": "The Fieldhouse at The Crossover",
+      "venueAddress": "1717 Scottsdale Dr, Cedar Park, TX 78641",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.thefieldhousetexas.com/",
+      "sourceUrl": "https://fun4austinkids.com/Whats-Happening/Holiday-Lights-and-Displays/Fieldhouse-at-The-Crossover-The-Trail-of-Cheer/View-details",
+      "verifiedBy": "Venue site refused automated access. fun4austinkids.com listing (Nov 20–Jan 10, hours, free) + The Crossover's event page https://crossovertx.com/events/bazaar-at-the-bar-holiday-market-at-fieldhouse/ (free Trail of Cheer walk-through at The Fieldhouse)",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.5480488,
+        "lon": -97.814527
+      }
+    },
+    {
+      "id": "backyard-bethlehem-cedar-park-2026",
+      "title": {
+        "en": "Backyard Bethlehem (Mi abuelo y yo)",
+        "zh": "Backyard Bethlehem 后院伯利恒村（Mi abuelo y yo）"
+      },
+      "summary": {
+        "en": "A family's large handmade nativity village in their backyard, free with no tickets. Open 6–10 p.m. Fri–Sun (Dec 25–27 and Jan 1–3), plus a last night Tue Jan 5; closed Dec 24. Street parking.",
+        "zh": "一户人家在后院手工搭建的大型圣诞伯利恒村，免费、无需门票。周五至周日 18:00–22:00（12 月 25–27 日、1 月 1–3 日），1 月 5 日周二最后一晚；12 月 24 日关闭。路边停车。"
+      },
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-05"
+      ],
+      "rule": {
+        "start": "18:00",
+        "end": "22:00"
+      },
+      "venueName": "Backyard Bethlehem (private home)",
+      "venueAddress": "3012 Great Valley Drive, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://miabueloyyo.com/",
+      "sourceUrl": "https://miabueloyyo.com/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.4624534,
+        "lon": -97.8161446
+      }
+    },
+    {
+      "id": "fieldhouse-movie-night-2026-12-22",
+      "title": {
+        "en": "Holiday Movie Night at The Fieldhouse",
+        "zh": "The Fieldhouse 圣诞露天电影夜"
+      },
+      "summary": {
+        "en": "Free outdoor Christmas movie on a 22-foot screen with free popcorn and a hot cocoa bar. Bring blankets or lawn chairs.",
+        "zh": "免费露天圣诞电影（22 英尺大屏），提供免费爆米花，设热可可吧。请自带毯子或折叠椅。"
+      },
+      "dates": [
+        "2026-12-22"
+      ],
+      "rule": {
+        "start": "19:00",
+        "end": "22:00"
+      },
+      "venueName": "The Fieldhouse at The Crossover",
+      "venueAddress": "1717 Scottsdale Dr, Cedar Park, TX 78641",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://crossovertx.com/events/movies-at-the-house-holiday-movie-nights/",
+      "sourceUrl": "https://crossovertx.com/events/movies-at-the-house-holiday-movie-nights/",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5480488,
+        "lon": -97.814527
+      }
+    },
+    {
+      "id": "ice-field-silent-night-skate-2026",
+      "title": {
+        "en": "Silent Night Evening Skate",
+        "zh": "Ice & Field 节日晚场滑冰 Silent Night Skate"
+      },
+      "summary": {
+        "en": "Holiday evening skating session at Ice & Field at The Crossover. Register online.",
+        "zh": "Ice & Field at The Crossover 的节日晚场滑冰，需在线报名。"
+      },
+      "dates": [
+        "2026-12-23"
+      ],
+      "rule": {
+        "start": "18:30",
+        "end": "20:30"
+      },
+      "venueName": "Ice & Field at The Crossover",
+      "venueAddress": "1717 Scottsdale Dr, Cedar Park, TX 78641",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "holiday",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "See website for price",
+          "zh": "价格见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://crossovertx.com/events/silent-night-evening-skate-2/",
+      "sourceUrl": "https://crossovertx.com/events/silent-night-evening-skate-2/",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.5480488,
+        "lon": -97.814527
+      }
+    },
+    {
+      "id": "austin-spurs-mlk-matinee-2027-01-18",
+      "title": {
+        "en": "Austin Spurs vs. Rip City Remix (MLK Day matinee)",
+        "zh": "Austin Spurs 对 Rip City Remix（MLK Day 下午场）"
+      },
+      "summary": {
+        "en": "School-holiday afternoon basketball game on MLK Day.",
+        "zh": "MLK Day 假日下午的篮球赛，适合放假的孩子。"
+      },
+      "dates": [
+        "2027-01-18"
+      ],
+      "rule": {
+        "start": "15:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets via H-E-B Center — see website",
+          "zh": "H-E-B Center 购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://www.hebcenter.com/events/detail/austin-spurs-vs-rip-city-1-18-27",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/austin-spurs-vs-rip-city-1-18-27",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "austin-spurs-evening-games-2027-01",
+      "title": {
+        "en": "Austin Spurs Home Games",
+        "zh": "Austin Spurs 主场晚间比赛"
+      },
+      "summary": {
+        "en": "G League basketball at H-E-B Center, 7 p.m. home games on Jan 8, 15, 22 and 28.",
+        "zh": "H-E-B Center 的 G League 篮球主场赛，1 月 8、15、22、28 日 19:00 开赛。"
+      },
+      "dates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22",
+        "2027-01-28"
+      ],
+      "rule": {
+        "start": "19:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets via H-E-B Center — see website",
+          "zh": "H-E-B Center 购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://www.hebcenter.com/events/detail/austin-spurs-vs-coachella-valley-1-8-27",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/austin-spurs-vs-coachella-valley-1-8-27",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "texas-stars-saturday-friday-2027-01",
+      "title": {
+        "en": "Texas Stars Hockey Home Games",
+        "zh": "Texas Stars 冰球主场比赛"
+      },
+      "summary": {
+        "en": "7 p.m. AHL hockey on Jan 2, 16, 29 (Star Wars Night) and 30; theme nights and giveaways vary.",
+        "zh": "AHL 冰球 19:00 场：1 月 2、16、29（Star Wars Night）、30 日；主题和赠品各场不同。"
+      },
+      "dates": [
+        "2027-01-02",
+        "2027-01-16",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "rule": {
+        "start": "19:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets via H-E-B Center — see website",
+          "zh": "H-E-B Center 购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://www.hebcenter.com/events/detail/rockford-icehogs-vs-texas-stars-1-2-27",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/rockford-icehogs-vs-texas-stars-1-2-27",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "lovb-austin-volleyball-weeknights-2027",
+      "title": {
+        "en": "LOVB Austin Weeknight Matches",
+        "zh": "LOVB Austin 女子职业排球平日晚场"
+      },
+      "summary": {
+        "en": "Pro women's volleyball at 7 p.m.: Jan 21 vs. LA Orbit and Feb 3 vs. LOVB Atlanta.",
+        "zh": "女子职业排球 19:00：1 月 21 日对 LA Orbit，2 月 3 日对 LOVB Atlanta。"
+      },
+      "dates": [
+        "2027-01-21",
+        "2027-02-03"
+      ],
+      "rule": {
+        "start": "19:00"
+      },
+      "venueName": "H-E-B Center at Cedar Park",
+      "venueAddress": "2100 Avenue of the Stars, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Tickets via H-E-B Center — see website",
+          "zh": "H-E-B Center 购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://www.hebcenter.com/events/detail/lovb-austin-vs-la-orbit-1-21-27",
+      "sourceUrl": "https://www.hebcenter.com/events/detail/lovb-austin-vs-la-orbit-1-21-27",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.5413221,
+        "lon": -97.8205235
+      }
+    },
+    {
+      "id": "paper-bark-birch-storytime-2026-12-26",
+      "title": {
+        "en": "Saturday Storytime at Paper Bark Birch",
+        "zh": "Paper Bark Birch 周六故事会"
+      },
+      "summary": {
+        "en": "Relaxed all-ages storytime at a children's bookstore, three books read aloud.",
+        "zh": "儿童书店里的轻松故事会，适合所有年龄，读三本绘本。"
+      },
+      "dates": [
+        "2026-12-26"
+      ],
+      "rule": {
+        "start": "11:00"
+      },
+      "venueName": "Paper Bark Birch",
+      "venueAddress": "601 E Whitestone Blvd, Bldg 4, Ste 218, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "storytime"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://www.paperbarkbirch.com/upcoming-events/saturday-storytime",
+      "sourceUrl": "https://www.paperbarkbirch.com/upcoming-events",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5237954,
+        "lon": -97.8251494
+      }
+    },
+    {
+      "id": "paper-bark-birch-anna-elsa-2027-01-23",
+      "title": {
+        "en": "Storytime with Anna & Elsa",
+        "zh": "Anna & Elsa 公主故事会（Paper Bark Birch）"
+      },
+      "summary": {
+        "en": "Princess storytime with Anna and Elsa at Paper Bark Birch bookstore, 1–1:45 p.m. Ticketed.",
+        "zh": "Paper Bark Birch 书店的 Anna 和 Elsa 公主故事会，13:00–13:45，需购票。"
+      },
+      "dates": [
+        "2027-01-23"
+      ],
+      "rule": {
+        "start": "13:00",
+        "end": "13:45"
+      },
+      "venueName": "Paper Bark Birch",
+      "venueAddress": "601 E Whitestone Blvd, Bldg 4, Ste 218, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "storytime"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://www.paperbarkbirch.com/upcoming-events",
+      "sourceUrl": "https://www.paperbarkbirch.com/upcoming-events",
+      "verifiedAt": "2026-12-21",
+      "registration": "required",
+      "geo": {
+        "lat": 30.5237954,
+        "lon": -97.8251494
+      }
+    },
+    {
+      "id": "cphs-curtains-2027-01",
+      "title": {
+        "en": "Curtains – Cedar Park High School Theatre",
+        "zh": "Cedar Park High School 音乐剧 Curtains"
+      },
+      "summary": {
+        "en": "High school production of the musical comedy-mystery Curtains: 7 p.m. Jan 21–23. There is also a 1 p.m. Saturday matinee (Jan 23).",
+        "zh": "高中生演出的喜剧推理音乐剧 Curtains：1 月 21–23 日 19:00；周六（1 月 23 日）另有 13:00 日场。"
+      },
+      "dates": [
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "rule": {
+        "start": "19:00"
+      },
+      "venueName": "Cedar Park High School PAC",
+      "venueAddress": "2150 Cypress Creek Road, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "performance"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://cphstheatrearts.com/2026-27-season",
+      "sourceUrl": "https://cphstheatrearts.com/2026-27-season",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.4723093,
+        "lon": -97.8432507
+      }
+    },
+    {
+      "id": "vrhs-magicians-elephant-2027-01",
+      "title": {
+        "en": "The Magician's Elephant – Vista Ridge High School",
+        "zh": "Vista Ridge High School 音乐剧 The Magician's Elephant"
+      },
+      "summary": {
+        "en": "High school spring musical: 7 p.m. Jan 27–30, plus a 2 p.m. matinee on Sat Jan 30.",
+        "zh": "高中春季音乐剧：1 月 27–30 日 19:00，1 月 30 日周六另有 14:00 日场。"
+      },
+      "dates": [
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "rule": {
+        "start": "19:00"
+      },
+      "venueName": "Vista Ridge High School Auditorium",
+      "venueAddress": "200 S Vista Ridge Blvd, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "performance"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Ticketed — see website",
+          "zh": "需购票，见官网"
+        }
+      },
+      "setting": "indoor",
+      "url": "https://vrhstheatre.com/shows",
+      "sourceUrl": "https://vrhstheatre.com/shows",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5168926,
+        "lon": -97.7862622
+      }
+    },
+    {
+      "id": "lakeline-farmers-market-saturdays",
+      "title": {
+        "en": "Lakeline Farmers Market",
+        "zh": "Lakeline Farmers Market 周六农夫市集"
+      },
+      "summary": {
+        "en": "Year-round Saturday market in the Lakeline Mall parking lot, 9 a.m.–1 p.m., rain or shine, with produce, food and handmade goods.",
+        "zh": "Lakeline Mall 停车场的全年周六市集，9:00–13:00，风雨无阻，有蔬果、食品和手作品。"
+      },
+      "rule": {
+        "weekdays": [
+          6
+        ],
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "validFrom": "2026-12-22",
+      "validTo": "2027-02-04",
+      "isRecurringProgram": true,
+      "venueName": "Lakeline Farmers Market",
+      "venueAddress": "11200 Lakeline Mall Drive, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "market"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "outdoor",
+      "url": "https://www.lakelinefarmersmarket.com/",
+      "sourceUrl": "https://www.lakelinefarmersmarket.com/",
+      "verifiedAt": "2026-12-21",
+      "registration": "none",
+      "geo": {
+        "lat": 30.4705185,
+        "lon": -97.8069652
+      }
+    },
+    {
+      "id": "leander-library-noon-years-eve-2026",
+      "title": {
+        "en": "Noon Year's Eve at Leander Public Library",
+        "zh": "Leander Public Library 中午跨年 Noon Year's Eve"
+      },
+      "summary": {
+        "en": "Free early countdown for ages 1 and up, 11 a.m.–noon. Free tickets may be required for everyone including adults — check with the library.",
+        "zh": "面向 1 岁及以上儿童的免费提前倒数，11:00–12:00。大人小孩可能都需领免费票，请先向图书馆确认。"
+      },
+      "dates": [
+        "2026-12-31"
+      ],
+      "rule": {
+        "start": "11:00",
+        "end": "12:00"
+      },
+      "venueName": "Leander Public Library",
+      "venueAddress": "1011 S Bagdad Rd, Leander, TX 78641",
+      "city": "Leander",
+      "eventCategories": [
+        "holiday"
+      ],
+      "price": {
+        "isFree": true
+      },
+      "setting": "indoor",
+      "url": "https://www.leandertx.gov/library",
+      "sourceUrl": "https://roundtherocktx.com/new-years-eve-round-rock.html",
+      "verifiedBy": "roundtherocktx.com New Year's Eve guide (Dec 31, 11–noon, free) + Leander Public Library calendar listing seen via search result (same date and time; city site refuses direct access)",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5599603,
+        "lon": -97.8623799
+      }
+    },
+    {
+      "id": "leander-polar-bear-plunge-2027",
+      "title": {
+        "en": "Leander Polar Bear Plunge",
+        "zh": "Leander 元旦冬泳 Polar Bear Plunge"
+      },
+      "summary": {
+        "en": "New Year's Day plunge at Robin Bledsoe Pool, drop in 10 a.m.–noon; $10 includes a souvenir towel. Bring warm clothes.",
+        "zh": "元旦在 Robin Bledsoe Pool 跳水迎新，10:00–12:00 随到随参加；$10 含纪念毛巾。请带保暖衣物。"
+      },
+      "dates": [
+        "2027-01-01"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "venueName": "Robin Bledsoe Pool",
+      "venueAddress": "601 S Bagdad Rd, Leander, TX 78641",
+      "city": "Leander",
+      "eventCategories": [
+        "holiday",
+        "sports"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "$10 per participant",
+          "zh": "每位参与者 $10"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://www.leandertx.gov/744/Polar-Bear-Plunge",
+      "sourceUrl": "https://www.leandertx.gov/744/Polar-Bear-Plunge",
+      "verifiedBy": "City of Leander Polar Bear Plunge page (seen via search result; site refuses direct access) + KXAN 2026 holiday guide https://www.kxan.com/central-texas/central-texas-holiday-events-2026/ (Jan 1, 10–noon, Robin Bledsoe Pool, via search result)",
+      "verifiedAt": "2026-12-21",
+      "registration": "recommended",
+      "geo": {
+        "lat": 30.5664653,
+        "lon": -97.8658119
+      }
+    },
+    {
+      "id": "cedar-park-leander-mlk-march-2027",
+      "title": {
+        "en": "Cedar Park & Leander MLK Jr. Day March and Celebration",
+        "zh": "Cedar Park 与 Leander MLK Day 游行与庆祝"
+      },
+      "summary": {
+        "en": "Community march from Cedar Park Recreation Center at 10 a.m., then music, dance and spoken word indoors until 2 p.m.",
+        "zh": "10:00 从 Cedar Park Recreation Center 出发的社区游行，之后在室内有音乐、舞蹈和朗诵表演，至 14:00。"
+      },
+      "dates": [
+        "2027-01-18"
+      ],
+      "rule": {
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "venueName": "Cedar Park Recreation Center",
+      "venueAddress": "1435 Main St, Cedar Park, TX 78613",
+      "city": "Cedar Park",
+      "eventCategories": [
+        "festival",
+        "holiday"
+      ],
+      "price": {
+        "isFree": false,
+        "text": {
+          "en": "Cost not listed — see website",
+          "zh": "官网未注明费用"
+        }
+      },
+      "setting": "outdoor",
+      "url": "https://www.cedarparktexas.gov/1457/MLK-Jr-Day-March-and-Celebration",
+      "sourceUrl": "https://www.cedarparktexas.gov/1457/MLK-Jr-Day-March-and-Celebration",
+      "verifiedBy": "City of Cedar Park event page (seen via search result; site refuses direct access) + https://momentvivere.com/listing?area=austin&id=Organizers%7CCity+of+Leander (Jan 18, 2027, same venue and program)",
+      "verifiedAt": "2026-12-21",
+      "geo": {
+        "lat": 30.5266844,
+        "lon": -97.8260758
+      }
+    }
+  ]
+}

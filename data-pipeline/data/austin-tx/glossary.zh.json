@@ -1,0 +1,84 @@
+{
+ "_doc": "Event title → Chinese. 'exact' matches the whole normalized title; 'patterns' are full-title regexes whose groups are translated through 'exact' when possible (otherwise kept in English).",
+ "exact": {
+  "Storytime": "故事时间",
+  "Story Time": "故事时间",
+  "Baby Storytime": "婴儿故事时间",
+  "Toddler Storytime": "幼儿故事时间",
+  "Preschool Storytime": "学前故事时间",
+  "Family Storytime": "亲子故事时间",
+  "Bilingual Storytime": "双语故事时间",
+  "Pajama Storytime": "睡衣故事时间",
+  "All Ages Storytime": "全年龄故事时间",
+  "Sensory Storytime": "感统友好故事时间",
+  "Lapsit Storytime": "婴儿膝上故事时间",
+  "Outdoor Storytime": "户外故事时间",
+  "Spanish Storytime": "西语故事时间",
+  "Books and Babies": "宝宝与绘本",
+  "Lego Lab": "乐高实验室",
+  "LEGO Club": "乐高俱乐部",
+  "Lego Club": "乐高俱乐部",
+  "LEGOs at the Library!": "图书馆乐高时间",
+  "Music and Movement": "音乐律动",
+  "Music & Movement": "音乐律动",
+  "Early Literacy Playgroup": "早期阅读游戏小组",
+  "Baby Social Hour": "婴儿社交时光",
+  "Crafternoon": "下午手工时间",
+  "Teen Gaming": "青少年游戏时间",
+  "Family Movie": "家庭电影",
+  "Family Movie Night": "家庭电影之夜",
+  "Kids Craft": "儿童手工",
+  "Kids Crafts": "儿童手工",
+  "Teen Craft": "青少年手工",
+  "Homeschool Day": "在家上学日",
+  "Little Texans": "小小德州人",
+  "H-E-B Free First Sunday": "H-E-B 每月首个周日免费日",
+  "Storytime for babies thru pre-k": "婴儿至学前故事时间",
+  "Storytime for early elementary": "低年级故事时间",
+  "Books and Makerspace": "读书与创客空间",
+  "Chess Club": "国际象棋俱乐部",
+  "Kids Chess": "儿童国际象棋",
+  "Barking Book Buddies": "读给狗狗听",
+  "Preschool Story Time": "学前故事时间",
+  "Baby Story Time": "婴儿故事时间",
+  "Toddler Story Time": "幼儿故事时间",
+  "PJ Story Time": "睡衣故事时间",
+  "Family Story Time": "亲子故事时间",
+  "Teen Advisory Board": "青少年顾问委员会",
+  "Tween Club": "少年俱乐部",
+  "STEAM Club": "STEAM 俱乐部",
+  "Sensory Play": "感统游戏",
+  "Open Play": "自由玩耍",
+  "Baby Bloomers at Thinkery": "Thinkery 婴幼儿专场（Baby Bloomers）",
+  "Trail of Lights": "灯光步道",
+  "Egg Hunt": "寻彩蛋",
+  "Daddy Daughter Dance": "父女舞会",
+  "Movie in the Park": "公园露天电影"
+ },
+ "patterns": [
+  {
+   "re": "story ?time\\s*[-–:@]\\s*(.+)",
+   "zh": "故事时间·{1}"
+  },
+  {
+   "re": "story ?time (?:at|in) (?:the )?(.+)",
+   "zh": "故事时间（{1}）"
+  },
+  {
+   "re": "lego (?:lab|club)\\s*[-–:@]\\s*(.+)",
+   "zh": "乐高时间·{1}"
+  },
+  {
+   "re": "little texans:\\s*(.+)",
+   "zh": "小小德州人：{1}"
+  },
+  {
+   "re": "homeschool day:?\\s*(.+)",
+   "zh": "在家上学日：{1}"
+  },
+  {
+   "re": "h-e-b free first sunday:\\s*(.+)",
+   "zh": "H-E-B 每月首个周日免费日：{1}"
+  }
+ ]
+}

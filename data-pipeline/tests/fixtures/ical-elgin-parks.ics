@@ -1,0 +1,2500 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19163
+DTEND;TZID=America/Chicago:20270227T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270227T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19163
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19063
+DTEND;TZID=America/Chicago:20270226T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270226T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19063
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18903
+DTEND;TZID=America/Chicago:20270225T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270225T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18903
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19012
+DTEND;TZID=America/Chicago:20270225T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270225T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19012
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19112
+DTEND;TZID=America/Chicago:20270225T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270225T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19112
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18973
+DTEND;TZID=America/Chicago:20270224T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270224T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18973
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18902
+DTEND;TZID=America/Chicago:20270223T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270223T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18902
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18856
+DTEND;TZID=America/Chicago:20270223T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270223T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18856
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18817
+DTEND;TZID=America/Chicago:20270223T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270223T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18817
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18778
+DTEND;TZID=America/Chicago:20270223T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270223T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18778
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18739
+DTEND;TZID=America/Chicago:20270222T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270222T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18739
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18700
+DTEND;TZID=America/Chicago:20270222T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270222T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18700
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20346
+DTEND;TZID=America/Chicago:20270222T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270222T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20346
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18661
+DTEND;TZID=America/Chicago:20270222T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270222T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18661
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19162
+DTEND;TZID=America/Chicago:20270220T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270220T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19162
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19062
+DTEND;TZID=America/Chicago:20270219T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270219T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19062
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18901
+DTEND;TZID=America/Chicago:20270218T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270218T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18901
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19011
+DTEND;TZID=America/Chicago:20270218T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270218T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19011
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19111
+DTEND;TZID=America/Chicago:20270218T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270218T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19111
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18972
+DTEND;TZID=America/Chicago:20270217T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270217T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18972
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18900
+DTEND;TZID=America/Chicago:20270216T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270216T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18900
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18855
+DTEND;TZID=America/Chicago:20270216T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270216T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18855
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18816
+DTEND;TZID=America/Chicago:20270216T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270216T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18816
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18777
+DTEND;TZID=America/Chicago:20270216T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270216T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18777
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18738
+DTEND;TZID=America/Chicago:20270215T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270215T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18738
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18699
+DTEND;TZID=America/Chicago:20270215T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270215T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18699
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20345
+DTEND;TZID=America/Chicago:20270215T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270215T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20345
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18660
+DTEND;TZID=America/Chicago:20270215T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270215T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18660
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19161
+DTEND;TZID=America/Chicago:20270213T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270213T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19061
+DTEND;TZID=America/Chicago:20270212T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270212T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19061
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18899
+DTEND;TZID=America/Chicago:20270211T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270211T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18899
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19010
+DTEND;TZID=America/Chicago:20270211T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270211T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19010
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19110
+DTEND;TZID=America/Chicago:20270211T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270211T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19110
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18971
+DTEND;TZID=America/Chicago:20270210T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270210T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18971
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18898
+DTEND;TZID=America/Chicago:20270209T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270209T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18898
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18854
+DTEND;TZID=America/Chicago:20270209T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270209T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18854
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18815
+DTEND;TZID=America/Chicago:20270209T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270209T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18815
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18776
+DTEND;TZID=America/Chicago:20270209T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270209T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18776
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18737
+DTEND;TZID=America/Chicago:20270208T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270208T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18737
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18698
+DTEND;TZID=America/Chicago:20270208T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270208T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18698
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20344
+DTEND;TZID=America/Chicago:20270208T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270208T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20344
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18659
+DTEND;TZID=America/Chicago:20270208T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270208T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18659
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19160
+DTEND;TZID=America/Chicago:20270206T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270206T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19160
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19060
+DTEND;TZID=America/Chicago:20270205T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270205T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19060
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18897
+DTEND;TZID=America/Chicago:20270204T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270204T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18897
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19009
+DTEND;TZID=America/Chicago:20270204T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270204T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19009
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19109
+DTEND;TZID=America/Chicago:20270204T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270204T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19109
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Sign up TODAY for the Elgin Community Blood Drive! \nThe Bloodm
+ obile Bus will be at the Elgin Recreation Center\, 361 N. HWY 95. \nSign u
+ p online here: https://weareblood.org/donor/schedule/?location=61089&date
+ =04/15/2022&reschedule=  https://www.elgintexas.gov/calendar.aspx?EID=203
+ 88
+DTEND;TZID=America/Chicago:20270203T180000
+DTSTAMP;TZID=America/Chicago:20261217T155323
+DTSTART;TZID=America/Chicago:20270203T120000
+LAST-MODIFIED;TZID=America/Chicago:20261217T155323
+LOCATION:<p>Elgin Recreation Center Front Parking Lot</p> - 361 State Hwy 9
+ 5  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Community Blood Drive at the Elgin Recreation Center
+UID:20388
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18970
+DTEND;TZID=America/Chicago:20270203T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270203T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18970
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18896
+DTEND;TZID=America/Chicago:20270202T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270202T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18896
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18853
+DTEND;TZID=America/Chicago:20270202T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270202T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18853
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18814
+DTEND;TZID=America/Chicago:20270202T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270202T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18814
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18775
+DTEND;TZID=America/Chicago:20270202T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270202T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18775
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18736
+DTEND;TZID=America/Chicago:20270201T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270201T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18736
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18697
+DTEND;TZID=America/Chicago:20270201T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270201T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18697
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20343
+DTEND;TZID=America/Chicago:20270201T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270201T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20343
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18658
+DTEND;TZID=America/Chicago:20270201T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270201T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18658
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19159
+DTEND;TZID=America/Chicago:20270130T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270130T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19159
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19059
+DTEND;TZID=America/Chicago:20270129T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270129T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19059
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18895
+DTEND;TZID=America/Chicago:20270128T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270128T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18895
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19008
+DTEND;TZID=America/Chicago:20270128T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270128T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19008
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19108
+DTEND;TZID=America/Chicago:20270128T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270128T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19108
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18969
+DTEND;TZID=America/Chicago:20270127T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270127T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18969
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18894
+DTEND;TZID=America/Chicago:20270126T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270126T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18894
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18852
+DTEND;TZID=America/Chicago:20270126T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270126T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18852
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18813
+DTEND;TZID=America/Chicago:20270126T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270126T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18813
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18774
+DTEND;TZID=America/Chicago:20270126T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270126T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18774
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18735
+DTEND;TZID=America/Chicago:20270125T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270125T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18735
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18696
+DTEND;TZID=America/Chicago:20270125T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270125T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18696
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20342
+DTEND;TZID=America/Chicago:20270125T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270125T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20342
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Get ready for one of our well-loved field trips! The Clever Tig
+ er Art is hosting the Prime Timers once again. Owners Ashley and Kyle Smit
+ h have welcomed our group for several years in a row\, and we're excited t
+ o be guided by them in a fun decoupage activity. No experience necessary! 
+ https://www.elgintexas.gov/calendar.aspx?EID=20398
+DTEND;TZID=America/Chicago:20270125T160000
+DTSTAMP;TZID=America/Chicago:20261218T121506
+DTSTART;TZID=America/Chicago:20270125T140000
+LAST-MODIFIED;TZID=America/Chicago:20261218T121506
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Prime Timer Field Trip: Decoupage at The Clever Tiger
+UID:20398
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18657
+DTEND;TZID=America/Chicago:20270125T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270125T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18657
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19158
+DTEND;TZID=America/Chicago:20270123T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270123T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19158
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19058
+DTEND;TZID=America/Chicago:20270122T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270122T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19058
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18893
+DTEND;TZID=America/Chicago:20270121T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270121T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18893
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19007
+DTEND;TZID=America/Chicago:20270121T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270121T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19007
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Get moving with Regina M.\, instructor of Core Body Works at th
+ e Elgin Recreation Center! This special Prime Timer version of her popular
+  class leaves extra room for questions\, modifications\, and a peek at how
+  the class works. Core Body Works is a non-impact blend of Pilates\, balle
+ t stretches\, and yoga that builds core strength\, balance\, stamina\, fle
+ xibility\, and coordination. Take home a handout so you can keep practicin
+ g on your own! https://www.elgintexas.gov/calendar.aspx?EID=20397
+DTEND;TZID=America/Chicago:20270121T120000
+DTSTAMP;TZID=America/Chicago:20261218T121007
+DTSTART;TZID=America/Chicago:20270121T100000
+LAST-MODIFIED;TZID=America/Chicago:20261218T121007
+LOCATION: - 361 State Hwy 95  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Prime Timer Spotlight: Functional Fitness with Regina M.
+UID:20397
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19107
+DTEND;TZID=America/Chicago:20270121T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270121T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19107
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18968
+DTEND;TZID=America/Chicago:20270120T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270120T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18968
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18892
+DTEND;TZID=America/Chicago:20270119T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270119T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18892
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18851
+DTEND;TZID=America/Chicago:20270119T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270119T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18851
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18812
+DTEND;TZID=America/Chicago:20270119T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270119T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18812
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18773
+DTEND;TZID=America/Chicago:20270119T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270119T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18773
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18734
+DTEND;TZID=America/Chicago:20270118T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270118T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18734
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18695
+DTEND;TZID=America/Chicago:20270118T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270118T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18695
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20341
+DTEND;TZID=America/Chicago:20270118T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270118T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20341
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:It's winter in Texas\, so let's get cozy! Create a fun and easy
+  painted mug in a relaxing setting. We'll serve tea and hot cocoa while yo
+ u paint\, chat\, and unwind. https://www.elgintexas.gov/calendar.aspx?EID=
+ 20396
+DTEND;TZID=America/Chicago:20270118T160000
+DTSTAMP;TZID=America/Chicago:20261218T120805
+DTSTART;TZID=America/Chicago:20270118T140000
+LAST-MODIFIED;TZID=America/Chicago:20261218T120805
+LOCATION: - 361 State Hwy 95  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Prime Timer Craft: Cocoa & Color - Painted Ceramic Mugs
+UID:20396
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18656
+DTEND;TZID=America/Chicago:20270118T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270118T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18656
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📣 Mother Nature has other plans for us this weekend! To ma
+ ke sure we get the best views possible\, we’re postponing this Saturday'
+ s star party to Saturday\, January 16th. Fingers crossed for great stargaz
+ ing weather then—hope to see you there! (11/10/2026) \n \nStars & S'more
+ s Night at Elgin Memorial Park! ✨🍫 \nGet ready for a cozy evening u
+ nder the night sky! Join us on Saturday\, November 14th from 6:00 PM – 8
+ :00 PM for star gazing\, fun astronomy crafts\, and delicious s'mores. Bri
+ ng the whole family for a magical night! \n https://www.elgintexas.gov/cal
+ endar.aspx?EID=18653
+DTEND;TZID=America/Chicago:20270116T200000
+DTSTAMP;TZID=America/Chicago:20261110T122857
+DTSTART;TZID=America/Chicago:20270116T180000
+LAST-MODIFIED;TZID=America/Chicago:20261110T122857
+LOCATION:<p>Elgin Memorial Park near the Elgin Rec Center</p> - 361 N. HWY 
+ 95  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:POSTPONED Stars & S’mores Night 2027 with Elgin Parks & Recreatio
+ n 
+UID:18653
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19157
+DTEND;TZID=America/Chicago:20270116T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270116T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19157
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19057
+DTEND;TZID=America/Chicago:20270115T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270115T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19057
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18891
+DTEND;TZID=America/Chicago:20270114T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270114T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18891
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19006
+DTEND;TZID=America/Chicago:20270114T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270114T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19006
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19106
+DTEND;TZID=America/Chicago:20270114T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270114T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19106
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18967
+DTEND;TZID=America/Chicago:20270113T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270113T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18967
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18890
+DTEND;TZID=America/Chicago:20270112T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270112T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18890
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18850
+DTEND;TZID=America/Chicago:20270112T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270112T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18850
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18811
+DTEND;TZID=America/Chicago:20270112T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270112T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18811
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18772
+DTEND;TZID=America/Chicago:20270112T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270112T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18772
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18733
+DTEND;TZID=America/Chicago:20270111T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270111T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18733
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18694
+DTEND;TZID=America/Chicago:20270111T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270111T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18694
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20340
+DTEND;TZID=America/Chicago:20270111T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270111T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20340
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Hosted by Meals on Wheels \nBring your lucky streak and your go
+ od humor! Meals on Wheels is hosting an afternoon of BINGO just for Prime 
+ Timers. Expect friendly competition\, plenty of laughs\, great company\, a
+ nd of course\, snacks and prizes! https://www.elgintexas.gov/calendar.aspx
+ ?EID=20395
+DTEND;TZID=America/Chicago:20270111T160000
+DTSTAMP;TZID=America/Chicago:20261218T120607
+DTSTART;TZID=America/Chicago:20270111T140000
+LAST-MODIFIED;TZID=America/Chicago:20261218T120607
+LOCATION: - 361 State Hwy 95  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Prime Timer Bingo: Sponsored by Wheels on Meals
+UID:20395
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18655
+DTEND;TZID=America/Chicago:20270111T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270111T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18655
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19156
+DTEND;TZID=America/Chicago:20270109T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19156
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19056
+DTEND;TZID=America/Chicago:20270108T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270108T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19056
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18889
+DTEND;TZID=America/Chicago:20270107T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270107T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18889
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn the fundamentals of strength and conditioning in this beg
+ inner-friendly class. We’ll focus on proper form\, safe techniques\, and
+  building confidence with functional movements. \n \nClasses can vary in i
+ ntensity and style\, catering to different fitness levels\, from beginners
+  to advanced participants. The encouraging environment helps to motivate i
+ ndividuals to push their limits and achieve their fitness goals. https://w
+ ww.elgintexas.gov/calendar.aspx?EID=19005
+DTEND;TZID=America/Chicago:20270107T190000
+DTSTAMP;TZID=America/Chicago:20261016T125559
+DTSTART;TZID=America/Chicago:20270107T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T125559
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Introduction to Strength and Conditions with DeShay Fitness at Elgi
+ n Recreation Center
+UID:19005
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19105
+DTEND;TZID=America/Chicago:20270107T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20270107T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19105
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18966
+DTEND;TZID=America/Chicago:20270106T100000
+DTSTAMP;TZID=America/Chicago:20261016T124334
+DTSTART;TZID=America/Chicago:20270106T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T124334
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18966
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18888
+DTEND;TZID=America/Chicago:20270105T201500
+DTSTAMP;TZID=America/Chicago:20261016T124015
+DTSTART;TZID=America/Chicago:20270105T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T124015
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18888
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18849
+DTEND;TZID=America/Chicago:20270105T190000
+DTSTAMP;TZID=America/Chicago:20261016T123837
+DTSTART;TZID=America/Chicago:20270105T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T123837
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18849
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18810
+DTEND;TZID=America/Chicago:20270105T101500
+DTSTAMP;TZID=America/Chicago:20261016T123640
+DTSTART;TZID=America/Chicago:20270105T091500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123640
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18810
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18771
+DTEND;TZID=America/Chicago:20270105T084500
+DTSTAMP;TZID=America/Chicago:20261016T123451
+DTSTART;TZID=America/Chicago:20270105T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123451
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18771
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18732
+DTEND;TZID=America/Chicago:20270104T201500
+DTSTAMP;TZID=America/Chicago:20261016T123048
+DTSTART;TZID=America/Chicago:20270104T191500
+LAST-MODIFIED;TZID=America/Chicago:20261016T123048
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18732
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Concentrate on strengthening core muscles\, building stamina\, 
+ improving balance and more by using Pilates\, ballet stretches and yoga. h
+ ttps://www.elgintexas.gov/calendar.aspx?EID=18693
+DTEND;TZID=America/Chicago:20270104T190000
+DTSTAMP;TZID=America/Chicago:20261016T122918
+DTSTART;TZID=America/Chicago:20270104T180000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122918
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 N. HWY 95  Elgin 
+ TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:18693
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20339
+DTEND;TZID=America/Chicago:20270104T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20270104T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20339
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Grab a brush and get ready to create your very own fuzzy\, funk
+ y Highland cow! Pam M. is back to share her time and talents\, and she and
+  Krissy will guide you through each step. We're painting an abstract Highl
+ and cow\, and you're encouraged to make it uniquely yours. No experience n
+ ecessary! https://www.elgintexas.gov/calendar.aspx?EID=20394
+DTEND;TZID=America/Chicago:20270104T160000
+DTSTAMP;TZID=America/Chicago:20261218T120048
+DTSTART;TZID=America/Chicago:20270104T140000
+LAST-MODIFIED;TZID=America/Chicago:20261218T120048
+LOCATION: - 361 State HWY 95  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Prime Timer Skills: Hay There\, Highland! A Painting Party with Pam
+  M.
+UID:20394
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18654
+DTEND;TZID=America/Chicago:20270104T100000
+DTSTAMP;TZID=America/Chicago:20261016T122714
+DTSTART;TZID=America/Chicago:20270104T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T122714
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18654
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19155
+DTEND;TZID=America/Chicago:20270102T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20270102T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19155
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Are You Brave Enough to Take the Plunge? Shatter the ice (mostl
+ y figuratively) and start your New Year with a rush! Elgin Parks & Recreat
+ ion invites you to Morris Memorial Pool on Saturday\, January 2nd\, for a 
+ morning of chills\, thrills\, and freezing fun at the Annual Polar Bear Pl
+ unge. \n \nWhether you’re a certified ice-warrior or taking your very fi
+ rst frosty dip\, all you need is your boldest swimsuit. Once you survive t
+ he leap\, thaw out with complimentary hot cocoa and coffee. Ditch the usua
+ l resolutions and ring in the New Year with an unforgettable splash! \n ht
+ tps://www.elgintexas.gov/calendar.aspx?EID=19572
+DTEND;TZID=America/Chicago:20270102T120000
+DTSTAMP;TZID=America/Chicago:20261201T161502
+DTSTART;TZID=America/Chicago:20270102T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T161502
+LOCATION:<p>Morris Memorial Pool&nbsp\;</p> - 802 N Ave C  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Polar Bear Plunge 2027 with Elgin Parks & Recreation 
+UID:19572
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19055
+DTEND;TZID=America/Chicago:20270101T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20270101T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19055
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.elgintexas.gov/calendar.aspx?EID=19570
+DTEND;TZID=America/Chicago:20270101T170000
+DTSTAMP;TZID=America/Chicago:20261124T103128
+DTSTART;TZID=America/Chicago:20270101T080000
+LAST-MODIFIED;TZID=America/Chicago:20261124T103128
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:City offices closed
+UID:19570
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19104
+DTEND;TZID=America/Chicago:20261231T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20261231T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19104
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18226
+DTEND;TZID=America/Chicago:20261230T100000
+DTSTAMP;TZID=America/Chicago:20260528T161716
+DTSTART;TZID=America/Chicago:20261230T090000
+LAST-MODIFIED;TZID=America/Chicago:20260528T161716
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18226
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18239
+DTEND;TZID=America/Chicago:20261229T084500
+DTSTAMP;TZID=America/Chicago:20260528T162124
+DTSTART;TZID=America/Chicago:20261229T074500
+LAST-MODIFIED;TZID=America/Chicago:20260528T162124
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18239
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18300
+DTEND;TZID=America/Chicago:20261228T201500
+DTSTAMP;TZID=America/Chicago:20261028T145619
+DTSTART;TZID=America/Chicago:20261228T191500
+LAST-MODIFIED;TZID=America/Chicago:20261028T145619
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18300
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20338
+DTEND;TZID=America/Chicago:20261228T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20261228T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20338
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ring in the new year with comfort food\, good company\, and a l
+ ittle creative inspiration! Bring your favorite cozy comfort dish to share
+ \, then dream up your 2027 with a vision board. Coloring and simple art pr
+ ojects will be out for anyone who wants to doodle and unwind. \n \nPlates\
+ , utensils\, napkins\, coffee\, water\, and cocoa provided. Got old magazi
+ nes\, stickers\, or scrapbooking supplies? Bring them to share! \n \nPotlu
+ ck sign-up: Register on CivicRec or at the front desk\, then sign the potl
+ uck dish sheet at the front desk. \n \nTo register: CivicRec or in person 
+ at the front desk. \n https://www.elgintexas.gov/calendar.aspx?EID=19551
+DTEND;TZID=America/Chicago:20261228T160000
+DTSTAMP;TZID=America/Chicago:20261103T141202
+DTSTART;TZID=America/Chicago:20261228T140000
+LAST-MODIFIED;TZID=America/Chicago:20261103T141202
+LOCATION: - 361 N HWY 95  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Prime Timer Fourth Monday: Wishes\, Wisdom & Welcome 2027
+UID:19551
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Experience Karma Slow Flow Yoga\, Chakra Balancing\, Breath Wor
+ k\, Reiki & Meditation. Karma Yoga is a slow flow yoga and gentle stretch
+ ing connecting your Mind\, Body & Spirit with the added mindfulness modali
+ ties allowing you to experience a special connection to your body and the 
+ universe. https://www.elgintexas.gov/calendar.aspx?EID=18195
+DTEND;TZID=America/Chicago:20261228T100000
+DTSTAMP;TZID=America/Chicago:20260528T161359
+DTSTART;TZID=America/Chicago:20261228T090000
+LAST-MODIFIED;TZID=America/Chicago:20260528T161359
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Mind\, Body\, Spirit & Meditation with Patti at Elgin Recreation Ce
+ nter
+UID:18195
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Learn and understand the 5 basic stances of Tai Chi Chuen. Duri
+ ng this instruction you will experience Infinite\, Big ‘Ol\, Rise ‘n
+ ’ Fall\, Open ‘n’ Close and Void Stances. Master Boaz asks that you 
+ wear clothing that allows for easy movement. https://www.elgintexas.gov/ca
+ lendar.aspx?EID=19154
+DTEND;TZID=America/Chicago:20261226T113000
+DTSTAMP;TZID=America/Chicago:20261016T132327
+DTSTART;TZID=America/Chicago:20261226T100000
+LAST-MODIFIED;TZID=America/Chicago:20261016T132327
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Tai Chi for Martial Arts with Boaz at Elgin Recreation Center
+UID:19154
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our slow flow Yoga class offers specific exercises designed to
+  help students nurture their bodies. Whether you’re looking to improve f
+ lexibility or enjoy self-care time\, this class is for you! https://www.el
+ gintexas.gov/calendar.aspx?EID=19054
+DTEND;TZID=America/Chicago:20261225T100000
+DTSTAMP;TZID=America/Chicago:20261016T130202
+DTSTART;TZID=America/Chicago:20261225T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T130202
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Slow Flow with Melodie at Elgin Recreation Center
+UID:19054
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.elgintexas.gov/calendar.aspx?EID=19569
+DTEND;TZID=America/Chicago:20261228T170000
+DTSTAMP;TZID=America/Chicago:20261117T165105
+DTSTART;TZID=America/Chicago:20261224T080000
+LAST-MODIFIED;TZID=America/Chicago:20261117T165105
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:City offices closed
+UID:19569
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This class is designed for all ages interested in strengthening
+  their bodies\, developing balance and connecting their minds with their b
+ odies. This class focuses on holding positions to build muscle with body w
+ eight. https://www.elgintexas.gov/calendar.aspx?EID=19103
+DTEND;TZID=America/Chicago:20261224T084500
+DTSTAMP;TZID=America/Chicago:20261016T130737
+DTSTART;TZID=America/Chicago:20261224T074500
+LAST-MODIFIED;TZID=America/Chicago:20261016T130737
+LOCATION:<p>Elgin Recreation Studio Room</p> - 361 State Hwy 95  Elgin TX 7
+ 8621
+SEQUENCE:0
+SUMMARY:Tai Chi Chuen with Boaz at Elgin Recreation Center
+UID:19103
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Vinyasa yoga is a flow type practice that strings together yoga
+  poses to form a sequence. Vinyasa is more active in nature and movements 
+ or poses are synchronized with the breath. The breath is primary and acts 
+ as an anchor as you move from pose to pose.  https://www.elgintexas.gov/c
+ alendar.aspx?EID=18225
+DTEND;TZID=America/Chicago:20261223T100000
+DTSTAMP;TZID=America/Chicago:20260528T161716
+DTSTART;TZID=America/Chicago:20261223T090000
+LAST-MODIFIED;TZID=America/Chicago:20260528T161716
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Vinyasa Slow Flow Yoga at Elgin Recreation Center
+UID:18225
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Let Your Yoga Dance is a funky\, fun\, dance-like-no-one-is-wat
+ ching experience for all ability levels\, moving through the chakras from 
+ the root (foot) to crown. It is truly a head-to-toe immersion in movement 
+ and goodness. Come join the sassy sisterhood and Let Your Yoga Dance - whe
+ re JOY and FUN meet the DEEP and SACRED! \n \nDress comfortably and ready 
+ to stretch\, relax\, dance and move.  No previous dance or yoga experienc
+ e necessary.  Yoga mat\, optional. https://www.elgintexas.gov/calendar.as
+ px?EID=18152
+DTEND;TZID=America/Chicago:20261222T201500
+DTSTAMP;TZID=America/Chicago:20260528T160831
+DTSTART;TZID=America/Chicago:20261222T191500
+LAST-MODIFIED;TZID=America/Chicago:20260528T160831
+LOCATION:<p>Elgin Recreation Center Studio Room</p> - 361 State Hwy 95  Elg
+ in TX 78621
+SEQUENCE:0
+SUMMARY:Let Your Yoga Dance with Krista at Elgin Recreation Center
+UID:18152
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Restorative Yoga with Patti at the Elgin Recreation Center \n \
+ nRestorative yoga\, suitable for all ages\, is a restful practice that hol
+ ds yoga poses (Asanas) for a longer duration using props like yoga blocks\
+ , blankets\, and bolsters. It is a practice of deep relaxation\, in a safe
+  darkened space\, that allows your body to enter a deep state of relaxatio
+ n so your mind can consciously relax as tension melts away and the union o
+ f mind\, body\, and spirit become one.  https://www.elgintexas.gov/calenda
+ r.aspx?EID=18164
+DTEND;TZID=America/Chicago:20261222T190000
+DTSTAMP;TZID=America/Chicago:20260528T161003
+DTSTART;TZID=America/Chicago:20261222T180000
+LAST-MODIFIED;TZID=America/Chicago:20260528T161003
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Restorative Yoga with Patti at Elgin Recreation Center
+UID:18164
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Stretch Yourself Healthy with Patti \n \nStretching is an excel
+ lent way to improve your health. Simple\, yet effective moves can help you
+ r body increase flexibility\, improve balance and prevent falls. Healthy a
+ dults should perform flexibility exercises for all major muscle and tendon
+  groups. This new slow stretch class is a combination of breath work\, str
+ etching exercises and muscle balance. There will be a combination of slow 
+ athletic stretching on a mat and/or Chair with exercises incorporating str
+ etch bands or yoga straps. All age groups 18+  https://www.elgintexas.gov/
+ calendar.aspx?EID=18238
+DTEND;TZID=America/Chicago:20261222T084500
+DTSTAMP;TZID=America/Chicago:20260528T162124
+DTSTART;TZID=America/Chicago:20261222T074500
+LAST-MODIFIED;TZID=America/Chicago:20260528T162124
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Stretch Yourself Healthy with Kelly & Barbara at Elgin Recreation C
+ enter
+UID:18238
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:This high-energy cardio class combines music and dance styles f
+ rom around the world\, including salsa\, merengue\, reggaeton\, hip-hop\, 
+ and more! This class is perfect for a total body workout\, combining card
+ io\, muscle conditioning\, balance\, and flexibility. https://www.elgintex
+ as.gov/calendar.aspx?EID=18299
+DTEND;TZID=America/Chicago:20261221T201500
+DTSTAMP;TZID=America/Chicago:20261028T145619
+DTSTART;TZID=America/Chicago:20261221T191500
+LAST-MODIFIED;TZID=America/Chicago:20261028T145619
+LOCATION:<p>Elgin Recreation Center - Studio Room</p> - 361 N Hwy 95  Elgin
+  TX 78621
+SEQUENCE:0
+SUMMARY:Zumba with Juanda at Elgin Recreation Center
+UID:18299
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Core Body Works is a non-impact exercise program using a combin
+ ation of Pilates\, ballet stretches and yoga. Focus will be on core musc
+ les\, improving balance\, stamina\, flexibility\, and coordination.  http
+ s://www.elgintexas.gov/calendar.aspx?EID=20337
+DTEND;TZID=America/Chicago:20261221T190000
+DTSTAMP;TZID=America/Chicago:20261215T115056
+DTSTART;TZID=America/Chicago:20261221T180000
+LAST-MODIFIED;TZID=America/Chicago:20261215T115056
+LOCATION:<p>Elgin Recreation Center Studio&nbsp\;</p> - 361 State Hwy 95  E
+ lgin TX 78621
+SEQUENCE:0
+SUMMARY:Core Body Works with Regina at the Elgin Recreation Center
+UID:20337
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
+END:VEVENT
+END:VCALENDAR

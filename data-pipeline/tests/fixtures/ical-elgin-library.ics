@@ -1,0 +1,2161 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:For a spine-tingling experience you will not soon forget\, join
+  the Elgin Public Library for our monthly thriller book club at the Owl. 1
+ 8+ https://www.elgintexas.gov/calendar.aspx?EID=20252
+DTEND;TZID=America/Chicago:20270227T235900
+DTSTAMP;TZID=America/Chicago:20261208T171938
+DTSTART;TZID=America/Chicago:20270227T140000
+LAST-MODIFIED;TZID=America/Chicago:20261208T171938
+LOCATION: - 404 N. Main St  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Thriller Book Club at The Owl
+UID:20252
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Planning for the future doesn't have to be overwhelming! Join S
+ teve Schroeder for a three-part series tackling the big financial question
+ s and helping you prepare for whatever life brings. https://www.elgintexas
+ .gov/calendar.aspx?EID=20382
+DTEND;TZID=America/Chicago:20270227T120000
+DTSTAMP;TZID=America/Chicago:20261216T145408
+DTSTART;TZID=America/Chicago:20270227T110000
+LAST-MODIFIED;TZID=America/Chicago:20261216T145408
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Financial Planning: Get It Together: A Step-by-Step Guide to Organi
+ zing Your Critical Papers
+UID:20382
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20091
+DTEND;TZID=America/Chicago:20270227T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270227T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20091
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19936
+DTEND;TZID=America/Chicago:20270227T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270227T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19936
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Read manga\, talk favorites\, and hang out with fellow fans eve
+ ry 4th Friday of the month! https://www.elgintexas.gov/calendar.aspx?EID=1
+ 9209
+DTEND;TZID=America/Chicago:20270226T183000
+DTSTAMP;TZID=America/Chicago:20261020T114344
+DTSTART;TZID=America/Chicago:20270226T173000
+LAST-MODIFIED;TZID=America/Chicago:20261020T114344
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Teen Anime Club
+UID:19209
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20319
+DTEND;TZID=America/Chicago:20270226T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270226T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20319
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Drop in\, play your favorites\, and enjoy a day of fun and frie
+ ndly competition! https://www.elgintexas.gov/calendar.aspx?EID=19656
+DTEND;TZID=America/Chicago:20270226T160000
+DTSTAMP;TZID=America/Chicago:20261201T171226
+DTSTART;TZID=America/Chicago:20270226T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T171226
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:All Day Games
+UID:19656
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20040
+DTEND;TZID=America/Chicago:20270226T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270226T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20040
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19882
+DTEND;TZID=America/Chicago:20270225T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270225T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19882
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19723
+DTEND;TZID=America/Chicago:20270225T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270225T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19723
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19828
+DTEND;TZID=America/Chicago:20270224T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270224T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19828
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=19670
+DTEND;TZID=America/Chicago:20270224T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270224T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:19670
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 187
+DTEND;TZID=America/Chicago:20270224T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270224T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20187
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Draw\, paint\, craft\, and create with fellow young artists eve
+ ry 4th Tuesday of the month! A parent or guardian must remain on-site. htt
+ ps://www.elgintexas.gov/calendar.aspx?EID=19219
+DTEND;TZID=America/Chicago:20270223T183000
+DTSTAMP;TZID=America/Chicago:20261208T171027
+DTSTART;TZID=America/Chicago:20270223T170000
+LAST-MODIFIED;TZID=America/Chicago:20261208T171027
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:T(w)een Art Club
+UID:19219
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19584
+DTEND;TZID=America/Chicago:20270223T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270223T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19584
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1977
+ 5
+DTEND;TZID=America/Chicago:20270223T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270223T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19775
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20090
+DTEND;TZID=America/Chicago:20270220T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270220T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20090
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19935
+DTEND;TZID=America/Chicago:20270220T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270220T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19935
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Family Movie Night!  \nThird Friday of each month at 6:30 PM. \
+ nGrab the family and settle in for a cozy night at the movies! Enjoy fresh
+ \, buttery popcorn and a tasty drink while you kick back and watch a fun f
+ ilm together. Sit back\, relax\, and let us bring the movie magic—no tic
+ ket lines required! ✨ https://www.elgintexas.gov/calendar.aspx?EID=20007
+DTEND;TZID=America/Chicago:20270219T200000
+DTSTAMP;TZID=America/Chicago:20261201T183436
+DTSTART;TZID=America/Chicago:20270219T183000
+LAST-MODIFIED;TZID=America/Chicago:20261201T183436
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Family Movie Night
+UID:20007
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Fill your BINGO card and win books as prizes! Join us every 3rd
+  Friday at 2 PM! https://www.elgintexas.gov/calendar.aspx?EID=20306
+DTEND;TZID=America/Chicago:20270219T235900
+DTSTAMP;TZID=America/Chicago:20261208T164530
+DTSTART;TZID=America/Chicago:20270219T140000
+LAST-MODIFIED;TZID=America/Chicago:20261208T164530
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Book Bingo
+UID:20306
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20318
+DTEND;TZID=America/Chicago:20270219T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270219T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20318
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20039
+DTEND;TZID=America/Chicago:20270219T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270219T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20039
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19881
+DTEND;TZID=America/Chicago:20270218T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270218T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19881
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19722
+DTEND;TZID=America/Chicago:20270218T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270218T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19722
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Hands-on fun for curious kids! Each session dives into science\
+ , tech\, engineering\, art\, and math through creative projects\, experime
+ nts\, and imagination-powered learning. A parent or guardian must remain o
+ n-site. https://www.elgintexas.gov/calendar.aspx?EID=20299
+DTEND;TZID=America/Chicago:20270218T110000
+DTSTAMP;TZID=America/Chicago:20261208T153343
+DTSTART;TZID=America/Chicago:20270218T100000
+LAST-MODIFIED;TZID=America/Chicago:20261208T153343
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:S.T.E.A.M.
+UID:20299
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19827
+DTEND;TZID=America/Chicago:20270217T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270217T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19827
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=19669
+DTEND;TZID=America/Chicago:20270217T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270217T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:19669
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 186
+DTEND;TZID=America/Chicago:20270217T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270217T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20186
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19583
+DTEND;TZID=America/Chicago:20270216T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270216T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19583
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1977
+ 4
+DTEND;TZID=America/Chicago:20270216T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270216T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19774
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20089
+DTEND;TZID=America/Chicago:20270213T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270213T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20089
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19934
+DTEND;TZID=America/Chicago:20270213T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270213T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19934
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Teen Takeover \nSecond Friday of each month \n7-8:30pm \nThe li
+ brary is getting a teen glow-up!  This is your space for the night—hang 
+ out\, try something new\, and just exist loudly. It’s giving fun. It’s
+  giving teen takeover. https://www.elgintexas.gov/calendar.aspx?EID=19994
+DTEND;TZID=America/Chicago:20270212T183000
+DTSTAMP;TZID=America/Chicago:20261208T131816
+DTSTART;TZID=America/Chicago:20270212T170000
+LAST-MODIFIED;TZID=America/Chicago:20261208T131816
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Teen Takeover
+UID:19994
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20317
+DTEND;TZID=America/Chicago:20270212T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270212T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20317
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Share a dish\, swap recipes\, and enjoy a monthly themed potluc
+ k with fellow food lovers! https://www.elgintexas.gov/calendar.aspx?EID=19
+ 644
+DTEND;TZID=America/Chicago:20270212T130000
+DTSTAMP;TZID=America/Chicago:20261201T171046
+DTSTART;TZID=America/Chicago:20270212T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T171046
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Cooking Club
+UID:19644
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20038
+DTEND;TZID=America/Chicago:20270212T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270212T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20038
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19880
+DTEND;TZID=America/Chicago:20270211T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270211T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19880
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19721
+DTEND;TZID=America/Chicago:20270211T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270211T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19721
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19826
+DTEND;TZID=America/Chicago:20270210T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270210T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19826
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=19668
+DTEND;TZID=America/Chicago:20270210T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270210T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:19668
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 185
+DTEND;TZID=America/Chicago:20270210T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270210T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20185
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Build\, create\, and get hands-on with something new every 2nd 
+ Tuesday of the month! https://www.elgintexas.gov/calendar.aspx?EID=20257
+DTEND;TZID=America/Chicago:20270209T183000
+DTSTAMP;TZID=America/Chicago:20261208T153743
+DTSTART;TZID=America/Chicago:20270209T170000
+LAST-MODIFIED;TZID=America/Chicago:20261208T153743
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Tween Makerspace
+UID:20257
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Afternoon Book Club \nMeets the 2nd Tuesday of every month! Fro
+ m heartwarming stories to thrilling adventures\, we read a little of every
+ thing. Bring a snack\, join the conversation\, and discover your next favo
+ rite book! https://www.elgintexas.gov/calendar.aspx?EID=20162
+DTEND;TZID=America/Chicago:20270209T150000
+DTSTAMP;TZID=America/Chicago:20261205T145930
+DTSTART;TZID=America/Chicago:20270209T140000
+LAST-MODIFIED;TZID=America/Chicago:20261205T145930
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Afternoon Book Club (ABC)
+UID:20162
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19582
+DTEND;TZID=America/Chicago:20270209T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270209T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19582
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1977
+ 3
+DTEND;TZID=America/Chicago:20270209T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270209T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19773
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Start a new trend and be a singing sensation at EPL! Fun for ev
+ eryone—join us for an evening of singing\, connection\, and community.  
+ https://www.elgintexas.gov/calendar.aspx?EID=20246
+DTEND;TZID=America/Chicago:20270206T163000
+DTSTAMP;TZID=America/Chicago:20261208T154405
+DTSTART;TZID=America/Chicago:20270206T150000
+LAST-MODIFIED;TZID=America/Chicago:20261208T154405
+LOCATION: - 404 N. Main St  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Elgin Sings
+UID:20246
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tap into the fun! Join us on the first Saturday of every month 
+ for spells\, strategy\, and friendly competition. New and experienced play
+ ers welcome! https://www.elgintexas.gov/calendar.aspx?EID=19199
+DTEND;TZID=America/Chicago:20270206T150000
+DTSTAMP;TZID=America/Chicago:20261208T154330
+DTSTART;TZID=America/Chicago:20270206T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T154330
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Library 'Magic' (The Gathering)/ Pokemon Club
+UID:19199
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20088
+DTEND;TZID=America/Chicago:20270206T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270206T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20088
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19933
+DTEND;TZID=America/Chicago:20270206T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270206T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19933
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tween invasion \nFist Friday of each month \nGet ready for high
+ -energy fun\, games\, and surprises made just for you. Grab your friends\,
+  bring the excitement\, and join the invasion at EPL! https://www.elgintex
+ as.gov/calendar.aspx?EID=19981
+DTEND;TZID=America/Chicago:20270205T183000
+DTSTAMP;TZID=America/Chicago:20261201T182900
+DTSTART;TZID=America/Chicago:20270205T170000
+LAST-MODIFIED;TZID=America/Chicago:20261201T182900
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Tween Invasion
+UID:19981
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Unwind\, get creative\, and make something fun each month! All 
+ supplies provided—just bring your imagination and enjoy an easygoing hou
+ r of crafting with fellow adults. https://www.elgintexas.gov/calendar.aspx
+ ?EID=19631
+DTEND;TZID=America/Chicago:20270205T150000
+DTSTAMP;TZID=America/Chicago:20261201T170928
+DTSTART;TZID=America/Chicago:20270205T140000
+LAST-MODIFIED;TZID=America/Chicago:20261201T170928
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Adult Craft
+UID:19631
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20316
+DTEND;TZID=America/Chicago:20270205T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270205T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20316
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20037
+DTEND;TZID=America/Chicago:20270205T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270205T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20037
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19879
+DTEND;TZID=America/Chicago:20270204T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270204T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19879
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19720
+DTEND;TZID=America/Chicago:20270204T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270204T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19720
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Hands-on fun for curious kids! Each session dives into science\
+ , tech\, engineering\, art\, and math through creative projects\, experime
+ nts\, and imagination-powered learning. A parent or guardian must remain o
+ n-site. https://www.elgintexas.gov/calendar.aspx?EID=20292
+DTEND;TZID=America/Chicago:20270204T110000
+DTSTAMP;TZID=America/Chicago:20261208T152326
+DTSTART;TZID=America/Chicago:20270204T100000
+LAST-MODIFIED;TZID=America/Chicago:20261208T152326
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:S.T.E.A.M.
+UID:20292
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19825
+DTEND;TZID=America/Chicago:20270203T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270203T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19825
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=19667
+DTEND;TZID=America/Chicago:20270203T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270203T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:19667
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 184
+DTEND;TZID=America/Chicago:20270203T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270203T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20184
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19581
+DTEND;TZID=America/Chicago:20270202T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270202T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19581
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1977
+ 2
+DTEND;TZID=America/Chicago:20270202T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270202T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19772
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20087
+DTEND;TZID=America/Chicago:20270130T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270130T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20087
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19932
+DTEND;TZID=America/Chicago:20270130T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270130T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19932
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Come one\, come all\, it's hot cocoa for all! Join EPL as we ce
+ lebrate the community by serving a warm chocolaty drink all day long start
+ ing at 10 am. https://www.elgintexas.gov/calendar.aspx?EID=20254
+DTEND;TZID=America/Chicago:20270130T160000
+DTSTAMP;TZID=America/Chicago:20261208T154722
+DTSTART;TZID=America/Chicago:20270130T100000
+LAST-MODIFIED;TZID=America/Chicago:20261208T154722
+LOCATION: - 404 N. Main St  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Hot Coco Day
+UID:20254
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Enjoy a fun painting session while sipping on mocktails. All cr
+ aft supplies provided – just bring your creative spirit! https://www.elg
+ intexas.gov/calendar.aspx?EID=20378
+DTEND;TZID=America/Chicago:20270129T160000
+DTSTAMP;TZID=America/Chicago:20261216T142010
+DTSTART;TZID=America/Chicago:20270129T140000
+LAST-MODIFIED;TZID=America/Chicago:20261216T142010
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Painting with Pam
+UID:20378
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20315
+DTEND;TZID=America/Chicago:20270129T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270129T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20315
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20036
+DTEND;TZID=America/Chicago:20270129T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270129T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20036
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19878
+DTEND;TZID=America/Chicago:20270128T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270128T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19878
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Explore valuable resources\, information\, and the support you 
+ need to age well! Refreshments and door prizes will be provided! https://w
+ ww.elgintexas.gov/calendar.aspx?EID=20379
+DTEND;TZID=America/Chicago:20270128T160000
+DTSTAMP;TZID=America/Chicago:20261216T142537
+DTSTART;TZID=America/Chicago:20270128T130000
+LAST-MODIFIED;TZID=America/Chicago:20261216T142537
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Older Adult Fair
+UID:20379
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19719
+DTEND;TZID=America/Chicago:20270128T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270128T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19719
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19824
+DTEND;TZID=America/Chicago:20270127T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270127T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19824
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=18538
+DTEND;TZID=America/Chicago:20270127T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270127T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:18538
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 183
+DTEND;TZID=America/Chicago:20270127T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270127T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20183
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Draw\, paint\, craft\, and create with fellow young artists eve
+ ry 4th Tuesday of the month! A parent or guardian must remain on-site. htt
+ ps://www.elgintexas.gov/calendar.aspx?EID=19218
+DTEND;TZID=America/Chicago:20270126T183000
+DTSTAMP;TZID=America/Chicago:20261208T171027
+DTSTART;TZID=America/Chicago:20270126T170000
+LAST-MODIFIED;TZID=America/Chicago:20261208T171027
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:T(w)een Art Club
+UID:19218
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19580
+DTEND;TZID=America/Chicago:20270126T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270126T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19580
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1977
+ 1
+DTEND;TZID=America/Chicago:20270126T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270126T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19771
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:For a spine-tingling experience you will not soon forget\, join
+  the Elgin Public Library for our monthly thriller book club at the Owl. 1
+ 8+ https://www.elgintexas.gov/calendar.aspx?EID=20251
+DTEND;TZID=America/Chicago:20270123T235900
+DTSTAMP;TZID=America/Chicago:20261208T171938
+DTSTART;TZID=America/Chicago:20270123T140000
+LAST-MODIFIED;TZID=America/Chicago:20261208T171938
+LOCATION: - 404 N. Main St  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Thriller Book Club at The Owl
+UID:20251
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:HIS PLANE HAS LANDED\, AND HE'S FINALLY HERE! After a whole yea
+ r away\, our favorite Yeti is back at EPL for his winter vacation! Stop by
+ \, say hello\, and make some new memories with our furry friend. We promis
+ e he's much less shy this time around! https://www.elgintexas.gov/calendar
+ .aspx?EID=20387
+DTEND;TZID=America/Chicago:20270123T130000
+DTSTAMP;TZID=America/Chicago:20261216T165910
+DTSTART;TZID=America/Chicago:20270123T120000
+LAST-MODIFIED;TZID=America/Chicago:20261216T165910
+LOCATION: - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:MEET THE YETI! 
+UID:20387
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Peque y Yo es un programa divertido para pequeños y sus cuidad
+ ores. Disfruten juntos de cuentos\, canciones y actividades sencillas que 
+ fomentan el aprendizaje temprano y el tiempo en familia. Se lleva a cabo c
+ ada cuarto sábado del mes\, de 11:00 a.m. a 12:00 p.m. https://www.elgint
+ exas.gov/calendar.aspx?EID=19665
+DTEND;TZID=America/Chicago:20270123T120000
+DTSTAMP;TZID=America/Chicago:20261201T175409
+DTSTART;TZID=America/Chicago:20270123T110000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175409
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Peque y Yo
+UID:19665
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The big day is almost here! Join us for stories\, songs\, and s
+ ensory fun before our special guest makes his grand appearance. \n \n http
+ s://www.elgintexas.gov/calendar.aspx?EID=20086
+DTEND;TZID=America/Chicago:20270123T113000
+DTSTAMP;TZID=America/Chicago:20261216T170538
+DTSTART;TZID=America/Chicago:20270123T103000
+LAST-MODIFIED;TZID=America/Chicago:20261216T170538
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Yeti Sensory Storytime
+UID:20086
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19931
+DTEND;TZID=America/Chicago:20270123T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270123T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19931
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:LOOK UP\, ELGIN! IT’S STAR PARTY TIME!  \n \nFriday January 2
+ 2nd \n6-8 PM | Everyone is welcome! \nElgin Public Library \nWeather permi
+ tting \n \nGet ready to explore the night sky at EPL Star Party! Join EPL 
+ for an evening of stargazing\, discovery\, and a closer look at the wonder
+ s of the universe. 🔭⭐ https://www.elgintexas.gov/calendar.aspx?EID=
+ 20031
+DTEND;TZID=America/Chicago:20270122T200000
+DTSTAMP;TZID=America/Chicago:20261205T120204
+DTSTART;TZID=America/Chicago:20270122T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T120204
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:EPL Star Party
+UID:20031
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Read manga\, talk favorites\, and hang out with fellow fans eve
+ ry 4th Friday of the month! https://www.elgintexas.gov/calendar.aspx?EID=1
+ 9208
+DTEND;TZID=America/Chicago:20270122T183000
+DTSTAMP;TZID=America/Chicago:20261020T114344
+DTSTART;TZID=America/Chicago:20270122T173000
+LAST-MODIFIED;TZID=America/Chicago:20261020T114344
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Teen Anime Club
+UID:19208
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our special guest is a day away and we're celebrating the Yeti 
+ way\, with fun snow themed games! https://www.elgintexas.gov/calendar.aspx
+ ?EID=20386
+DTEND;TZID=America/Chicago:20270122T170000
+DTSTAMP;TZID=America/Chicago:20261216T165716
+DTSTART;TZID=America/Chicago:20270122T160000
+LAST-MODIFIED;TZID=America/Chicago:20261216T165716
+LOCATION: - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:"Snow" Much Fun 
+UID:20386
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20314
+DTEND;TZID=America/Chicago:20270122T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270122T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20314
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Drop in\, play your favorites\, and enjoy a day of fun and frie
+ ndly competition! https://www.elgintexas.gov/calendar.aspx?EID=17406
+DTEND;TZID=America/Chicago:20270122T160000
+DTSTAMP;TZID=America/Chicago:20261201T171226
+DTSTART;TZID=America/Chicago:20270122T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T171226
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:All Day Games
+UID:17406
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Drop in\, play your favorites\, and enjoy a day of fun and frie
+ ndly competition! https://www.elgintexas.gov/calendar.aspx?EID=19655
+DTEND;TZID=America/Chicago:20270122T160000
+DTSTAMP;TZID=America/Chicago:20261201T171226
+DTSTART;TZID=America/Chicago:20270122T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T171226
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:All Day Games
+UID:19655
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The countdown is ON! Join us for some frosty learning and fun a
+ s we get everything ready for tomorrow's big arrival. https://www.elgintex
+ as.gov/calendar.aspx?EID=20035
+DTEND;TZID=America/Chicago:20270122T113000
+DTSTAMP;TZID=America/Chicago:20261216T170434
+DTSTART;TZID=America/Chicago:20270122T103000
+LAST-MODIFIED;TZID=America/Chicago:20261216T170434
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Yeti Learners
+UID:20035
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19877
+DTEND;TZID=America/Chicago:20270121T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270121T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19877
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Every vacation needs a souvenir! Make a little Yeti-inspired cr
+ eation to celebrate our furry friend's upcoming visit. https://www.elginte
+ xas.gov/calendar.aspx?EID=20385
+DTEND;TZID=America/Chicago:20270121T170000
+DTSTAMP;TZID=America/Chicago:20261216T165356
+DTSTART;TZID=America/Chicago:20270121T160000
+LAST-MODIFIED;TZID=America/Chicago:20261216T165356
+LOCATION: - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Yeti Craft
+UID:20385
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19718
+DTEND;TZID=America/Chicago:20270121T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270121T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19718
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Yeti sent word that he LOVES snow! We're whipping up some s
+ limy\, snowy science to make him feel right at home. https://www.elgintexa
+ s.gov/calendar.aspx?EID=20298
+DTEND;TZID=America/Chicago:20270121T110000
+DTSTAMP;TZID=America/Chicago:20261216T170313
+DTSTART;TZID=America/Chicago:20270121T100000
+LAST-MODIFIED;TZID=America/Chicago:20261216T170313
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:S.T.E.A.M. Snow Slime
+UID:20298
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19823
+DTEND;TZID=America/Chicago:20270120T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270120T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19823
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Snow much to explore! Get those little hands ready for some fro
+ sty\, squishy sensory fun. https://www.elgintexas.gov/calendar.aspx?EID=20
+ 384
+DTEND;TZID=America/Chicago:20270120T170000
+DTSTAMP;TZID=America/Chicago:20261216T165146
+DTSTART;TZID=America/Chicago:20270120T160000
+LAST-MODIFIED;TZID=America/Chicago:20261216T165146
+LOCATION: - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Yeti's Sensory table
+UID:20384
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=18537
+DTEND;TZID=America/Chicago:20270120T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270120T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:18537
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:¡Hola\, Yeti! We're brushing up on our bilingual skills so we 
+ can give our furry friend a proper welcome! https://www.elgintexas.gov/cal
+ endar.aspx?EID=20182
+DTEND;TZID=America/Chicago:20270120T110000
+DTSTAMP;TZID=America/Chicago:20261216T170143
+DTSTART;TZID=America/Chicago:20270120T103000
+LAST-MODIFIED;TZID=America/Chicago:20261216T170143
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Yeti Bilingue
+UID:20182
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Our Yeti loves building things! Help us create a winter wonderl
+ and worthy of our favorite snow-loving visitor. \n https://www.elgintexas.
+ gov/calendar.aspx?EID=20383
+DTEND;TZID=America/Chicago:20270119T170000
+DTSTAMP;TZID=America/Chicago:20261216T164606
+DTSTART;TZID=America/Chicago:20270119T160000
+LAST-MODIFIED;TZID=America/Chicago:20261216T164606
+LOCATION: - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Yeti Blue Blocks
+UID:20383
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Even Yetis love a good story! Warm up with books\, songs\, and 
+ giggles to kick off our frosty week. \n https://www.elgintexas.gov/calenda
+ r.aspx?EID=19579
+DTEND;TZID=America/Chicago:20270119T110000
+DTSTAMP;TZID=America/Chicago:20261216T170034
+DTSTART;TZID=America/Chicago:20270119T103000
+LAST-MODIFIED;TZID=America/Chicago:20261216T170034
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Yeti Bookworms
+UID:19579
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1977
+ 0
+DTEND;TZID=America/Chicago:20270119T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270119T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19770
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.elgintexas.gov/calendar.aspx?EID=20244
+DTEND;TZID=America/Chicago:20270123T170000
+DTSTAMP;TZID=America/Chicago:20261216T142953
+DTSTART;TZID=America/Chicago:20270119T100000
+LAST-MODIFIED;TZID=America/Chicago:20261216T142953
+LOCATION: - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Yeti Week
+UID:20244
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20085
+DTEND;TZID=America/Chicago:20270116T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270116T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20085
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19930
+DTEND;TZID=America/Chicago:20270116T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270116T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19930
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Family Movie Night!  \nThird Friday of each month at 6:30 PM. \
+ nGrab the family and settle in for a cozy night at the movies! Enjoy fresh
+ \, buttery popcorn and a tasty drink while you kick back and watch a fun f
+ ilm together. Sit back\, relax\, and let us bring the movie magic—no tic
+ ket lines required! ✨ https://www.elgintexas.gov/calendar.aspx?EID=20006
+DTEND;TZID=America/Chicago:20270115T200000
+DTSTAMP;TZID=America/Chicago:20261201T183436
+DTSTART;TZID=America/Chicago:20270115T183000
+LAST-MODIFIED;TZID=America/Chicago:20261201T183436
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Family Movie Night
+UID:20006
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Fill your BINGO card and win books as prizes! Join us every 3rd
+  Friday at 2 PM! https://www.elgintexas.gov/calendar.aspx?EID=20305
+DTEND;TZID=America/Chicago:20270115T235900
+DTSTAMP;TZID=America/Chicago:20261208T164530
+DTSTART;TZID=America/Chicago:20270115T140000
+LAST-MODIFIED;TZID=America/Chicago:20261208T164530
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Book Bingo
+UID:20305
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20313
+DTEND;TZID=America/Chicago:20270115T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270115T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20313
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20034
+DTEND;TZID=America/Chicago:20270115T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270115T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20034
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19876
+DTEND;TZID=America/Chicago:20270114T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270114T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19876
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19717
+DTEND;TZID=America/Chicago:20270114T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270114T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19717
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19822
+DTEND;TZID=America/Chicago:20270113T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270113T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19822
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=18536
+DTEND;TZID=America/Chicago:20270113T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270113T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:18536
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 181
+DTEND;TZID=America/Chicago:20270113T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270113T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20181
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Build\, create\, and get hands-on with something new every 2nd 
+ Tuesday of the month! https://www.elgintexas.gov/calendar.aspx?EID=20256
+DTEND;TZID=America/Chicago:20270112T183000
+DTSTAMP;TZID=America/Chicago:20261208T153743
+DTSTART;TZID=America/Chicago:20270112T170000
+LAST-MODIFIED;TZID=America/Chicago:20261208T153743
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Tween Makerspace
+UID:20256
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Afternoon Book Club \nMeets the 2nd Tuesday of every month! Fro
+ m heartwarming stories to thrilling adventures\, we read a little of every
+ thing. Bring a snack\, join the conversation\, and discover your next favo
+ rite book! https://www.elgintexas.gov/calendar.aspx?EID=20161
+DTEND;TZID=America/Chicago:20270112T150000
+DTSTAMP;TZID=America/Chicago:20261205T145930
+DTSTART;TZID=America/Chicago:20270112T140000
+LAST-MODIFIED;TZID=America/Chicago:20261205T145930
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Afternoon Book Club (ABC)
+UID:20161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19578
+DTEND;TZID=America/Chicago:20270112T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270112T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19578
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1976
+ 9
+DTEND;TZID=America/Chicago:20270112T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270112T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19769
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:BIPOC Book Club \nMeets the 2nd Saturday of every month at Chem
+ n Cafe beginning at 2:00 PM. Explore powerful stories and diverse voices b
+ y Black\, Indigenous\, and People of Color authors in a welcoming\, conver
+ sation-filled setting. https://www.elgintexas.gov/calendar.aspx?EID=20148
+DTEND;TZID=America/Chicago:20270109T150000
+DTSTAMP;TZID=America/Chicago:20261208T143732
+DTSTART;TZID=America/Chicago:20270109T140000
+LAST-MODIFIED;TZID=America/Chicago:20261208T143732
+LOCATION:<p>Chemn Cafe</p> - 114 N Main St  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:BIPOC Book Club
+UID:20148
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Planning for the future doesn't have to be overwhelming! Join S
+ teve Schroeder for a three-part series tackling the big financial question
+ s and helping you prepare for whatever life brings. https://www.elgintexas
+ .gov/calendar.aspx?EID=20380
+DTEND;TZID=America/Chicago:20270109T140000
+DTSTAMP;TZID=America/Chicago:20261216T144853
+DTSTART;TZID=America/Chicago:20270109T130000
+LAST-MODIFIED;TZID=America/Chicago:20261216T144853
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Financial Questions Answered: Will Your Money Last As Long As You D
+ o?
+UID:20380
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Planning for the future doesn't have to be overwhelming! Join S
+ teve Schroeder for a three-part series tackling the big financial question
+ s and helping you prepare for whatever life brings. https://www.elgintexas
+ .gov/calendar.aspx?EID=20381
+DTEND;TZID=America/Chicago:20270109T140000
+DTSTAMP;TZID=America/Chicago:20261216T145154
+DTSTART;TZID=America/Chicago:20270109T130000
+LAST-MODIFIED;TZID=America/Chicago:20261216T145154
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Financial Questions Answered: Demystifying Long-Term Care
+UID:20381
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20084
+DTEND;TZID=America/Chicago:20270109T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270109T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20084
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19929
+DTEND;TZID=America/Chicago:20270109T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19929
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Teen Takeover \nSecond Friday of each month \n7-8:30pm \nThe li
+ brary is getting a teen glow-up!  This is your space for the night—hang 
+ out\, try something new\, and just exist loudly. It’s giving fun. It’s
+  giving teen takeover. https://www.elgintexas.gov/calendar.aspx?EID=19993
+DTEND;TZID=America/Chicago:20270108T183000
+DTSTAMP;TZID=America/Chicago:20261208T131816
+DTSTART;TZID=America/Chicago:20270108T170000
+LAST-MODIFIED;TZID=America/Chicago:20261208T131816
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Teen Takeover
+UID:19993
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tiles\, strategy\, and a little friendly competition! Come enjo
+ y a game and spend some time with fellow Mahjong enthusiasts. https://www.
+ elgintexas.gov/calendar.aspx?EID=20312
+DTEND;TZID=America/Chicago:20270108T160000
+DTSTAMP;TZID=America/Chicago:20261208T170634
+DTSTART;TZID=America/Chicago:20270108T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T170634
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Mahjong
+UID:20312
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Share a dish\, swap recipes\, and enjoy a monthly themed potluc
+ k with fellow food lovers! https://www.elgintexas.gov/calendar.aspx?EID=19
+ 643
+DTEND;TZID=America/Chicago:20270108T130000
+DTSTAMP;TZID=America/Chicago:20261201T171046
+DTSTART;TZID=America/Chicago:20270108T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T171046
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Cooking Club
+UID:19643
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Little Learners is a playful storytime + craft adventure for ag
+ es 4-6 where little ones get school ready through stories\, creativity\, a
+ nd hands-on fun! https://www.elgintexas.gov/calendar.aspx?EID=20033
+DTEND;TZID=America/Chicago:20270108T113000
+DTSTAMP;TZID=America/Chicago:20261205T111026
+DTSTART;TZID=America/Chicago:20270108T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111026
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Little Learners
+UID:20033
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:You Matter \nSafe · Connected · Supported \nEvery Thursday fr
+ om 6pm-7pm \nA caring\, judgment-free support group led by EPL’s Peer Su
+ pport Specialist\, James Baily. Join us for a safe space to connect\, refl
+ ect\, and be supported. https://www.elgintexas.gov/calendar.aspx?EID=19875
+DTEND;TZID=America/Chicago:20270107T190000
+DTSTAMP;TZID=America/Chicago:20261205T115653
+DTSTART;TZID=America/Chicago:20270107T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115653
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:You Matter
+UID:19875
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19716
+DTEND;TZID=America/Chicago:20270107T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20270107T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19716
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Hands-on fun for curious kids! Each session dives into science\
+ , tech\, engineering\, art\, and math through creative projects\, experime
+ nts\, and imagination-powered learning. A parent or guardian must remain o
+ n-site. https://www.elgintexas.gov/calendar.aspx?EID=20291
+DTEND;TZID=America/Chicago:20270107T110000
+DTSTAMP;TZID=America/Chicago:20261208T152326
+DTSTART;TZID=America/Chicago:20270107T100000
+LAST-MODIFIED;TZID=America/Chicago:20261208T152326
+LOCATION:<p>Elgin Public Library</p> - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:S.T.E.A.M.
+UID:20291
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19821
+DTEND;TZID=America/Chicago:20270106T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20270106T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19821
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=18535
+DTEND;TZID=America/Chicago:20270106T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20270106T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:18535
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=20
+ 180
+DTEND;TZID=America/Chicago:20270106T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20270106T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:20180
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19577
+DTEND;TZID=America/Chicago:20270105T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20270105T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19577
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1976
+ 8
+DTEND;TZID=America/Chicago:20270105T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20270105T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:19768
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Start a new trend and be a singing sensation at EPL! Fun for ev
+ eryone—join us for an evening of singing\, connection\, and community.  
+ https://www.elgintexas.gov/calendar.aspx?EID=20245
+DTEND;TZID=America/Chicago:20270102T163000
+DTSTAMP;TZID=America/Chicago:20261208T154405
+DTSTART;TZID=America/Chicago:20270102T150000
+LAST-MODIFIED;TZID=America/Chicago:20261208T154405
+LOCATION: - 404 N. Main St  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Elgin Sings
+UID:20245
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Tap into the fun! Join us on the first Saturday of every month 
+ for spells\, strategy\, and friendly competition. New and experienced play
+ ers welcome! https://www.elgintexas.gov/calendar.aspx?EID=19198
+DTEND;TZID=America/Chicago:20270102T150000
+DTSTAMP;TZID=America/Chicago:20261208T154330
+DTSTART;TZID=America/Chicago:20270102T130000
+LAST-MODIFIED;TZID=America/Chicago:20261208T154330
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Library 'Magic' (The Gathering)/ Pokemon Club
+UID:19198
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A gentle\, engaging story experience designed with sensory-frie
+ ndly activities and a calm environment. Perfect for kids who benefit from 
+ hands-on play and a relaxed atmosphere. https://www.elgintexas.gov/calenda
+ r.aspx?EID=20083
+DTEND;TZID=America/Chicago:20270102T113000
+DTSTAMP;TZID=America/Chicago:20261205T111207
+DTSTART;TZID=America/Chicago:20270102T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T111207
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Sensory Storytime
+UID:20083
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Writing for Mental Health \nEvery Saturday from 10am-11:30am \n
+ A supportive workshop for adults to explore thoughts and feelings through 
+ writing in a safe\, judgment-free space\, led by EPL’s Peer Support Spec
+ ialist\, James Baily. https://www.elgintexas.gov/calendar.aspx?EID=19928
+DTEND;TZID=America/Chicago:20270102T113000
+DTSTAMP;TZID=America/Chicago:20261205T115734
+DTSTART;TZID=America/Chicago:20270102T100000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115734
+LOCATION:<p>Elgin Public Library</p> - 404 N. Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Writing for Mental Health
+UID:19928
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.elgintexas.gov/calendar.aspx?EID=19570
+DTEND;TZID=America/Chicago:20270101T170000
+DTSTAMP;TZID=America/Chicago:20261124T103128
+DTSTART;TZID=America/Chicago:20270101T080000
+LAST-MODIFIED;TZID=America/Chicago:20261124T103128
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:City offices closed
+UID:19570
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Bring your current project and enjoy a relaxing time with fello
+ w fiber arts enthusiasts. Knit\, crochet\, stitch\, and share in good comp
+ any. All skill levels welcome! https://www.elgintexas.gov/calendar.aspx?EI
+ D=19715
+DTEND;TZID=America/Chicago:20261231T120000
+DTSTAMP;TZID=America/Chicago:20261201T180236
+DTSTART;TZID=America/Chicago:20261231T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T180236
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Fiber Arts and Friends
+UID:19715
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Led by EPL’s Peer Support Specialist\, a supportive space for
+  honest conversation\, shared experiences\, and encouragement on the path 
+ to recovery. https://www.elgintexas.gov/calendar.aspx?EID=19820
+DTEND;TZID=America/Chicago:20261230T190000
+DTSTAMP;TZID=America/Chicago:20261205T115559
+DTSTART;TZID=America/Chicago:20261230T180000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115559
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Keepin' It Real Recovery 
+UID:19820
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=18534
+DTEND;TZID=America/Chicago:20261230T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20261230T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:18534
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=17
+ 114
+DTEND;TZID=America/Chicago:20261230T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20261230T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:17114
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1768
+ 5
+DTEND;TZID=America/Chicago:20261229T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20261229T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:17685
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19576
+DTEND;TZID=America/Chicago:20261229T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20261229T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19576
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.elgintexas.gov/calendar.aspx?EID=19569
+DTEND;TZID=America/Chicago:20261228T170000
+DTSTAMP;TZID=America/Chicago:20261117T165105
+DTSTART;TZID=America/Chicago:20261224T080000
+LAST-MODIFIED;TZID=America/Chicago:20261117T165105
+LOCATION: -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:City offices closed
+UID:19569
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at EPL for an afternoon of games\, laughter\, and frien
+ dly competition! https://www.elgintexas.gov/calendar.aspx?EID=18533
+DTEND;TZID=America/Chicago:20261223T150000
+DTSTAMP;TZID=America/Chicago:20261201T175808
+DTSTART;TZID=America/Chicago:20261223T120000
+LAST-MODIFIED;TZID=America/Chicago:20261201T175808
+LOCATION:Elgin Public Library - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Senior Game Day
+UID:18533
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us for cuentos y stories\, canciones y songs — a joyful 
+ mix of English and Spanish that brings stories to life and helps little on
+ es learn in two languages! https://www.elgintexas.gov/calendar.aspx?EID=17
+ 113
+DTEND;TZID=America/Chicago:20261223T110000
+DTSTAMP;TZID=America/Chicago:20261205T114848
+DTSTART;TZID=America/Chicago:20261223T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T114848
+LOCATION: - 404 N Main Street  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Bebe Bilingue
+UID:17113
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Nurture Your Mind  \nEvery Tuesday from 10:30am - 11:30am \nJoi
+ n James Baily\, EPL’s Peer Support Specialist\, as he leads a beginner-f
+ riendly meditation designed to help you relax\, breathe\, and care for you
+ r mind at your own pace. https://www.elgintexas.gov/calendar.aspx?EID=1768
+ 4
+DTEND;TZID=America/Chicago:20261222T113000
+DTSTAMP;TZID=America/Chicago:20261205T115508
+DTSTART;TZID=America/Chicago:20261222T103000
+LAST-MODIFIED;TZID=America/Chicago:20261205T115508
+LOCATION:<p>Elgin Public Library</p> -   Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Nurture Your Mind
+UID:17684
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Welcome to your new favorite time of day for you and your baby!
+  Join Ms. Crystal for these fun mornings filled with interactive songs and
+  stories. \n https://www.elgintexas.gov/calendar.aspx?EID=19575
+DTEND;TZID=America/Chicago:20261222T110000
+DTSTAMP;TZID=America/Chicago:20261201T165804
+DTSTART;TZID=America/Chicago:20261222T103000
+LAST-MODIFIED;TZID=America/Chicago:20261201T165804
+LOCATION:<p>Elgin Public Library&nbsp\;</p> - 404 N. Main  Elgin TX 78621
+SEQUENCE:0
+SUMMARY:Baby Bookworms
+UID:19575
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,4602 @@
+{
+ "_doc": "Hand-curated places. Every entry was checked on an official page (website field or City of Austin PARD directory) on lastVerified; coordinates from OpenStreetMap or Nominatim. Amenities only where the official page states them.",
+ "places": [
+  {
+   "id": "pflugerville-library",
+   "name": {
+    "en": "Pflugerville Public Library"
+   },
+   "summary": {
+    "en": "City library with programs for ages 0–12 — Baby Time, Storytime, Pajama Storytime, Kids Club and Family Night (dates on the library's Kids' Calendar).",
+    "zh": "市立图书馆，有面向 0–12 岁的 Baby Time、Storytime、Pajama Storytime、Kids Club、Family Night 等活动（日期见图书馆 Kids' Calendar）。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Pflugerville",
+    "state": "TX",
+    "line1": "1008 W Pfluger St",
+    "zip": "78660"
+   },
+   "geo": {
+    "lat": 30.442432,
+    "lon": -97.628819
+   },
+   "cityId": "pflugerville",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://library.pflugervilletx.gov/my-library",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 7,
+      "open": "13:00",
+      "close": "18:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gilleland-creek-park",
+   "name": {
+    "en": "Gilleland Creek Park"
+   },
+   "summary": {
+    "en": "City park with a playground, pavilion, restrooms and Gilleland Creek Pool.",
+    "zh": "市立公园，有游乐场、凉亭、洗手间和 Gilleland Creek Pool。"
+   },
+   "categories": [
+    "park",
+    "playground",
+    "pool",
+    "trail"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Pflugerville",
+    "state": "TX",
+    "line1": "700 N Railroad Ave",
+    "zip": "78660"
+   },
+   "geo": {
+    "lat": 30.44523,
+    "lon": -97.62021
+   },
+   "cityId": "pflugerville",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "restrooms": true,
+    "picnicFriendly": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.pflugervilletx.gov/parks-facilities",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "note": {
+     "en": "Pflugerville parks: dawn–10 p.m.; trails open 24 hours for walking and cycling.",
+     "zh": "Pflugerville 公园开放时间为日出至 22:00；步道 24 小时可步行骑车。"
+    }
+   }
+  },
+  {
+   "id": "pflugerville-rec-center",
+   "name": {
+    "en": "Pflugerville Recreation Center"
+   },
+   "summary": {
+    "en": "City recreation center (membership or day pass) with classes, camps and family events.",
+    "zh": "市立休闲中心（会员或日票），有课程、营地和亲子活动。"
+   },
+   "categories": [
+    "recCenter"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Pflugerville",
+    "state": "TX",
+    "line1": "400 Immanuel Rd",
+    "zip": "78660"
+   },
+   "geo": {
+    "lat": 30.432531,
+    "lon": -97.612862
+   },
+   "cityId": "pflugerville",
+   "areaId": "north",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.pflugervilletx.gov/recreation-center",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "06:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 2,
+      "open": "06:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 3,
+      "open": "06:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 4,
+      "open": "06:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "06:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 6,
+      "open": "08:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "13:00",
+      "close": "18:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "typhoon-texas-austin",
+   "name": {
+    "en": "Typhoon Texas Waterpark Austin"
+   },
+   "summary": {
+    "en": "Seasonal outdoor water park off SH-130 in Pflugerville; open days are on its online calendar.",
+    "zh": "位于 Pflugerville SH-130 旁的季节性户外水上乐园，开放日期见官网日历。"
+   },
+   "categories": [
+    "waterPark"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Pflugerville",
+    "state": "TX",
+    "line1": "18500 State Highway 130",
+    "zip": "78660"
+   },
+   "geo": {
+    "lat": 30.461402,
+    "lon": -97.596891
+   },
+   "cityId": "pflugerville",
+   "areaId": "north",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://typhoontexas.com/austin/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "seasonal": true
+   },
+   "bestSeasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": "round-rock-library",
+   "name": {
+    "en": "Round Rock Public Library"
+   },
+   "summary": {
+    "en": "Three-floor downtown library; youth storytimes pause for winter break (Dec 20–Jan 3) and resume Jan 4.",
+    "zh": "三层的市中心图书馆；儿童故事会寒假暂停（12/20–1/3），1 月 4 日恢复。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Round Rock",
+    "state": "TX",
+    "line1": "200 E Liberty Ave",
+    "zip": "78664"
+   },
+   "geo": {
+    "lat": 30.510324,
+    "lon": -97.677878
+   },
+   "cityId": "round-rock",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.roundrocktexas.gov/city-departments/library-home/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 7,
+      "open": "13:00",
+      "close": "18:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "old-settlers-park",
+   "name": {
+    "en": "Old Settlers Park"
+   },
+   "summary": {
+    "en": "Large city park on E Palm Valley Blvd with playscapes and sports fields; Rock'N River water park is inside.",
+    "zh": "E Palm Valley Blvd 上的大型市立公园，有游乐设施和运动场，Rock'N River 水上乐园就在园内。"
+   },
+   "categories": [
+    "park",
+    "playground",
+    "sports"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Round Rock",
+    "state": "TX",
+    "line1": "3300 E Palm Valley Blvd",
+    "zip": "78665"
+   },
+   "geo": {
+    "lat": 30.53854,
+    "lon": -97.62677
+   },
+   "cityId": "round-rock",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/old-settlers-park/",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "rock-n-river",
+   "name": {
+    "en": "Rock'N River Water Park"
+   },
+   "summary": {
+    "en": "Seasonal city water park inside Old Settlers Park.",
+    "zh": "Old Settlers Park 内的季节性市立水上乐园。"
+   },
+   "categories": [
+    "waterPark"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Round Rock",
+    "state": "TX",
+    "line1": "3300 E Palm Valley Blvd",
+    "zip": "78664"
+   },
+   "geo": {
+    "lat": 30.534556,
+    "lon": -97.632372
+   },
+   "cityId": "round-rock",
+   "areaId": "north",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.roundrocktexas.gov/departments/parks-and-recreation/facilities/pools/rockn-river-water-park/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "seasonal": true
+   },
+   "bestSeasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": "play-for-all-park",
+   "name": {
+    "en": "Play for All Abilities Park"
+   },
+   "summary": {
+    "en": "Inclusive playground in Round Rock designed for children of all abilities.",
+    "zh": "Round Rock 为各种能力孩子设计的共融游乐场。"
+   },
+   "categories": [
+    "playground",
+    "park"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Round Rock",
+    "state": "TX",
+    "line1": "151 N A.W. Grimes Blvd",
+    "zip": "78664"
+   },
+   "geo": {
+    "lat": 30.514827,
+    "lon": -97.653112
+   },
+   "cityId": "round-rock",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "wheelchairAccessible": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.roundrocktexas.gov/parks",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "kalahari-round-rock",
+   "name": {
+    "en": "Kalahari Indoor Water Park"
+   },
+   "summary": {
+    "en": "Indoor water park at Kalahari Resorts Texas.",
+    "zh": "Kalahari Resorts Texas 的室内水上乐园。"
+   },
+   "categories": [
+    "waterPark"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Round Rock",
+    "state": "TX",
+    "line1": "3001 Kalahari Blvd",
+    "zip": "78665"
+   },
+   "geo": {
+    "lat": 30.519232,
+    "lon": -97.632736
+   },
+   "cityId": "round-rock",
+   "areaId": "north",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "recommended",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.kalahariresorts.com/texas/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "brushy-creek-lake-park",
+   "name": {
+    "en": "Brushy Creek Lake Park"
+   },
+   "summary": {
+    "en": "Lakeside park with a large splash pad (summer season) and playground.",
+    "zh": "湖边公园，有大型戏水区（夏季开放）和游乐场。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "trail"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Cedar Park",
+    "state": "TX",
+    "line1": "3300 Brushy Creek Rd",
+    "zip": "78613"
+   },
+   "geo": {
+    "lat": 30.510534,
+    "lon": -97.770141
+   },
+   "cityId": "cedar-park",
+   "areaId": "northwest",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://parks.wilco.org/",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "cedar-park-library",
+   "name": {
+    "en": "Cedar Park Public Library"
+   },
+   "summary": {
+    "en": "City library in its new building at 425 S Parkwest Dr (opened November 2024).",
+    "zh": "位于 425 S Parkwest Dr 新馆的市立图书馆（2024 年 11 月开馆）。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Cedar Park",
+    "state": "TX",
+    "line1": "425 S Parkwest Dr",
+    "zip": "78613"
+   },
+   "geo": {
+    "lat": 30.505082,
+    "lon": -97.822967
+   },
+   "cityId": "cedar-park",
+   "areaId": "northwest",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://cedarparkpl.librarycalendar.com/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "leander-library",
+   "name": {
+    "en": "Leander Public Library"
+   },
+   "summary": {
+    "en": "City library on S Bagdad Rd.",
+    "zh": "位于 S Bagdad Rd 的市立图书馆。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Leander",
+    "state": "TX",
+    "line1": "1011 S Bagdad Rd",
+    "zip": "78641"
+   },
+   "geo": {
+    "lat": 30.559988,
+    "lon": -97.86241
+   },
+   "cityId": "leander",
+   "areaId": "northwest",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.leandertx.gov/151/Library",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "georgetown-library",
+   "name": {
+    "en": "Georgetown Public Library"
+   },
+   "summary": {
+    "en": "Downtown library at W 8th St; kids' events such as Cinema Sillies and seasonal parties are on the city calendar.",
+    "zh": "市中心 W 8th St 的图书馆；Cinema Sillies 等儿童活动见市政日历。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Georgetown",
+    "state": "TX",
+    "line1": "402 W 8th St",
+    "zip": "78626"
+   },
+   "geo": {
+    "lat": 30.636218,
+    "lon": -97.679963
+   },
+   "cityId": "georgetown",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.georgetowntexas.gov/library/index.php",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "san-gabriel-park",
+   "name": {
+    "en": "San Gabriel Park"
+   },
+   "summary": {
+    "en": "Georgetown's riverside park with a loop trail, fishing, disc golf, picnic pavilions, exercise equipment and an event lawn.",
+    "zh": "Georgetown 的河畔公园，有环形步道、钓鱼、飞盘高尔夫、野餐凉亭、健身器材和活动草坪。"
+   },
+   "categories": [
+    "park",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Georgetown",
+    "state": "TX",
+    "line1": "445 E Morrow St",
+    "zip": "78626"
+   },
+   "geo": {
+    "lat": 30.649802,
+    "lon": -97.669753
+   },
+   "cityId": "georgetown",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Georgetown park hours unless otherwise posted.",
+     "zh": "Georgetown 公园开放时间（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "garey-park",
+   "name": {
+    "en": "Garey Park"
+   },
+   "summary": {
+    "en": "Large city park with a playscape, splash pad, skate park, dog park, fishing, loop and equestrian trails, and restrooms.",
+    "zh": "大型市立公园，有游乐设施、戏水区、滑板场、狗公园、钓鱼、环形和马术步道，以及洗手间。"
+   },
+   "categories": [
+    "park",
+    "playground",
+    "splashPad",
+    "nature",
+    "trail"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Georgetown",
+    "state": "TX",
+    "line1": "6450 RM 2243",
+    "zip": "78628"
+   },
+   "geo": {
+    "lat": 30.60601,
+    "lon": -97.797662
+   },
+   "cityId": "georgetown",
+   "areaId": "north",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {
+    "restrooms": true,
+    "waterPlay": true,
+    "picnicFriendly": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "blue-hole-park",
+   "name": {
+    "en": "Blue Hole Park"
+   },
+   "summary": {
+    "en": "Natural-water swimming spot on the San Gabriel River with picnic areas, restrooms and trail access.",
+    "zh": "San Gabriel River 上的天然游泳点，有野餐区、洗手间，可接步道。"
+   },
+   "categories": [
+    "park",
+    "nature"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Georgetown",
+    "state": "TX",
+    "zip": "78626"
+   },
+   "geo": {
+    "lat": 30.642569,
+    "lon": -97.681318
+   },
+   "cityId": "georgetown",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "bestSeasons": [
+    "summer"
+   ],
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Georgetown park hours unless otherwise posted.",
+     "zh": "Georgetown 公园开放时间（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "inner-space-cavern",
+   "name": {
+    "en": "Inner Space Cavern"
+   },
+   "summary": {
+    "en": "Guided tours through one of the best-preserved caverns in Texas, right off I-35; also a zip ride.",
+    "zh": "I-35 旁、保存最完好的溶洞之一，有导览游，还有滑索。"
+   },
+   "categories": [
+    "attraction",
+    "nature"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Georgetown",
+    "state": "TX",
+    "line1": "4200 S I-35 Frontage Rd",
+    "zip": "78626"
+   },
+   "geo": {
+    "lat": 30.607885,
+    "lon": -97.688095
+   },
+   "cityId": "georgetown",
+   "areaId": "north",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "recommended",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.innerspacecavern.com/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "10:00",
+      "close": "17:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pioneer-farms",
+   "name": {
+    "en": "Jourdan-Bachman Pioneer Farms"
+   },
+   "summary": {
+    "en": "Living-history museum of authentic Texas history with tours, field trips and folk-art classes.",
+    "zh": "展示德州历史的活态历史博物馆，有导览、团体参观和民间手工课程。"
+   },
+   "categories": [
+    "farm",
+    "museum"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "10621 Pioneer Farms Dr",
+    "zip": "78754"
+   },
+   "geo": {
+    "lat": 30.366382,
+    "lon": -97.658124
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.pioneerfarms.org/",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "walnut-creek-park",
+   "name": {
+    "en": "Walnut Creek Metropolitan Park"
+   },
+   "summary": {
+    "en": "296-acre North Austin metropolitan park with trails and the free Walnut Creek Pool (seasonal).",
+    "zh": "Austin 北部 296 英亩的都会公园，有步道和免费的 Walnut Creek Pool（季节开放）。"
+   },
+   "categories": [
+    "park",
+    "trail",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "12138 N Lamar Blvd",
+    "zip": "78758"
+   },
+   "geo": {
+    "lat": 30.401189,
+    "lon": -97.687758
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/park-directory",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "austin-aquarium",
+   "name": {
+    "en": "Austin Aquarium"
+   },
+   "summary": {
+    "en": "Interactive aquarium with touch tanks and animal encounters; 2 and under free, ages 3+ $24.95.",
+    "zh": "互动水族馆，有触摸池和动物互动；2 岁及以下免费，3 岁以上 $24.95。"
+   },
+   "categories": [
+    "aquarium"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "13530 N US Highway 183 #101",
+    "zip": "78750"
+   },
+   "geo": {
+    "lat": 30.449835,
+    "lon": -97.792282
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false,
+    "minUSD": 24.95,
+    "text": {
+     "en": "Ages 3+ $24.95; 2 and under free",
+     "zh": "3 岁以上 $24.95，2 岁及以下免费"
+    }
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.austinaquarium.com/",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "note": {
+     "en": "Holiday hours Dec 21–Jan 3: daily 10 a.m.–6 p.m.; regular hours resume Jan 4.",
+     "zh": "12/21–1/3 节日时间每天 10:00–18:00，1 月 4 日起恢复常规时间。"
+    }
+   }
+  },
+  {
+   "id": "thinkery",
+   "name": {
+    "en": "Thinkery"
+   },
+   "summary": {
+    "en": "40,000-sq-ft hands-on children's museum in Mueller; Baby Bloomers early sessions for ages 0–3 on Fridays and Saturdays.",
+    "zh": "Mueller 区 4 万平方英尺的动手型儿童博物馆；周五、周六早上有 0–3 岁专场 Baby Bloomers。"
+   },
+   "categories": [
+    "museum",
+    "indoorPlay"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1830 Simond Ave",
+    "zip": "78723"
+   },
+   "geo": {
+    "lat": 30.297566,
+    "lon": -97.704832
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "recommended",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://thinkeryaustin.org/",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "ages": {
+    "minMonths": 0,
+    "maxMonths": 131
+   },
+   "hours": {
+    "note": {
+     "en": "Hours change seasonally (holiday hours through December); check the website.",
+     "zh": "开放时间随季节调整（12 月为节日时间），请看官网。"
+    }
+   }
+  },
+  {
+   "id": "bullock-museum",
+   "name": {
+    "en": "Bullock Texas State History Museum"
+   },
+   "summary": {
+    "en": "Three floors of Texas history exhibitions and two theaters (incl. IMAX). Adults $22, youth 6–17 $16; free general admission on the first Sunday of each month.",
+    "zh": "三层德州历史展览和两个影院（含 IMAX）。成人 $22，6–17 岁 $16；每月第一个周日免费参观。"
+   },
+   "categories": [
+    "museum"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1800 N Congress Ave",
+    "zip": "78701"
+   },
+   "geo": {
+    "lat": 30.280292,
+    "lon": -97.73916
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false,
+    "minUSD": 16,
+    "maxUSD": 22,
+    "freeDays": {
+     "en": "H-E-B Free First Sunday: free general admission on the first Sunday of each month.",
+     "zh": "每月第一个周日免费参观（H-E-B Free First Sunday）。"
+    }
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.thestoryoftexas.com/visit",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "10:00",
+      "close": "17:00"
+     }
+    ],
+    "note": {
+     "en": "Closed Thanksgiving, Christmas Day, New Year's Day and Easter.",
+     "zh": "感恩节、圣诞节、元旦和复活节闭馆。"
+    }
+   }
+  },
+  {
+   "id": "texas-science-natural-history",
+   "name": {
+    "en": "Texas Science & Natural History Museum"
+   },
+   "summary": {
+    "en": "UT Austin's science and natural history museum. Adults $10, ages 5–17 $6, children 0–4 free.",
+    "zh": "UT Austin 的科学与自然历史博物馆。成人 $10，5–17 岁 $6，0–4 岁免费。"
+   },
+   "categories": [
+    "museum"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2400 Trinity St",
+    "zip": "78712"
+   },
+   "geo": {
+    "lat": 30.286981,
+    "lon": -97.732365
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false,
+    "minUSD": 6,
+    "maxUSD": 10,
+    "text": {
+     "en": "Ages 0–4 free; ages 5–17 discounted.",
+     "zh": "0–4 岁免费；5–17 岁优惠票。"
+    }
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://sciencemuseum.utexas.edu/visit",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "13:00",
+      "close": "17:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "texas-capitol",
+   "name": {
+    "en": "Texas State Capitol"
+   },
+   "summary": {
+    "en": "Free guided tours of the Texas State Capitol run daily.",
+    "zh": "德州议会大厦每天有免费导览。"
+   },
+   "categories": [
+    "landmark"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1100 Congress Ave",
+    "zip": "78701"
+   },
+   "geo": {
+    "lat": 30.276513,
+    "lon": -97.739758
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://tspb.texas.gov/plan/tours/tours.html",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "note": {
+     "en": "Free guided tours start Mon–Sat 9:00 a.m. and Sun 12:00 p.m.; last tour departs 4:15 p.m.",
+     "zh": "免费导览：周一至周六 9:00 起、周日 12:00 起，最后一团 16:15 出发。"
+    }
+   }
+  },
+  {
+   "id": "elisabet-ney",
+   "name": {
+    "en": "Elisabet Ney Museum"
+   },
+   "summary": {
+    "en": "Historic studio-museum of sculptor Elisabet Ney with free admission — currently closed for renovations.",
+    "zh": "雕塑家 Elisabet Ney 的故居工作室博物馆，免费参观——目前闭馆装修。"
+   },
+   "categories": [
+    "museum"
+   ],
+   "setting": "mixed",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "304 E 44th St",
+    "zip": "78751"
+   },
+   "geo": {
+    "lat": 30.306658,
+    "lon": -97.726274
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/department/elisabet-ney-museum",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "note": {
+     "en": "The museum is currently closed for renovations; check the website for programs.",
+     "zh": "博物馆目前闭馆装修，活动请看官网。"
+    }
+   }
+  },
+  {
+   "id": "central-library",
+   "name": {
+    "en": "Austin Central Library"
+   },
+   "summary": {
+    "en": "Downtown flagship library with Children's and Teen Areas and paid underground parking (140 spaces).",
+    "zh": "市中心旗舰图书馆，有儿童区和青少年区，地下停车场收费（140 个车位）。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "710 W Cesar Chavez St",
+    "zip": "78701"
+   },
+   "geo": {
+    "lat": 30.265968,
+    "lon": -97.751721
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://library.austintexas.gov/central-library",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "12:00",
+      "close": "17:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "zilker-park",
+   "name": {
+    "en": "Zilker Metropolitan Park"
+   },
+   "summary": {
+    "en": "Austin's oldest metropolitan park, home to Barton Springs Pool and the Zilker Eagle mini train. Weekend and holiday parking is $3/hour.",
+    "zh": "Austin 最老的都会公园，Barton Springs Pool 和 Zilker Eagle 小火车都在这里。周末和节假日停车 $3/小时。"
+   },
+   "categories": [
+    "park",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2100 Barton Springs Rd",
+    "zip": "78746"
+   },
+   "geo": {
+    "lat": 30.267918,
+    "lon": -97.768223
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/department/zilker-metropolitan-park",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "zilker-eagle",
+   "name": {
+    "en": "Zilker Eagle Mini Train"
+   },
+   "summary": {
+    "en": "New mini train looping through Zilker Park, owned and operated by Austin Parks Foundation.",
+    "zh": "Zilker 公园里新的小火车，由 Austin Parks Foundation 运营。"
+   },
+   "categories": [
+    "attraction"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2100 Barton Springs Rd",
+    "zip": "78746"
+   },
+   "geo": {
+    "lat": 30.267918,
+    "lon": -97.768223
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://zilkertrain.org/",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "16:45"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "16:45"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "16:45"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "16:45"
+     },
+     {
+      "weekday": 7,
+      "open": "10:00",
+      "close": "16:45"
+     }
+    ],
+    "note": {
+     "en": "Closed Wed–Thu and daily 1:30–2:30 p.m.; hours change with weather.",
+     "zh": "周三、周四休息；每天 13:30–14:30 暂停；天气原因可能调整。"
+    }
+   }
+  },
+  {
+   "id": "zilker-botanical-garden",
+   "name": {
+    "en": "Zilker Botanical Garden"
+   },
+   "summary": {
+    "en": "28-acre garden next to Zilker Park, open year-round.",
+    "zh": "Zilker 公园旁 28 英亩的植物园，全年开放。"
+   },
+   "categories": [
+    "garden"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2220 Barton Springs Rd",
+    "zip": "78746"
+   },
+   "geo": {
+    "lat": 30.269495,
+    "lon": -97.773047
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://zilkergarden.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "09:00",
+      "close": "17:00"
+     }
+    ],
+    "seasonal": true,
+    "note": {
+     "en": "Fall/winter hours; last entry 30 minutes before closing.",
+     "zh": "秋冬季开放时间；闭园前 30 分钟停止入园。"
+    }
+   }
+  },
+  {
+   "id": "austin-nature-science-center",
+   "name": {
+    "en": "Austin Nature & Science Center"
+   },
+   "summary": {
+    "en": "Free nature center on the west edge of Zilker Park with indoor and outdoor exhibits on Central Texas natural history; borrow nets and buckets to explore the creek.",
+    "zh": "Zilker 公园西侧的免费自然中心，有中德州自然史的室内外展览；可借网兜和小桶去小溪探索。"
+   },
+   "categories": [
+    "nature",
+    "museum"
+   ],
+   "setting": "mixed",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2389 Stratford Dr",
+    "zip": "78746"
+   },
+   "geo": {
+    "lat": 30.271903,
+    "lon": -97.774547
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "freeParking": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [
+    {
+     "en": "Free nets and buckets for the creek can be checked out at the front desk.",
+     "zh": "前台可免费借网兜和小桶去小溪探索。"
+    }
+   ],
+   "website": "https://www.austintexas.gov/parks/locations/austin-nature-and-science-center",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "12:00",
+      "close": "17:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "barton-springs-pool",
+   "name": {
+    "en": "Barton Springs Pool"
+   },
+   "summary": {
+    "en": "Spring-fed swimming pool in Zilker Park; entry fee March–October.",
+    "zh": "Zilker 公园内的泉水泳池；3–10 月收门票。"
+   },
+   "categories": [
+    "pool"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2131 William Barton Dr",
+    "zip": "78746"
+   },
+   "geo": {
+    "lat": 30.264466,
+    "lon": -97.770543
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/department/barton-springs-pool",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "butler-park",
+   "name": {
+    "en": "Butler Park (Liz Carpenter Splash Pad)"
+   },
+   "summary": {
+    "en": "Lakeside park home to the Liz Carpenter Splash Pad — listed as closed for repairs (pump room flooded) in December 2026.",
+    "zh": "湖边公园，Liz Carpenter 戏水区在此——2026 年 12 月官网显示因泵房进水维修关闭。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1000 Barton Springs Rd",
+    "zip": "78704"
+   },
+   "geo": {
+    "lat": 30.2605,
+    "lon": -97.755084
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/liz-carpenter-splash-pad",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "pease-park",
+   "name": {
+    "en": "Pease District Park"
+   },
+   "summary": {
+    "en": "41-acre central Austin district park with a city splash pad.",
+    "zh": "Austin 市中心 41 英亩的公园，有市立戏水区。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "playground",
+    "trail"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1100 Kingsbury St",
+    "zip": "78703"
+   },
+   "geo": {
+    "lat": 30.284632,
+    "lon": -97.752909
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/pease-splash-pad",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "ramsey-park",
+   "name": {
+    "en": "Ramsey Neighborhood Park"
+   },
+   "summary": {
+    "en": "Neighborhood park with the free, seasonal Ramsey Pool.",
+    "zh": "社区公园，有免费的季节性 Ramsey Pool。"
+   },
+   "categories": [
+    "park",
+    "pool",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "4301 Rosedale Ave",
+    "zip": "78756"
+   },
+   "geo": {
+    "lat": 30.313287,
+    "lon": -97.74388
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/ramsey-pool",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "mayfield-park",
+   "name": {
+    "en": "Mayfield Park & Nature Preserve"
+   },
+   "summary": {
+    "en": "23-acre historic park and nature preserve with gardens and ponds near downtown; no pets allowed.",
+    "zh": "市中心附近 23 英亩的历史公园和自然保护区，有花园和池塘；禁止携带宠物。"
+   },
+   "categories": [
+    "garden",
+    "nature"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "3505 W 35th St",
+    "zip": "78703"
+   },
+   "geo": {
+    "lat": 30.312643,
+    "lon": -97.770955
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/mayfield-park",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "peter-pan-mini-golf",
+   "name": {
+    "en": "Peter Pan Mini-Golf"
+   },
+   "summary": {
+    "en": "Classic mini-golf at the corner of Barton Springs Rd and Lamar Blvd.",
+    "zh": "Barton Springs Rd 与 Lamar Blvd 路口的经典迷你高尔夫。"
+   },
+   "categories": [
+    "sports",
+    "attraction"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1207 Barton Springs Rd",
+    "zip": "78704"
+   },
+   "geo": {
+    "lat": 30.260095,
+    "lon": -97.757664
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.peterpanminigolf.com/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "mount-bonnell",
+   "name": {
+    "en": "Covert Park at Mount Bonnell"
+   },
+   "summary": {
+    "en": "Covert Park at Mount Bonnell, a city lookout over Lake Austin.",
+    "zh": "Covert Park at Mount Bonnell，俯瞰 Lake Austin 的市立观景点。"
+   },
+   "categories": [
+    "nature",
+    "landmark"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "3800 Mount Bonnell Rd",
+    "zip": "78731"
+   },
+   "geo": {
+    "lat": 30.322119,
+    "lon": -97.773363
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/park-directory",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "mckinney-falls",
+   "name": {
+    "en": "McKinney Falls State Park"
+   },
+   "summary": {
+    "en": "State park with waterfalls and trails inside Austin. Adults $6, children 12 and under free; day passes often sell out.",
+    "zh": "Austin 市内的州立公园，有瀑布和步道。成人 $6，12 岁及以下免费；日票常常售罄。"
+   },
+   "categories": [
+    "nature",
+    "trail",
+    "park"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "5808 McKinney Falls Pkwy",
+    "zip": "78744"
+   },
+   "geo": {
+    "lat": 30.187626,
+    "lon": -97.72329
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false,
+    "minUSD": 6,
+    "text": {
+     "en": "Adults $6 daily; children 12 and under free.",
+     "zh": "成人每日 6 美元，12 岁及以下免费。"
+    }
+   },
+   "amenities": {},
+   "reservation": "recommended",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://tpwd.texas.gov/state-parks/mckinney-falls",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "08:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "08:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "08:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "08:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "08:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "08:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "08:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Gate hours. Day passes often sell out — reserve online.",
+     "zh": "大门开放时间。常常满员，建议网上预约日票。"
+    }
+   }
+  },
+  {
+   "id": "wildflower-center",
+   "name": {
+    "en": "Lady Bird Johnson Wildflower Center"
+   },
+   "summary": {
+    "en": "Native-plant botanical garden of UT Austin. Adults $15, youth 3–17 $9, younger children free.",
+    "zh": "UT Austin 的本土植物园。成人 $15，3–17 岁 $9，更小的孩子免费。"
+   },
+   "categories": [
+    "garden",
+    "nature"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "4801 La Crosse Ave",
+    "zip": "78739"
+   },
+   "geo": {
+    "lat": 30.185667,
+    "lon": -97.873404
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false,
+    "minUSD": 9,
+    "maxUSD": 15,
+    "text": {
+     "en": "Adults $15, youth (3–17) $9, younger children free.",
+     "zh": "成人 15 美元，3–17 岁 9 美元，更小的孩子免费。"
+    }
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.wildflower.org/visit",
+   "tags": [],
+   "featured": true,
+   "quality": 98,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "09:00",
+      "close": "17:00"
+     }
+    ],
+    "seasonal": true,
+    "note": {
+     "en": "Sept 1–May 31: gardens 9 a.m.–5 p.m., entry ends 4 p.m. June–August: 7 a.m.–3 p.m.",
+     "zh": "9 月 1 日至 5 月 31 日 9:00–17:00（16:00 停止入园）；6–8 月 7:00–15:00。"
+    }
+   }
+  },
+  {
+   "id": "austin-zoo",
+   "name": {
+    "en": "Austin Zoo"
+   },
+   "summary": {
+    "en": "Rescue zoo dedicated to animals in need through rescue, conservation and education.",
+    "zh": "以救助、保护和教育为宗旨的救助型动物园。"
+   },
+   "categories": [
+    "zoo"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "10808 Rawhide Trail",
+    "zip": "78736"
+   },
+   "geo": {
+    "lat": 30.26175,
+    "lon": -97.937193
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://austinzoo.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "15:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "15:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "15:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "15:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "15:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 7,
+      "open": "09:00",
+      "close": "18:00"
+     }
+    ],
+    "note": {
+     "en": "Holidays follow weekend hours; closed Christmas Day.",
+     "zh": "节假日按周末时间开放；圣诞节闭园。"
+    }
+   }
+  },
+  {
+   "id": "umlauf-sculpture-garden",
+   "name": {
+    "en": "Umlauf Sculpture Garden & Museum"
+   },
+   "summary": {
+    "en": "Sculpture garden and museum ($5) with family programs, including Sculpture Garden Storytime on some Saturdays.",
+    "zh": "雕塑花园与博物馆（$5），有家庭活动，部分周六有花园故事会。"
+   },
+   "categories": [
+    "garden",
+    "museum"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "605 Azie Morton Rd",
+    "zip": "78704"
+   },
+   "geo": {
+    "lat": 30.263044,
+    "lon": -97.766242
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false,
+    "minUSD": 5
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://umlaufsculpture.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 6,
+      "open": "11:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 7,
+      "open": "11:00",
+      "close": "16:00"
+     }
+    ],
+    "note": {
+     "en": "Closed Monday.",
+     "zh": "周一闭馆。"
+    }
+   }
+  },
+  {
+   "id": "bee-cave-library",
+   "name": {
+    "en": "Bee Cave Public Library"
+   },
+   "summary": {
+    "en": "City library at Bee Cave City Hall with kids' programs such as Lego Club, Bee Creative and BeeTweens.",
+    "zh": "位于 Bee Cave 市政厅的图书馆，有 Lego Club、Bee Creative、BeeTweens 等儿童活动。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Bee Cave",
+    "state": "TX",
+    "line1": "4000 Galleria Pkwy",
+    "zip": "78738"
+   },
+   "geo": {
+    "lat": 30.308539,
+    "lon": -97.939851
+   },
+   "cityId": "bee-cave",
+   "areaId": "west",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://library.beecavetexas.gov/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     }
+    ],
+    "note": {
+     "en": "Closed Sunday and Monday.",
+     "zh": "周日、周一闭馆。"
+    }
+   }
+  },
+  {
+   "id": "westbank-library",
+   "name": {
+    "en": "Westbank Library"
+   },
+   "summary": {
+    "en": "Westbank Community Library (West Lake Hills) with storytimes and kids' programs on its LibCal calendar.",
+    "zh": "Westbank 社区图书馆（West Lake Hills），故事会和儿童活动见其 LibCal 日历。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1309 Westbank Dr",
+    "zip": "78746"
+   },
+   "geo": {
+    "lat": 30.274023,
+    "lon": -97.811543
+   },
+   "cityId": "west-lake-hills",
+   "areaId": "west",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://westbanklibrary.com/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "10:00",
+      "close": "17:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lauras-library",
+   "name": {
+    "en": "Laura Bush Community Library (Westbank)"
+   },
+   "summary": {
+    "en": "Westbank's second branch on Bee Cave Rd, sharing the Westbank calendar of storytimes and kids' events.",
+    "zh": "Westbank 在 Bee Cave Rd 的分馆，故事会和儿童活动与 Westbank 同一日历。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "9411 Bee Cave Rd",
+    "zip": "78733"
+   },
+   "geo": {
+    "lat": 30.315621,
+    "lon": -97.871352
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://westbanklibrary.com/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     },
+     {
+      "weekday": 7,
+      "open": "10:00",
+      "close": "17:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lake-travis-library",
+   "name": {
+    "en": "Lake Travis Community Library"
+   },
+   "summary": {
+    "en": "Lake Travis Community Library's Lakeway branch with weekly story times; a West branch is in Spicewood.",
+    "zh": "Lake Travis 社区图书馆 Lakeway 馆，每周有故事会；另有 Spicewood 的 West 分馆。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Lakeway",
+    "state": "TX",
+    "line1": "1938 Lohmans Crossing",
+    "zip": "78734"
+   },
+   "geo": {
+    "lat": 30.343478,
+    "lon": -97.974247
+   },
+   "cityId": "lakeway",
+   "areaId": "west",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://laketravislibrary.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "16:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dripping-springs-library",
+   "name": {
+    "en": "Dripping Springs Community Library"
+   },
+   "summary": {
+    "en": "Community library with early-childhood, children's and teen programs on its LibCal calendar.",
+    "zh": "社区图书馆，学前、儿童和青少年活动见其 LibCal 日历。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Dripping Springs",
+    "state": "TX",
+    "line1": "501 Sportsplex Dr",
+    "zip": "78620"
+   },
+   "geo": {
+    "lat": 30.196042,
+    "lon": -98.098748
+   },
+   "cityId": "dripping-springs",
+   "areaId": "west",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.dscl.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "19:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "17:00"
+     }
+    ],
+    "note": {
+     "en": "No Sunday hours listed.",
+     "zh": "官网未列周日开放时间。"
+    }
+   }
+  },
+  {
+   "id": "hamilton-pool",
+   "name": {
+    "en": "Hamilton Pool Preserve"
+   },
+   "summary": {
+    "en": "Natural pool beneath a collapsed grotto in a Travis County preserve; reservations required ($12 per vehicle plus per-person entry).",
+    "zh": "Travis County 保护区内坍塌溶洞下的天然泳池；必须预约（每车 $12 另加每人门票）。"
+   },
+   "categories": [
+    "nature",
+    "pool"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Dripping Springs",
+    "state": "TX",
+    "line1": "24300 Hamilton Pool Rd",
+    "zip": "78620"
+   },
+   "geo": {
+    "lat": 30.342018,
+    "lon": -98.1341
+   },
+   "cityId": "dripping-springs",
+   "areaId": "west",
+   "price": {
+    "isFree": false,
+    "minUSD": 12,
+    "text": {
+     "en": "$12 per vehicle reservation plus per-person entry.",
+     "zh": "需预约，每车 12 美元另加每人入园费。"
+    }
+   },
+   "amenities": {},
+   "reservation": "required",
+   "rainyDayOK": false,
+   "tips": [
+    {
+     "en": "Reservations are required — book online before you go.",
+     "zh": "必须提前在线预约。"
+    }
+   ],
+   "website": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "buda-library",
+   "name": {
+    "en": "Buda Public Library"
+   },
+   "summary": {
+    "en": "City library at 405 E Loop St with children's, teen and family programs.",
+    "zh": "位于 405 E Loop St 的市立图书馆，有儿童、青少年和家庭活动。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Buda",
+    "state": "TX",
+    "line1": "405 E Loop St, Bldg 100",
+    "zip": "78610"
+   },
+   "geo": {
+    "lat": 30.08686,
+    "lon": -97.837161
+   },
+   "cityId": "buda",
+   "areaId": "south",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.budalibrary.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "kyle-library",
+   "name": {
+    "en": "Kyle Public Library"
+   },
+   "summary": {
+    "en": "City library with weekly storytimes: Baby Time, Wiggleworms, Toddler, Preschool and bilingual storytimes.",
+    "zh": "市立图书馆，每周有 Baby Time、Wiggleworms、幼儿、学前和双语故事会。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Kyle",
+    "state": "TX",
+    "line1": "550 Scott St",
+    "zip": "78640"
+   },
+   "geo": {
+    "lat": 29.987821,
+    "lon": -97.8826
+   },
+   "cityId": "kyle",
+   "areaId": "south",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.cityofkyle.gov/library",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:30",
+      "close": "20:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:30",
+      "close": "20:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:30",
+      "close": "20:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:30",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:30",
+      "close": "17:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:30",
+      "close": "16:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "san-marcos-library",
+   "name": {
+    "en": "San Marcos Public Library"
+   },
+   "summary": {
+    "en": "City library; its events calendar is at mysmpl.org.",
+    "zh": "市立图书馆；活动日历在 mysmpl.org。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "San Marcos",
+    "state": "TX",
+    "line1": "625 E Hopkins St",
+    "zip": "78666"
+   },
+   "geo": {
+    "lat": 29.885597,
+    "lon": -97.931589
+   },
+   "cityId": "san-marcos",
+   "areaId": "south",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.sanmarcostx.gov/3051/Library",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "meadows-center",
+   "name": {
+    "en": "The Meadows Center (Spring Lake glass-bottom boats)"
+   },
+   "summary": {
+    "en": "The Meadows Center for Water and the Environment at Spring Lake (Texas State University).",
+    "zh": "Texas State University 在 Spring Lake 的 Meadows 水与环境中心。"
+   },
+   "categories": [
+    "nature"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "San Marcos",
+    "state": "TX",
+    "line1": "201 San Marcos Springs Dr",
+    "zip": "78666"
+   },
+   "geo": {
+    "lat": 29.893061,
+    "lon": -97.92998
+   },
+   "cityId": "san-marcos",
+   "areaId": "south",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.meadowscenter.txst.edu/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "wonder-world",
+   "name": {
+    "en": "Wonder World Cave & Adventure Park"
+   },
+   "summary": {
+    "en": "Guided tours of an earthquake-formed cave plus a tram ride through a wildlife petting zoo.",
+    "zh": "地震形成的溶洞导览游，还有穿过野生动物喂养区的小火车。"
+   },
+   "categories": [
+    "attraction",
+    "nature"
+   ],
+   "setting": "mixed",
+   "address": {
+    "city": "San Marcos",
+    "state": "TX",
+    "line1": "1000 Prospect St",
+    "zip": "78666"
+   },
+   "geo": {
+    "lat": 29.878064,
+    "lon": -97.957432
+   },
+   "cityId": "san-marcos",
+   "areaId": "south",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://wonderworldpark.com/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "16:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 7,
+      "open": "10:00",
+      "close": "16:00"
+     }
+    ],
+    "note": {
+     "en": "Last all-in-one tour departs 2 hours before closing.",
+     "zh": "套票导览最后一团在闭园前 2 小时出发。"
+    }
+   }
+  },
+  {
+   "id": "taylor-library",
+   "name": {
+    "en": "Taylor Public Library"
+   },
+   "summary": {
+    "en": "City library with weekly storytimes and LEGOs at the Library on Saturdays.",
+    "zh": "市立图书馆，每周有故事会，周六有 LEGOs at the Library。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Taylor",
+    "state": "TX",
+    "line1": "801 Vance St",
+    "zip": "76574"
+   },
+   "geo": {
+    "lat": 30.574424,
+    "lon": -97.412794
+   },
+   "cityId": "taylor",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.taylortx.gov/25/Library",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 2,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 3,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 4,
+      "open": "09:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "09:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 6,
+      "open": "09:00",
+      "close": "14:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lago-vista-library",
+   "name": {
+    "en": "Lago Vista Public Library"
+   },
+   "summary": {
+    "en": "City library with storytimes for babies through pre-K and for early elementary kids.",
+    "zh": "市立图书馆，有婴儿至学前和低年级的故事会。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Lago Vista",
+    "state": "TX",
+    "line1": "5803 Thunderbird St",
+    "zip": "78645"
+   },
+   "geo": {
+    "lat": 30.452907,
+    "lon": -97.988093
+   },
+   "cityId": "lago-vista",
+   "areaId": "northwest",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.lagovistatexas.gov/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "wells-branch-library",
+   "name": {
+    "en": "Wells Branch Community Library"
+   },
+   "summary": {
+    "en": "Community library on Wells Port Dr; event sign-ups are posted on the library website.",
+    "zh": "Wells Port Dr 上的社区图书馆，活动报名见图书馆官网。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "15001 Wells Port Dr",
+    "zip": "78728"
+   },
+   "geo": {
+    "lat": 30.445712,
+    "lon": -97.675611
+   },
+   "cityId": "wells-branch",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://www.wblibrary.org/",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "20:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "18:00"
+     },
+     {
+      "weekday": 7,
+      "open": "13:00",
+      "close": "18:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bull-creek-park",
+   "name": {
+    "en": "Bull Creek District Park"
+   },
+   "summary": {
+    "en": "48-acre district park on Bull Creek, a popular creek-play spot.",
+    "zh": "Bull Creek 旁 48 英亩的公园，适合玩溪水。"
+   },
+   "categories": [
+    "park",
+    "nature"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "6701 Lakewood Dr",
+    "zip": "78731"
+   },
+   "geo": {
+    "lat": 30.368907,
+    "lon": -97.785157
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/park-directory",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "bestSeasons": [
+    "spring",
+    "summer"
+   ],
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "emma-long-park",
+   "name": {
+    "en": "Emma Long Metropolitan Park"
+   },
+   "summary": {
+    "en": "1,147-acre metropolitan park on Lake Austin.",
+    "zh": "Lake Austin 边 1147 英亩的都会公园。"
+   },
+   "categories": [
+    "park",
+    "nature"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1600 City Park Rd",
+    "zip": "78730"
+   },
+   "geo": {
+    "lat": 30.343556,
+    "lon": -97.837612
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/park-directory",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "bartholomew-park",
+   "name": {
+    "en": "Bartholomew District Park"
+   },
+   "summary": {
+    "en": "57-acre district park with a city splash pad and the Bartholomew Pool.",
+    "zh": "57 英亩的公园，有市立戏水区和 Bartholomew Pool。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "pool",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "5201 Berkman Dr",
+    "zip": "78723"
+   },
+   "geo": {
+    "lat": 30.303666,
+    "lon": -97.695267
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/bartholomew-splash-pad",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Park open 5 a.m.–10 p.m.; the city splash pad runs May–October (9 a.m.–8 p.m. May–Sept, 9 a.m.–6 p.m. in October).",
+     "zh": "公园 5:00–22:00 开放；市立戏水区 5–10 月开放（5–9 月 9:00–20:00，10 月 9:00–18:00）。"
+    }
+   }
+  },
+  {
+   "id": "mary-moore-searight-park",
+   "name": {
+    "en": "Mary Moore Searight Metropolitan Park"
+   },
+   "summary": {
+    "en": "342-acre metropolitan park in South Austin.",
+    "zh": "Austin 南部 342 英亩的都会公园。"
+   },
+   "categories": [
+    "park",
+    "playground",
+    "trail"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "907 W Slaughter Ln",
+    "zip": "78748"
+   },
+   "geo": {
+    "lat": 30.156838,
+    "lon": -97.807964
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/park-directory",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "dick-nichols-park",
+   "name": {
+    "en": "Dick Nichols District Park"
+   },
+   "summary": {
+    "en": "140-acre district park with the free, seasonal Dick Nichols Pool.",
+    "zh": "140 英亩的公园，有免费季节性 Dick Nichols Pool。"
+   },
+   "categories": [
+    "park",
+    "pool",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "8011 Beckett Rd",
+    "zip": "78749"
+   },
+   "geo": {
+    "lat": 30.214015,
+    "lon": -97.862389
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/dick-nichols-pool",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "City of Austin parks are open 5 a.m.–10 p.m. daily unless otherwise posted.",
+     "zh": "Austin 市立公园一般每天 5:00–22:00 开放（以现场公告为准）。"
+    }
+   }
+  },
+  {
+   "id": "eastwoods-park",
+   "name": {
+    "en": "Eastwoods Neighborhood Park"
+   },
+   "summary": {
+    "en": "Neighborhood park with a free city splash pad (May–October).",
+    "zh": "社区公园，有免费市立戏水区（5–10 月）。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "3001 Harris Park Ave",
+    "zip": "78705"
+   },
+   "geo": {
+    "lat": 30.290153,
+    "lon": -97.731493
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/eastwoods-splash-pad",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Park open 5 a.m.–10 p.m.; the city splash pad runs May–October (9 a.m.–8 p.m. May–Sept, 9 a.m.–6 p.m. in October).",
+     "zh": "公园 5:00–22:00 开放；市立戏水区 5–10 月开放（5–9 月 9:00–20:00，10 月 9:00–18:00）。"
+    }
+   }
+  },
+  {
+   "id": "rosewood-park",
+   "name": {
+    "en": "Rosewood Neighborhood Park"
+   },
+   "summary": {
+    "en": "Neighborhood park with a free city splash pad and Rosewood Pool.",
+    "zh": "社区公园，有免费市立戏水区和 Rosewood Pool。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "pool",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2300 Rosewood Ave",
+    "zip": "78702"
+   },
+   "geo": {
+    "lat": 30.272408,
+    "lon": -97.714842
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/rosewood-splash-pad",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Park open 5 a.m.–10 p.m.; the city splash pad runs May–October (9 a.m.–8 p.m. May–Sept, 9 a.m.–6 p.m. in October).",
+     "zh": "公园 5:00–22:00 开放；市立戏水区 5–10 月开放（5–9 月 9:00–20:00，10 月 9:00–18:00）。"
+    }
+   }
+  },
+  {
+   "id": "metz-park",
+   "name": {
+    "en": "Metz Neighborhood Park"
+   },
+   "summary": {
+    "en": "Neighborhood park with a free city splash pad and Metz Pool.",
+    "zh": "社区公园，有免费市立戏水区和 Metz Pool。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "pool",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2407 Canterbury St",
+    "zip": "78702"
+   },
+   "geo": {
+    "lat": 30.252156,
+    "lon": -97.718187
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/metz-splash-pad",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Park open 5 a.m.–10 p.m.; the city splash pad runs May–October (9 a.m.–8 p.m. May–Sept, 9 a.m.–6 p.m. in October).",
+     "zh": "公园 5:00–22:00 开放；市立戏水区 5–10 月开放（5–9 月 9:00–20:00，10 月 9:00–18:00）。"
+    }
+   }
+  },
+  {
+   "id": "ricky-guerrero-park",
+   "name": {
+    "en": "Ricky Guerrero Neighborhood Park"
+   },
+   "summary": {
+    "en": "Neighborhood park with a free city splash pad (May–October).",
+    "zh": "社区公园，有免费市立戏水区（5–10 月）。"
+   },
+   "categories": [
+    "park",
+    "splashPad",
+    "playground"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "2006 S 6th St",
+    "zip": "78704"
+   },
+   "geo": {
+    "lat": 30.247247,
+    "lon": -97.764293
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/ricky-guerrero-splash-pad",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 2,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 3,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 4,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 5,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 6,
+      "open": "05:00",
+      "close": "22:00"
+     },
+     {
+      "weekday": 7,
+      "open": "05:00",
+      "close": "22:00"
+     }
+    ],
+    "note": {
+     "en": "Park open 5 a.m.–10 p.m.; the city splash pad runs May–October (9 a.m.–8 p.m. May–Sept, 9 a.m.–6 p.m. in October).",
+     "zh": "公园 5:00–22:00 开放；市立戏水区 5–10 月开放（5–9 月 9:00–20:00，10 月 9:00–18:00）。"
+    }
+   }
+  },
+  {
+   "id": "deep-eddy-pool",
+   "name": {
+    "en": "Deep Eddy Pool"
+   },
+   "summary": {
+    "en": "Historic spring-fed pool filled daily with untreated aquifer water; entry fee.",
+    "zh": "历史悠久的泉水泳池，每天注入未经处理的地下水；收门票。"
+   },
+   "categories": [
+    "pool"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "401 Deep Eddy Ave",
+    "zip": "78703"
+   },
+   "geo": {
+    "lat": 30.276521,
+    "lon": -97.773204
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": false
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/deep-eddy-pool",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "note": {
+     "en": "Filled daily with untreated spring-fed water; closed Thanksgiving, Christmas Eve, Christmas and New Year's Day.",
+     "zh": "每天注入未经处理的泉水；感恩节、平安夜、圣诞节、元旦闭馆。"
+    }
+   }
+  },
+  {
+   "id": "big-stacy-pool",
+   "name": {
+    "en": "Big Stacy Pool"
+   },
+   "summary": {
+    "en": "Free city pool open year-round with lap and recreational swim.",
+    "zh": "全年开放的免费市立泳池，有分道和休闲游泳时段。"
+   },
+   "categories": [
+    "pool"
+   ],
+   "setting": "outdoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "700 E Live Oak St",
+    "zip": "78704"
+   },
+   "geo": {
+    "lat": 30.239755,
+    "lon": -97.747242
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {
+    "waterPlay": true
+   },
+   "reservation": "none",
+   "rainyDayOK": false,
+   "tips": [],
+   "website": "https://www.austintexas.gov/parks/locations/big-stacy-pool",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "note": {
+     "en": "Free, heated and open year-round; lap and recreational swim times vary by day.",
+     "zh": "免费、全年开放的温水泳池；各时段游泳安排每天不同。"
+    }
+   }
+  },
+  {
+   "id": "hutto-library",
+   "name": {
+    "en": "Hutto Public Library"
+   },
+   "summary": {
+    "en": "City library inside Hutto City Hall with Preschool, Baby & Toddler and Family Story Times.",
+    "zh": "位于 Hutto 市政厅内的图书馆，有学前、婴幼儿和家庭故事会。"
+   },
+   "categories": [
+    "library"
+   ],
+   "setting": "indoor",
+   "address": {
+    "line1": "500 W Live Oak St",
+    "city": "Hutto",
+    "state": "TX",
+    "zip": "78634"
+   },
+   "geo": {
+    "lat": 30.545276,
+    "lon": -97.552194
+   },
+   "cityId": "hutto",
+   "areaId": "north",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "website": "https://connect.huttotx.gov/huttotx/260155282",
+   "tags": [],
+   "featured": false,
+   "quality": 95,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21"
+  },
+  {
+   "id": "carver-museum",
+   "name": {
+    "en": "George Washington Carver Museum"
+   },
+   "summary": {
+    "en": "City museum of African American history and culture in East Austin, free to visit.",
+    "zh": "East Austin 的市立非裔历史文化博物馆，免费参观。"
+   },
+   "categories": [
+    "museum"
+   ],
+   "setting": "indoor",
+   "address": {
+    "city": "Austin",
+    "state": "TX",
+    "line1": "1165 Angelina Street",
+    "zip": "78702"
+   },
+   "geo": {
+    "lat": 30.270016,
+    "lon": -97.723896
+   },
+   "cityId": "austin",
+   "areaId": "central",
+   "price": {
+    "isFree": true
+   },
+   "amenities": {},
+   "reservation": "none",
+   "rainyDayOK": true,
+   "tips": [],
+   "tags": [],
+   "featured": false,
+   "quality": 80,
+   "sourceId": "curated",
+   "addedAt": "2026-12-21",
+   "lastVerified": "2026-12-21",
+   "hours": {
+    "weekly": [
+     {
+      "weekday": 1,
+      "open": "10:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 2,
+      "open": "10:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 3,
+      "open": "10:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 4,
+      "open": "10:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 5,
+      "open": "10:00",
+      "close": "21:00"
+     },
+     {
+      "weekday": 6,
+      "open": "10:00",
+      "close": "16:00"
+     }
+    ]
+   },
+   "website": "https://www.austintexas.gov/department/george-washington-carver-museum-cultural-and-genealogy-center",
+   "phone": "+15129744926"
+  }
+ ]
+}

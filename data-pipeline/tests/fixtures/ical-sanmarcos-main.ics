@@ -1,0 +1,1432 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18011
+DTEND;TZID=America/Chicago:20280126T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20280126T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18011
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17706
+DTEND;TZID=America/Chicago:20271221T235900
+DTSTAMP;TZID=America/Chicago:20260914T150544
+DTSTART;TZID=America/Chicago:20271221T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150544
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17706
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17687
+DTEND;TZID=America/Chicago:20271221T173000
+DTSTAMP;TZID=America/Chicago:20260914T145559
+DTSTART;TZID=America/Chicago:20271221T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145559
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17687
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17889
+DTEND;TZID=America/Chicago:20271216T235900
+DTSTAMP;TZID=America/Chicago:20261201T153928
+DTSTART;TZID=America/Chicago:20271216T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153928
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17889
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18010
+DTEND;TZID=America/Chicago:20271215T200000
+DTSTAMP;TZID=America/Chicago:20261216T105426
+DTSTART;TZID=America/Chicago:20271215T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105426
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18010
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17909
+DTEND;TZID=America/Chicago:20271214T235900
+DTSTAMP;TZID=America/Chicago:20261201T160656
+DTSTART;TZID=America/Chicago:20271214T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160656
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17909
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17705
+DTEND;TZID=America/Chicago:20271207T235900
+DTSTAMP;TZID=America/Chicago:20260914T150518
+DTSTART;TZID=America/Chicago:20271207T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150518
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17705
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17686
+DTEND;TZID=America/Chicago:20271207T173000
+DTSTAMP;TZID=America/Chicago:20260914T145536
+DTSTART;TZID=America/Chicago:20271207T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145536
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17686
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17878
+DTEND;TZID=America/Chicago:20271202T235900
+DTSTAMP;TZID=America/Chicago:20261201T150505
+DTSTART;TZID=America/Chicago:20271202T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T150505
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17878
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17888
+DTEND;TZID=America/Chicago:20271118T235900
+DTSTAMP;TZID=America/Chicago:20261201T153826
+DTSTART;TZID=America/Chicago:20271118T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153826
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17888
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18009
+DTEND;TZID=America/Chicago:20271117T200000
+DTSTAMP;TZID=America/Chicago:20261216T105404
+DTSTART;TZID=America/Chicago:20271117T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105404
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18009
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17704
+DTEND;TZID=America/Chicago:20271116T235900
+DTSTAMP;TZID=America/Chicago:20260914T150453
+DTSTART;TZID=America/Chicago:20271116T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150453
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17704
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17685
+DTEND;TZID=America/Chicago:20271116T173000
+DTSTAMP;TZID=America/Chicago:20260914T145510
+DTSTART;TZID=America/Chicago:20271116T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145510
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17685
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17908
+DTEND;TZID=America/Chicago:20271109T235900
+DTSTAMP;TZID=America/Chicago:20261201T160559
+DTSTART;TZID=America/Chicago:20271109T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160559
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17908
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17877
+DTEND;TZID=America/Chicago:20271104T235900
+DTSTAMP;TZID=America/Chicago:20261201T150409
+DTSTART;TZID=America/Chicago:20271104T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T150409
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17877
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18008
+DTEND;TZID=America/Chicago:20271027T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20271027T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18008
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17907
+DTEND;TZID=America/Chicago:20271026T235900
+DTSTAMP;TZID=America/Chicago:20261201T160458
+DTSTART;TZID=America/Chicago:20271026T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160458
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17907
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17887
+DTEND;TZID=America/Chicago:20271021T235900
+DTSTAMP;TZID=America/Chicago:20261201T153739
+DTSTART;TZID=America/Chicago:20271021T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153739
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17887
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17703
+DTEND;TZID=America/Chicago:20271019T235900
+DTSTAMP;TZID=America/Chicago:20260914T150420
+DTSTART;TZID=America/Chicago:20271019T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150420
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17703
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17684
+DTEND;TZID=America/Chicago:20271019T173000
+DTSTAMP;TZID=America/Chicago:20260914T145435
+DTSTART;TZID=America/Chicago:20271019T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145435
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17684
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17906
+DTEND;TZID=America/Chicago:20271012T235900
+DTSTAMP;TZID=America/Chicago:20261201T160424
+DTSTART;TZID=America/Chicago:20271012T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160424
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17906
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17876
+DTEND;TZID=America/Chicago:20271007T235900
+DTSTAMP;TZID=America/Chicago:20261201T150314
+DTSTART;TZID=America/Chicago:20271007T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T150314
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17876
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17702
+DTEND;TZID=America/Chicago:20271006T235900
+DTSTAMP;TZID=America/Chicago:20260914T150354
+DTSTART;TZID=America/Chicago:20271006T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150354
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17702
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17683
+DTEND;TZID=America/Chicago:20271006T173000
+DTSTAMP;TZID=America/Chicago:20260914T145404
+DTSTART;TZID=America/Chicago:20271006T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145404
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17683
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17905
+DTEND;TZID=America/Chicago:20270928T235900
+DTSTAMP;TZID=America/Chicago:20261201T160343
+DTSTART;TZID=America/Chicago:20270928T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160343
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17905
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18007
+DTEND;TZID=America/Chicago:20270922T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270922T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18007
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17682
+DTEND;TZID=America/Chicago:20270921T173000
+DTSTAMP;TZID=America/Chicago:20260914T145337
+DTSTART;TZID=America/Chicago:20270921T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145337
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17682
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17886
+DTEND;TZID=America/Chicago:20270916T235900
+DTSTAMP;TZID=America/Chicago:20261201T153612
+DTSTART;TZID=America/Chicago:20270916T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153612
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17886
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17904
+DTEND;TZID=America/Chicago:20270914T235900
+DTSTAMP;TZID=America/Chicago:20261201T160306
+DTSTART;TZID=America/Chicago:20270914T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160306
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17904
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17701
+DTEND;TZID=America/Chicago:20270907T235900
+DTSTAMP;TZID=America/Chicago:20260914T150328
+DTSTART;TZID=America/Chicago:20270907T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150328
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17701
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17681
+DTEND;TZID=America/Chicago:20270907T173000
+DTSTAMP;TZID=America/Chicago:20260914T144718
+DTSTART;TZID=America/Chicago:20270907T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144718
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17681
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17875
+DTEND;TZID=America/Chicago:20270902T235900
+DTSTAMP;TZID=America/Chicago:20261201T150217
+DTSTART;TZID=America/Chicago:20270902T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T150217
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17875
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18006
+DTEND;TZID=America/Chicago:20270825T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270825T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18006
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17903
+DTEND;TZID=America/Chicago:20270824T235900
+DTSTAMP;TZID=America/Chicago:20261201T160207
+DTSTART;TZID=America/Chicago:20270824T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T160207
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17903
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17885
+DTEND;TZID=America/Chicago:20270819T235900
+DTSTAMP;TZID=America/Chicago:20261201T153458
+DTSTART;TZID=America/Chicago:20270819T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153458
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17885
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17700
+DTEND;TZID=America/Chicago:20270817T235900
+DTSTAMP;TZID=America/Chicago:20260914T150303
+DTSTART;TZID=America/Chicago:20270817T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150303
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17700
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17680
+DTEND;TZID=America/Chicago:20270817T173000
+DTSTAMP;TZID=America/Chicago:20260914T144651
+DTSTART;TZID=America/Chicago:20270817T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144651
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17680
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17902
+DTEND;TZID=America/Chicago:20270810T235900
+DTSTAMP;TZID=America/Chicago:20261201T155344
+DTSTART;TZID=America/Chicago:20270810T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T155344
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17902
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17874
+DTEND;TZID=America/Chicago:20270805T235900
+DTSTAMP;TZID=America/Chicago:20261201T150125
+DTSTART;TZID=America/Chicago:20270805T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T150125
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17874
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17699
+DTEND;TZID=America/Chicago:20270803T235900
+DTSTAMP;TZID=America/Chicago:20260914T150241
+DTSTART;TZID=America/Chicago:20270803T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150241
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17699
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17679
+DTEND;TZID=America/Chicago:20270803T173000
+DTSTAMP;TZID=America/Chicago:20260914T144628
+DTSTART;TZID=America/Chicago:20270803T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144628
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17679
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18005
+DTEND;TZID=America/Chicago:20270728T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270728T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18005
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17901
+DTEND;TZID=America/Chicago:20270727T235900
+DTSTAMP;TZID=America/Chicago:20261201T155229
+DTSTART;TZID=America/Chicago:20270727T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T155229
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17901
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17884
+DTEND;TZID=America/Chicago:20270715T235900
+DTSTAMP;TZID=America/Chicago:20261201T153327
+DTSTART;TZID=America/Chicago:20270715T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153327
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17884
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17698
+DTEND;TZID=America/Chicago:20270706T235900
+DTSTAMP;TZID=America/Chicago:20260914T150217
+DTSTART;TZID=America/Chicago:20270706T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150217
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17698
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17678
+DTEND;TZID=America/Chicago:20270706T173000
+DTSTAMP;TZID=America/Chicago:20260914T144603
+DTSTART;TZID=America/Chicago:20270706T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144603
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17678
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17873
+DTEND;TZID=America/Chicago:20270701T235900
+DTSTAMP;TZID=America/Chicago:20261201T150032
+DTSTART;TZID=America/Chicago:20270701T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T150032
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17873
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Council Chambers https://www.sanmarcostx.gov/calendar.aspx?EID=
+ 17709
+DTEND;TZID=America/Chicago:20270624T235900
+DTSTAMP;TZID=America/Chicago:20260916T092050
+DTSTART;TZID=America/Chicago:20270624T173000
+LAST-MODIFIED;TZID=America/Chicago:20260916T092050
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Budget Workshop
+UID:17709
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18004
+DTEND;TZID=America/Chicago:20270623T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270623T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18004
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17900
+DTEND;TZID=America/Chicago:20270622T235900
+DTSTAMP;TZID=America/Chicago:20261201T155133
+DTSTART;TZID=America/Chicago:20270622T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T155133
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17900
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17899
+DTEND;TZID=America/Chicago:20270608T235900
+DTSTAMP;TZID=America/Chicago:20261201T155049
+DTSTART;TZID=America/Chicago:20270608T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T155049
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17899
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17872
+DTEND;TZID=America/Chicago:20270603T235900
+DTSTAMP;TZID=America/Chicago:20261201T145916
+DTSTART;TZID=America/Chicago:20270603T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T145916
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17872
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17697
+DTEND;TZID=America/Chicago:20270601T235900
+DTSTAMP;TZID=America/Chicago:20260914T150146
+DTSTART;TZID=America/Chicago:20270601T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150146
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17697
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17677
+DTEND;TZID=America/Chicago:20270601T173000
+DTSTAMP;TZID=America/Chicago:20260914T144534
+DTSTART;TZID=America/Chicago:20270601T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144534
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17677
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18003
+DTEND;TZID=America/Chicago:20270526T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270526T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18003
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17898
+DTEND;TZID=America/Chicago:20270525T235900
+DTSTAMP;TZID=America/Chicago:20261201T154924
+DTSTART;TZID=America/Chicago:20270525T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154924
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17898
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17883
+DTEND;TZID=America/Chicago:20270520T235900
+DTSTAMP;TZID=America/Chicago:20261201T153241
+DTSTART;TZID=America/Chicago:20270520T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153241
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17883
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17696
+DTEND;TZID=America/Chicago:20270518T235900
+DTSTAMP;TZID=America/Chicago:20260914T150123
+DTSTART;TZID=America/Chicago:20270518T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150123
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17696
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17676
+DTEND;TZID=America/Chicago:20270518T173000
+DTSTAMP;TZID=America/Chicago:20260914T144507
+DTSTART;TZID=America/Chicago:20270518T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144507
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17676
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17871
+DTEND;TZID=America/Chicago:20270513T235900
+DTSTAMP;TZID=America/Chicago:20261201T145833
+DTSTART;TZID=America/Chicago:20270513T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T145833
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17871
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17897
+DTEND;TZID=America/Chicago:20270511T235900
+DTSTAMP;TZID=America/Chicago:20261201T154851
+DTSTART;TZID=America/Chicago:20270511T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154851
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17897
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17695
+DTEND;TZID=America/Chicago:20270504T235900
+DTSTAMP;TZID=America/Chicago:20260914T150059
+DTSTART;TZID=America/Chicago:20270504T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150059
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17695
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17675
+DTEND;TZID=America/Chicago:20270504T173000
+DTSTAMP;TZID=America/Chicago:20260914T144443
+DTSTART;TZID=America/Chicago:20270504T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144443
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17675
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18002
+DTEND;TZID=America/Chicago:20270428T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270428T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18002
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17896
+DTEND;TZID=America/Chicago:20270427T235900
+DTSTAMP;TZID=America/Chicago:20261201T154806
+DTSTART;TZID=America/Chicago:20270427T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154806
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17896
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17694
+DTEND;TZID=America/Chicago:20270420T235900
+DTSTAMP;TZID=America/Chicago:20260914T150035
+DTSTART;TZID=America/Chicago:20270420T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150035
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17694
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17674
+DTEND;TZID=America/Chicago:20270420T173000
+DTSTAMP;TZID=America/Chicago:20260914T144416
+DTSTART;TZID=America/Chicago:20270420T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144416
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17674
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17882
+DTEND;TZID=America/Chicago:20270415T235900
+DTSTAMP;TZID=America/Chicago:20261201T153144
+DTSTART;TZID=America/Chicago:20270415T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153144
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17882
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17895
+DTEND;TZID=America/Chicago:20270413T235900
+DTSTAMP;TZID=America/Chicago:20261201T154700
+DTSTART;TZID=America/Chicago:20270413T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154700
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17895
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17693
+DTEND;TZID=America/Chicago:20270406T235900
+DTSTAMP;TZID=America/Chicago:20260914T150013
+DTSTART;TZID=America/Chicago:20270406T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T150013
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17693
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17673
+DTEND;TZID=America/Chicago:20270406T173000
+DTSTAMP;TZID=America/Chicago:20260914T144355
+DTSTART;TZID=America/Chicago:20270406T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144355
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17673
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17870
+DTEND;TZID=America/Chicago:20270401T235900
+DTSTAMP;TZID=America/Chicago:20261201T145318
+DTSTART;TZID=America/Chicago:20270401T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T145318
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17870
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17692
+DTEND;TZID=America/Chicago:20270330T235900
+DTSTAMP;TZID=America/Chicago:20260914T145946
+DTSTART;TZID=America/Chicago:20270330T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145946
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17692
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17672
+DTEND;TZID=America/Chicago:20270330T173000
+DTSTAMP;TZID=America/Chicago:20260914T144329
+DTSTART;TZID=America/Chicago:20270330T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144329
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17672
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18001
+DTEND;TZID=America/Chicago:20270324T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270324T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18001
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17894
+DTEND;TZID=America/Chicago:20270323T235900
+DTSTAMP;TZID=America/Chicago:20261201T154718
+DTSTART;TZID=America/Chicago:20270323T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154718
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17894
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17881
+DTEND;TZID=America/Chicago:20270318T235900
+DTSTAMP;TZID=America/Chicago:20261201T153056
+DTSTART;TZID=America/Chicago:20270318T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153056
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17881
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17869
+DTEND;TZID=America/Chicago:20270304T235900
+DTSTAMP;TZID=America/Chicago:20261201T144842
+DTSTART;TZID=America/Chicago:20270304T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T144842
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17869
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17691
+DTEND;TZID=America/Chicago:20270302T235900
+DTSTAMP;TZID=America/Chicago:20260914T145921
+DTSTART;TZID=America/Chicago:20270302T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145921
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17691
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17671
+DTEND;TZID=America/Chicago:20270302T173000
+DTSTAMP;TZID=America/Chicago:20260914T144307
+DTSTART;TZID=America/Chicago:20270302T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144307
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17671
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18000
+DTEND;TZID=America/Chicago:20270224T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270224T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:18000
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17893
+DTEND;TZID=America/Chicago:20270223T235900
+DTSTAMP;TZID=America/Chicago:20261201T154420
+DTSTART;TZID=America/Chicago:20270223T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154420
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17893
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17880
+DTEND;TZID=America/Chicago:20270218T235900
+DTSTAMP;TZID=America/Chicago:20261201T153019
+DTSTART;TZID=America/Chicago:20270218T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T153019
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17880
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17690
+DTEND;TZID=America/Chicago:20270216T235900
+DTSTAMP;TZID=America/Chicago:20260914T145851
+DTSTART;TZID=America/Chicago:20270216T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145851
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17690
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17670
+DTEND;TZID=America/Chicago:20270216T173000
+DTSTAMP;TZID=America/Chicago:20260914T144241
+DTSTART;TZID=America/Chicago:20270216T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144241
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17670
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Golden Sweetheart's Ball is a special Valentine’s celebra
+ tion for couples and singles in San Marcos and surrounding communities pri
+ marily for those aged 50 or above. Exceptions will be made for those under
+  50 if accompanying a guest that is 50 or above. It includes an elegant da
+ nce with  great music\, door prizes and a catered dinner. Attire is dressy
+  to semi-formal and the dress code will be enforced. https://www.sanmarcos
+ tx.gov/calendar.aspx?EID=17866
+DTEND;TZID=America/Chicago:20270212T220000
+DTSTAMP;TZID=America/Chicago:20261201T141840
+DTSTART;TZID=America/Chicago:20270212T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T141840
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Golden Sweetheart's Ball
+UID:17866
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17892
+DTEND;TZID=America/Chicago:20270209T235900
+DTSTAMP;TZID=America/Chicago:20261201T154348
+DTSTART;TZID=America/Chicago:20270209T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154348
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17892
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17868
+DTEND;TZID=America/Chicago:20270204T235900
+DTSTAMP;TZID=America/Chicago:20261201T144733
+DTSTART;TZID=America/Chicago:20270204T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T144733
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Historic Preservation Commission
+UID:17868
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17689
+DTEND;TZID=America/Chicago:20270202T235900
+DTSTAMP;TZID=America/Chicago:20260914T145825
+DTSTART;TZID=America/Chicago:20270202T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145825
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17689
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17669
+DTEND;TZID=America/Chicago:20270202T173000
+DTSTAMP;TZID=America/Chicago:20260914T144213
+DTSTART;TZID=America/Chicago:20270202T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144213
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17669
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17708
+DTEND;TZID=America/Chicago:20270129T170000
+DTSTAMP;TZID=America/Chicago:20260916T091916
+DTSTART;TZID=America/Chicago:20270129T083000
+LAST-MODIFIED;TZID=America/Chicago:20260916T091916
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:City Council Visioning Session - Day 2
+UID:17708
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17707
+DTEND;TZID=America/Chicago:20270128T170000
+DTSTAMP;TZID=America/Chicago:20260916T091830
+DTSTART;TZID=America/Chicago:20270128T083000
+LAST-MODIFIED;TZID=America/Chicago:20260916T091830
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:City Council Visioning Session - Day 1
+UID:17707
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17999
+DTEND;TZID=America/Chicago:20270127T200000
+DTSTAMP;TZID=America/Chicago:20261216T105332
+DTSTART;TZID=America/Chicago:20270127T173000
+LAST-MODIFIED;TZID=America/Chicago:20261216T105332
+LOCATION:<p>City Hall Conference Room</p> - 630 E. Hopkins St.  San Marcos 
+ TX 78666
+SEQUENCE:0
+SUMMARY:Arts Commission 
+UID:17999
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17891
+DTEND;TZID=America/Chicago:20270126T235900
+DTSTAMP;TZID=America/Chicago:20261201T154309
+DTSTART;TZID=America/Chicago:20270126T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154309
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17891
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17879
+DTEND;TZID=America/Chicago:20270121T235900
+DTSTAMP;TZID=America/Chicago:20261201T152933
+DTSTART;TZID=America/Chicago:20270121T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T152933
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Zoning Board of Adjustments
+UID:17879
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=18015
+DTEND;TZID=America/Chicago:20270120T200000
+DTSTAMP;TZID=America/Chicago:20261218T140959
+DTSTART;TZID=America/Chicago:20270120T180000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140959
+LOCATION:<p data-pasted="true"><strong>Municipal Building 3 - behind City H
+ all\, 630 East Hopkins\, San Marcos\, Texas</strong></p> - Municipal Build
+ ing 3 - behind City Hall 630 E Hopkins San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Public Hearing - Human Services Advisory Board
+UID:18015
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17688
+DTEND;TZID=America/Chicago:20270119T235900
+DTSTAMP;TZID=America/Chicago:20260914T145759
+DTSTART;TZID=America/Chicago:20270119T180000
+LAST-MODIFIED;TZID=America/Chicago:20260914T145759
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Regular Meeting
+UID:17688
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17086
+DTEND;TZID=America/Chicago:20270119T173000
+DTSTAMP;TZID=America/Chicago:20260914T144051
+DTSTART;TZID=America/Chicago:20270119T150000
+LAST-MODIFIED;TZID=America/Chicago:20260914T144051
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:San Marcos City Council Work Session
+UID:17086
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Community Town Halls serve as an opportunity for community memb
+ ers to receive updates\, ask questions\, and share ideas or concerns.  \n 
+ https://www.sanmarcostx.gov/calendar.aspx?EID=18014
+DTEND;TZID=America/Chicago:20270113T193000
+DTSTAMP;TZID=America/Chicago:20261216T163212
+DTSTART;TZID=America/Chicago:20270113T180000
+LAST-MODIFIED;TZID=America/Chicago:20261216T163212
+LOCATION:<h3 class="subhead2">Centro Cultural Hispano de San Marcos</h3><p>
+ <br></p> - 211 Lee Street  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Community Town Halls on Priorities and Vision
+UID:18014
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Community Town Halls serve as an opportunity for community memb
+ ers to receive updates\, ask questions\, and share ideas or concerns.  \n 
+ https://www.sanmarcostx.gov/calendar.aspx?EID=18013
+DTEND;TZID=America/Chicago:20270113T133000
+DTSTAMP;TZID=America/Chicago:20261216T163040
+DTSTART;TZID=America/Chicago:20270113T120000
+LAST-MODIFIED;TZID=America/Chicago:20261216T163040
+LOCATION:San Marcos Public Library - 625 E. Hopkins St.  San Marcos TX 7866
+ 6
+SEQUENCE:0
+SUMMARY:Community Town Halls on Priorities and Vision
+UID:18013
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City Council Chambers / Virtual https://www.sanmarcostx.gov/cal
+ endar.aspx?EID=17890
+DTEND;TZID=America/Chicago:20270112T235900
+DTSTAMP;TZID=America/Chicago:20261201T154221
+DTSTART;TZID=America/Chicago:20270112T180000
+LAST-MODIFIED;TZID=America/Chicago:20261201T154221
+LOCATION:City Hall - 630 E Hopkins  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Planning and Zoning Commission
+UID:17890
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17747
+DTEND;TZID=America/Chicago:20270112T120000
+DTSTAMP;TZID=America/Chicago:20261016T091649
+DTSTART;TZID=America/Chicago:20270112T103000
+LAST-MODIFIED;TZID=America/Chicago:20261016T091649
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Meet and Confer (SMFD)
+UID:17747
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Parks and Recreation invites dads (or other father figures) to 
+ bring your kiddos to Donuts & Dinos with Dad. We will provide light treats
+ \, games\, crafts and keepsakes for you and your family to enjoy! https://
+ www.sanmarcostx.gov/calendar.aspx?EID=17865
+DTEND;TZID=America/Chicago:20270109T130000
+DTSTAMP;TZID=America/Chicago:20261201T140239
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20261201T140239
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Donuts and Dinos with Dad
+UID:17865
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Volunteer event where we respectfully remove and dismantle the 
+ wreaths placed on the graves of Veterans resting in the City Cemetery. Ple
+ ase bring gloves\, a broomstick\, and wear clothes appropriate for working
+  outside.  \n https://www.sanmarcostx.gov/calendar.aspx?EID=17911
+DTEND;TZID=America/Chicago:20270109T235900
+DTSTAMP;TZID=America/Chicago:20261202T132336
+DTSTART;TZID=America/Chicago:20270109T100000
+LAST-MODIFIED;TZID=America/Chicago:20261202T132336
+LOCATION:San Marcos City Cemetery - 1001 Old Ranch Road 12  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Wreaths Out Day
+UID:17911
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.sanmarcostx.gov/calendar.aspx?EID=17751
+DTEND;TZID=America/Chicago:20270107T120000
+DTSTAMP;TZID=America/Chicago:20261016T091627
+DTSTART;TZID=America/Chicago:20270107T090000
+LAST-MODIFIED;TZID=America/Chicago:20261016T091627
+LOCATION:San Marcos Activity Center - 501 E Hopkins Street  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Meet and Confer (SMPD)
+UID:17751
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Community Town Halls serve as an opportunity for community memb
+ ers to receive updates\, ask questions\, and share ideas or concerns.  \n 
+ https://www.sanmarcostx.gov/calendar.aspx?EID=18012
+DTEND;TZID=America/Chicago:20270106T193000
+DTSTAMP;TZID=America/Chicago:20261216T162911
+DTSTART;TZID=America/Chicago:20270106T180000
+LAST-MODIFIED;TZID=America/Chicago:20261216T162911
+LOCATION:Dunbar Park > Paul Laurence Dunbar Recreation Center - 801 W MLK  
+ San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Community Town Halls on Priorities and Vision
+UID:18012
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Start the year off right with this free event for all ages! A 1
+ .1 mile trail run (or hop\, soar\, leap\, walk) of discoveries where you w
+ ill learn how local wildlife spends the winter. Dress up like your favorit
+ e woodland creature for extra fun and prizes! No reservation necessary\; r
+ efreshments and finisher "medal" provided to all those who complete the co
+ urse. Meet at Ramon Lucio Park and bring a reusable water bottle (water pr
+ ovided). No city streets will be utilized for this run. https://www.sanmar
+ costx.gov/calendar.aspx?EID=17864
+DTEND;TZID=America/Chicago:20270101T150000
+DTSTAMP;TZID=America/Chicago:20261201T134752
+DTSTART;TZID=America/Chicago:20270101T130000
+LAST-MODIFIED;TZID=America/Chicago:20261201T134752
+LOCATION:Ramon Lucio Park - 601 S CM Allen Parkway  San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Day One Kid's Run
+UID:17864
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:City of San Marcos offices and facilities will be closed in obs
+ ervance of the holiday. Regular hours and services will resume on the next
+  business day. https://www.sanmarcostx.gov/calendar.aspx?EID=17610
+DTEND;TZID=America/Chicago:20261225T170000
+DTSTAMP;TZID=America/Chicago:20260811T162530
+DTSTART;TZID=America/Chicago:20261224T080000
+LAST-MODIFIED;TZID=America/Chicago:20260811T162530
+LOCATION: -   San Marcos TX 78666
+SEQUENCE:0
+SUMMARY:Christmas - City Office Closed
+UID:17610
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Join us at the San Marcos Discovery Center as we make holiday g
+ ifts and ornaments from items collected sustainably from nature. Program i
+ s come and go but projects must be completed by noon. Arrive early for the
+  best selection of craft supplies. Projects are appropriate for ages 4 and
+  up. Free\, no registration required. \n https://www.sanmarcostx.gov/calen
+ dar.aspx?EID=17910
+DTEND;TZID=America/Chicago:20261223T120000
+DTSTAMP;TZID=America/Chicago:20261201T161631
+DTSTART;TZID=America/Chicago:20261223T080000
+LAST-MODIFIED;TZID=America/Chicago:20261201T161631
+LOCATION:San Marcos Discovery Center - 430 Riverside Drive  San Marcos TX 7
+ 8666
+SEQUENCE:0
+SUMMARY:Hollyday Gifts From Nature
+UID:17910
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+END:VCALENDAR

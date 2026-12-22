@@ -1,0 +1,404 @@
+{
+ "_doc": "Recurring programs verified by a person on the official page (sourceUrl) on verifiedAt. Only dates/times stated on that page are encoded; re-verify before extending validTo. Expanded 45 days ahead by sources/recurring.py.",
+ "programs": [
+  {
+   "id": "thinkery-baby-bloomers",
+   "title": {
+    "en": "Baby Bloomers at Thinkery",
+    "zh": "Thinkery 婴幼儿专场（Baby Bloomers）"
+   },
+   "summary": {
+    "en": "Thinkery opens early for children 0–36 months and their caregivers, Fridays and Saturdays 8–10 AM. $9 ($7 members, $3 Museums for All); reserve tickets in advance.",
+    "zh": "Thinkery 周五、周六早上 8–10 点专为 0–36 个月宝宝和家长开放。门票 $9（会员 $7，Museums for All $3），需提前订票。"
+   },
+   "rule": {
+    "weekdays": [
+     5,
+     6
+    ],
+    "start": "08:00",
+    "end": "10:00"
+   },
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-31",
+   "excludeDates": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "placeId": "thinkery",
+   "eventCategories": [
+    "playgroup"
+   ],
+   "price": {
+    "isFree": false,
+    "minUSD": 3,
+    "maxUSD": 9,
+    "text": {
+     "en": "$9 standard, $7 members, $3 Museums for All",
+     "zh": "标准 $9，会员 $7，Museums for All $3"
+    }
+   },
+   "setting": "indoor",
+   "registration": "recommended",
+   "url": "https://thinkeryaustin.org/program/baby-bloomers/",
+   "sourceUrl": "https://thinkeryaustin.org/program/baby-bloomers/",
+   "verifiedAt": "2026-12-21",
+   "ages": {
+    "minMonths": 0,
+    "maxMonths": 36
+   }
+  },
+  {
+   "id": "umlauf-sculpture-garden-storytime",
+   "title": {
+    "en": "Public Tour + Sculpture Garden Storytime",
+    "zh": "雕塑花园故事会 + 公共导览"
+   },
+   "summary": {
+    "en": "Docent tour of the UMLAUF garden at noon while kids join Sculpture Garden Storytime. Free with admission; no registration.",
+    "zh": "中午 12 点讲解员带逛雕塑花园，孩子参加花园故事会。含在门票内，无需报名。"
+   },
+   "dates": [
+    "2027-01-16"
+   ],
+   "rule": {
+    "start": "12:00"
+   },
+   "placeId": "umlauf-sculpture-garden",
+   "eventCategories": [
+    "storytime",
+    "artsCrafts"
+   ],
+   "price": {
+    "isFree": false,
+    "minUSD": 5,
+    "text": {
+     "en": "Included with $5 admission",
+     "zh": "含在 5 美元门票内"
+    }
+   },
+   "setting": "outdoor",
+   "registration": "none",
+   "isRecurringProgram": true,
+   "url": "https://umlaufsculpture.org/",
+   "sourceUrl": "https://umlaufsculpture.org/",
+   "verifiedAt": "2026-12-21"
+  },
+  {
+   "id": "kyle-baby-time",
+   "title": {
+    "en": "Baby Time (0–12 months)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime. Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（0–12 个月）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     1,
+     3
+    ],
+    "start": "09:45"
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 0,
+    "maxMonths": 12
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "kyle-wiggleworms-mon",
+   "title": {
+    "en": "Wiggleworms Storytime (12–24 months)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime. Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（12–24 个月）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     1
+    ],
+    "start": "10:30"
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 12,
+    "maxMonths": 24
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "kyle-wiggleworms-fri",
+   "title": {
+    "en": "Wiggleworms Storytime (12–24 months)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime (3rd Fridays). Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（12–24 个月，每月第 3 个周五）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     5
+    ],
+    "start": "10:30",
+    "nth": [
+     3
+    ]
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 12,
+    "maxMonths": 24
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "kyle-toddler-storytime",
+   "title": {
+    "en": "Toddler Storytime (24–36 months)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime. Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（24–36 个月）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     2
+    ],
+    "start": "09:45"
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 24,
+    "maxMonths": 36
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "kyle-preschool-storytime",
+   "title": {
+    "en": "Preschool Storytime (3–5 years)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime. Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（3–5 岁）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     2
+    ],
+    "start": "10:30"
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 36,
+    "maxMonths": 71
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "kyle-bilingual-toddler",
+   "title": {
+    "en": "Bilingual Toddler Storytime (0–3 years)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime in English and Spanish. Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（0–3 岁，英语和西班牙语双语）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     3
+    ],
+    "start": "10:30"
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 0,
+    "maxMonths": 36
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "kyle-bilingual-storytime",
+   "title": {
+    "en": "Bilingual Storytime (3–5 years)"
+   },
+   "summary": {
+    "en": "Kyle Public Library weekly storytime in English and Spanish. Check the library calendar around holidays.",
+    "zh": "Kyle Public Library 每周故事会（3–5 岁，英语和西班牙语双语）。节假日前后请查看图书馆日历。"
+   },
+   "rule": {
+    "weekdays": [
+     4
+    ],
+    "start": "09:45"
+   },
+   "validFrom": "2027-01-04",
+   "validTo": "2027-05-29",
+   "placeId": "kyle-library",
+   "eventCategories": [
+    "storytime"
+   ],
+   "ages": {
+    "minMonths": 36,
+    "maxMonths": 71
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "url": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "sourceUrl": "https://www.cityofkyle.gov/living-here/library/library-events/childrens-events/",
+   "verifiedAt": "2026-12-21",
+   "_note": "Weekly schedule from the library's Youth and Teen Programs page; holiday-week sessions are not listed, so occurrences start Jan 4, 2027."
+  },
+  {
+   "id": "pflugerville-pfreeze-pflop",
+   "title": {
+    "en": "Pfreeze Pflop"
+   },
+   "summary": {
+    "en": "New Year's Day slide into the unheated Scott Mentzer Pool; free with a canned or dry food donation. Line up before 10 a.m.",
+    "zh": "元旦在未加热的 Scott Mentzer Pool 滑水下池；捐一件罐头或干货食品即可免费参加。10 点前排队。"
+   },
+   "dates": [
+    "2027-01-01"
+   ],
+   "rule": {
+    "start": "09:00",
+    "end": "10:00"
+   },
+   "venueName": "Scott Mentzer Pool",
+   "eventCategories": [
+    "holiday",
+    "sports"
+   ],
+   "price": {
+    "isFree": true
+   },
+   "setting": "outdoor",
+   "registration": "none",
+   "isRecurringProgram": false,
+   "featured": true,
+   "url": "https://www.pflugervilletx.gov/pfreeze-pflop",
+   "sourceUrl": "https://www.pflugervilletx.gov/pfreeze-pflop",
+   "verifiedAt": "2026-12-21"
+  },
+  {
+   "id": "pflugerville-winter-pfest",
+   "title": {
+    "en": "Winter Pfest at the Library"
+   },
+   "summary": {
+    "en": "Winter-themed crafts, games, balloon animals and refreshments for families with children 10 and younger.",
+    "zh": "冬季主题手工、游戏、气球造型和茶点，适合有 10 岁及以下孩子的家庭。"
+   },
+   "dates": [
+    "2027-01-09"
+   ],
+   "rule": {
+    "start": "14:00",
+    "end": "16:00"
+   },
+   "placeId": "pflugerville-library",
+   "eventCategories": [
+    "holiday",
+    "artsCrafts"
+   ],
+   "ages": {
+    "minMonths": 0,
+    "maxMonths": 131
+   },
+   "price": {
+    "isFree": true
+   },
+   "setting": "indoor",
+   "registration": "none",
+   "isRecurringProgram": false,
+   "url": "https://www.pflugervilletx.gov/holiday-pfestivities",
+   "sourceUrl": "https://www.pflugervilletx.gov/holiday-pfestivities",
+   "verifiedAt": "2026-12-21"
+  }
+ ]
+}

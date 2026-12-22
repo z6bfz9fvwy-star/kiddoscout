@@ -1,0 +1,2671 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5579
+DTEND;TZID=America/Chicago:20330406T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20330406T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5579
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5578
+DTEND;TZID=America/Chicago:20330302T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20330302T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5578
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5577
+DTEND;TZID=America/Chicago:20330202T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20330202T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5577
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5576
+DTEND;TZID=America/Chicago:20330105T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20330105T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5576
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5575
+DTEND;TZID=America/Chicago:20321201T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20321201T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5575
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5574
+DTEND;TZID=America/Chicago:20321103T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20321103T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5574
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5573
+DTEND;TZID=America/Chicago:20321006T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20321006T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5573
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5572
+DTEND;TZID=America/Chicago:20320901T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320901T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5572
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5571
+DTEND;TZID=America/Chicago:20320804T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320804T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5571
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5570
+DTEND;TZID=America/Chicago:20320707T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320707T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5570
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5569
+DTEND;TZID=America/Chicago:20320602T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320602T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5569
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5568
+DTEND;TZID=America/Chicago:20320505T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320505T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5568
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5567
+DTEND;TZID=America/Chicago:20320407T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320407T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5567
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5566
+DTEND;TZID=America/Chicago:20320303T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320303T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5566
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5565
+DTEND;TZID=America/Chicago:20320204T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320204T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5565
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5564
+DTEND;TZID=America/Chicago:20320107T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20320107T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5564
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5563
+DTEND;TZID=America/Chicago:20311203T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20311203T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5563
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5562
+DTEND;TZID=America/Chicago:20311105T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20311105T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5562
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5561
+DTEND;TZID=America/Chicago:20311001T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20311001T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5561
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5560
+DTEND;TZID=America/Chicago:20310903T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310903T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5560
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5559
+DTEND;TZID=America/Chicago:20310806T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310806T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5559
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5558
+DTEND;TZID=America/Chicago:20310702T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310702T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5558
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5557
+DTEND;TZID=America/Chicago:20310604T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310604T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5557
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5556
+DTEND;TZID=America/Chicago:20310507T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310507T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5556
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5555
+DTEND;TZID=America/Chicago:20310402T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310402T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5555
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5554
+DTEND;TZID=America/Chicago:20310305T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310305T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5554
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5553
+DTEND;TZID=America/Chicago:20310205T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310205T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5553
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5552
+DTEND;TZID=America/Chicago:20310101T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20310101T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5552
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5551
+DTEND;TZID=America/Chicago:20301204T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20301204T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5551
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5550
+DTEND;TZID=America/Chicago:20301106T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20301106T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5550
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5549
+DTEND;TZID=America/Chicago:20301002T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20301002T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5549
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5548
+DTEND;TZID=America/Chicago:20300904T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300904T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5548
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5547
+DTEND;TZID=America/Chicago:20300807T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300807T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5547
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5546
+DTEND;TZID=America/Chicago:20300703T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300703T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5546
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5545
+DTEND;TZID=America/Chicago:20300605T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300605T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5545
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5544
+DTEND;TZID=America/Chicago:20300501T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300501T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5544
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5543
+DTEND;TZID=America/Chicago:20300403T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300403T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5543
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5542
+DTEND;TZID=America/Chicago:20300306T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300306T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5542
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5541
+DTEND;TZID=America/Chicago:20300206T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300206T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5541
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5540
+DTEND;TZID=America/Chicago:20300102T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20300102T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5540
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5539
+DTEND;TZID=America/Chicago:20291205T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20291205T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5539
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5538
+DTEND;TZID=America/Chicago:20291107T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20291107T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5538
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5537
+DTEND;TZID=America/Chicago:20291003T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20291003T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5537
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5536
+DTEND;TZID=America/Chicago:20290905T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290905T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5536
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5535
+DTEND;TZID=America/Chicago:20290801T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290801T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5535
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5534
+DTEND;TZID=America/Chicago:20290704T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290704T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5534
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5533
+DTEND;TZID=America/Chicago:20290606T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290606T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5533
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5532
+DTEND;TZID=America/Chicago:20290502T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290502T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5532
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5531
+DTEND;TZID=America/Chicago:20290404T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290404T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5531
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5530
+DTEND;TZID=America/Chicago:20290307T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290307T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5530
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5529
+DTEND;TZID=America/Chicago:20290207T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290207T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5529
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5084
+DTEND;TZID=America/Chicago:20290103T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20290103T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5084
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5083
+DTEND;TZID=America/Chicago:20281206T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20281206T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5083
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5082
+DTEND;TZID=America/Chicago:20281101T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20281101T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5082
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5081
+DTEND;TZID=America/Chicago:20281004T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20281004T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5081
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5080
+DTEND;TZID=America/Chicago:20280906T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280906T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5080
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5079
+DTEND;TZID=America/Chicago:20280802T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280802T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5079
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5676
+DTEND;TZID=America/Chicago:20280710T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280710T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5676
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5078
+DTEND;TZID=America/Chicago:20280705T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280705T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5078
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5675
+DTEND;TZID=America/Chicago:20280612T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280612T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5675
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5077
+DTEND;TZID=America/Chicago:20280607T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280607T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5077
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5674
+DTEND;TZID=America/Chicago:20280508T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280508T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5674
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5076
+DTEND;TZID=America/Chicago:20280503T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280503T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5076
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5673
+DTEND;TZID=America/Chicago:20280410T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280410T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5673
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5075
+DTEND;TZID=America/Chicago:20280405T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280405T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5075
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5672
+DTEND;TZID=America/Chicago:20280313T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280313T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5672
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5074
+DTEND;TZID=America/Chicago:20280301T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280301T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5074
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5671
+DTEND;TZID=America/Chicago:20280214T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280214T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5671
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5073
+DTEND;TZID=America/Chicago:20280202T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280202T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5073
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5670
+DTEND;TZID=America/Chicago:20280110T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20280110T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5670
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5072
+DTEND;TZID=America/Chicago:20280105T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20280105T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5072
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7058
+DTEND;TZID=America/Chicago:20271231T100000
+DTSTAMP;TZID=America/Chicago:20261111T095330
+DTSTART;TZID=America/Chicago:20271231T090000
+LAST-MODIFIED;TZID=America/Chicago:20261111T095330
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Polar Bear Plunge
+UID:7058
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7069
+DTEND;VALUE=DATE:20271231
+DTSTAMP;TZID=America/Chicago:20261214T101234
+DTSTART;VALUE=DATE:20271231
+LAST-MODIFIED;TZID=America/Chicago:20261214T101234
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for New Year's Holiday
+UID:7069
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7068
+DTEND;VALUE=DATE:20271227
+DTSTAMP;TZID=America/Chicago:20261214T101419
+DTSTART;VALUE=DATE:20271224
+LAST-MODIFIED;TZID=America/Chicago:20261214T101419
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Christmas Holiday
+UID:7068
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7152
+DTEND;VALUE=DATE:20271223
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20271223
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7152
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7035
+DTEND;TZID=America/Chicago:20271220T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20271220T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7035
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5669
+DTEND;TZID=America/Chicago:20271213T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20271213T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5669
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7023
+DTEND;TZID=America/Chicago:20271206T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20271206T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7023
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7057
+DTEND;TZID=America/Chicago:20271203T210000
+DTSTAMP;TZID=America/Chicago:20261111T095155
+DTSTART;TZID=America/Chicago:20271203T180000
+LAST-MODIFIED;TZID=America/Chicago:20261111T095155
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lights On!
+UID:7057
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5071
+DTEND;TZID=America/Chicago:20271201T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20271201T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5071
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7133
+DTEND;TZID=America/Chicago:20271201T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20271201T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7133
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7067
+DTEND;VALUE=DATE:20271126
+DTSTAMP;TZID=America/Chicago:20261214T101344
+DTSTART;VALUE=DATE:20271125
+LAST-MODIFIED;TZID=America/Chicago:20261214T101344
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Thanksgiving Holiday
+UID:7067
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7151
+DTEND;VALUE=DATE:20271125
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20271125
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7151
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7121
+DTEND;TZID=America/Chicago:20271118T110000
+DTSTAMP;TZID=America/Chicago:20261214T132403
+DTSTART;TZID=America/Chicago:20271118T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T132403
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Board of Ethics Meeting
+UID:7121
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7034
+DTEND;TZID=America/Chicago:20271115T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20271115T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7034
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7056
+DTEND;TZID=America/Chicago:20271111T120000
+DTSTAMP;TZID=America/Chicago:20261111T095000
+DTSTART;TZID=America/Chicago:20271111T110000
+LAST-MODIFIED;TZID=America/Chicago:20261111T095000
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Veterans Day Ceremony
+UID:7056
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7066
+DTEND;VALUE=DATE:20271111
+DTSTAMP;TZID=America/Chicago:20261214T101146
+DTSTART;VALUE=DATE:20271111
+LAST-MODIFIED;TZID=America/Chicago:20261214T101146
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Veterans Day
+UID:7066
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5668
+DTEND;TZID=America/Chicago:20271108T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20271108T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5668
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5070
+DTEND;TZID=America/Chicago:20271103T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20271103T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5070
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7132
+DTEND;TZID=America/Chicago:20271103T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20271103T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7132
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7022
+DTEND;TZID=America/Chicago:20271101T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20271101T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7022
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7150
+DTEND;VALUE=DATE:20271028
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20271028
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7150
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7055
+DTEND;TZID=America/Chicago:20271023T210000
+DTSTAMP;TZID=America/Chicago:20261111T094815
+DTSTART;TZID=America/Chicago:20271023T180000
+LAST-MODIFIED;TZID=America/Chicago:20261111T094815
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Witches Ride
+UID:7055
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7033
+DTEND;TZID=America/Chicago:20271018T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20271018T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7033
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5667
+DTEND;TZID=America/Chicago:20271011T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20271011T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5667
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7065
+DTEND;VALUE=DATE:20271011
+DTSTAMP;TZID=America/Chicago:20261214T101106
+DTSTART;VALUE=DATE:20271011
+LAST-MODIFIED;TZID=America/Chicago:20261214T101106
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Columbus Day
+UID:7065
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5069
+DTEND;TZID=America/Chicago:20271006T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20271006T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5069
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7131
+DTEND;TZID=America/Chicago:20271006T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20271006T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7131
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7021
+DTEND;TZID=America/Chicago:20271004T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20271004T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7021
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7039
+DTEND;VALUE=DATE:20271001
+DTSTAMP;TZID=America/Chicago:20261110T145656
+DTSTART;VALUE=DATE:20271001
+LAST-MODIFIED;TZID=America/Chicago:20261110T145656
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Heritage Trail Bus Tours
+UID:7039
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7054
+DTEND;TZID=America/Chicago:20270925T235900
+DTSTAMP;TZID=America/Chicago:20261111T094524
+DTSTART;TZID=America/Chicago:20270925T100000
+LAST-MODIFIED;TZID=America/Chicago:20261111T094524
+LOCATION:<p>Rough Hollow Butler Park</p> -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Cornhole Tournament
+UID:7054
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7149
+DTEND;VALUE=DATE:20270923
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20270923
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7149
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7032
+DTEND;TZID=America/Chicago:20270920T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270920T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7032
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7120
+DTEND;TZID=America/Chicago:20270916T110000
+DTSTAMP;TZID=America/Chicago:20261214T132243
+DTSTART;TZID=America/Chicago:20270916T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T132243
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Board of Ethics Meeting
+UID:7120
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5666
+DTEND;TZID=America/Chicago:20270913T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270913T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5666
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7020
+DTEND;TZID=America/Chicago:20270907T235900
+DTSTAMP;TZID=America/Chicago:20261106T112200
+DTSTART;TZID=America/Chicago:20270907T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112200
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7020
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7064
+DTEND;VALUE=DATE:20270906
+DTSTAMP;TZID=America/Chicago:20261214T101003
+DTSTART;VALUE=DATE:20270906
+LAST-MODIFIED;TZID=America/Chicago:20261214T101003
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Labor Day
+UID:7064
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5068
+DTEND;TZID=America/Chicago:20270901T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270901T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5068
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7130
+DTEND;TZID=America/Chicago:20270901T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20270901T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7130
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7148
+DTEND;VALUE=DATE:20270826
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20270826
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7148
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7031
+DTEND;TZID=America/Chicago:20270816T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270816T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7031
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5665
+DTEND;TZID=America/Chicago:20270809T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270809T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5665
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5067
+DTEND;TZID=America/Chicago:20270804T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270804T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5067
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7129
+DTEND;TZID=America/Chicago:20270804T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20270804T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7129
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7019
+DTEND;TZID=America/Chicago:20270802T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20270802T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7019
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7147
+DTEND;VALUE=DATE:20270722
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20270722
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7147
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7030
+DTEND;TZID=America/Chicago:20270719T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270719T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7030
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7053
+DTEND;TZID=America/Chicago:20270718T150000
+DTSTAMP;TZID=America/Chicago:20261111T094322
+DTSTART;TZID=America/Chicago:20270718T130000
+LAST-MODIFIED;TZID=America/Chicago:20261111T094322
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Christmas in July
+UID:7053
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7119
+DTEND;TZID=America/Chicago:20270715T110000
+DTSTAMP;TZID=America/Chicago:20261214T132146
+DTSTART;TZID=America/Chicago:20270715T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T132146
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Board of Ethics Meeting
+UID:7119
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5664
+DTEND;TZID=America/Chicago:20270712T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270712T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5664
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7052
+DTEND;TZID=America/Chicago:20270711T140000
+DTSTAMP;TZID=America/Chicago:20261111T094143
+DTSTART;TZID=America/Chicago:20270711T120000
+LAST-MODIFIED;TZID=America/Chicago:20261111T094143
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Family Olympics
+UID:7052
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5066
+DTEND;TZID=America/Chicago:20270707T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270707T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5066
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7128
+DTEND;TZID=America/Chicago:20270707T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20270707T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7128
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7018
+DTEND;TZID=America/Chicago:20270706T235900
+DTSTAMP;TZID=America/Chicago:20261106T112059
+DTSTART;TZID=America/Chicago:20270706T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112059
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7018
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7063
+DTEND;VALUE=DATE:20270705
+DTSTAMP;TZID=America/Chicago:20261214T100935
+DTSTART;VALUE=DATE:20270705
+LAST-MODIFIED;TZID=America/Chicago:20261214T100935
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for 4th of July Holiday
+UID:7063
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7050
+DTEND;TZID=America/Chicago:20270703T100000
+DTSTAMP;TZID=America/Chicago:20261111T093406
+DTSTART;TZID=America/Chicago:20270703T083000
+LAST-MODIFIED;TZID=America/Chicago:20261111T093406
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:July 4th Parade & Hot Dog Reception
+UID:7050
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7049
+DTEND;TZID=America/Chicago:20270701T203000
+DTSTAMP;TZID=America/Chicago:20261111T092747
+DTSTART;TZID=America/Chicago:20270701T180000
+LAST-MODIFIED;TZID=America/Chicago:20261111T092747
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:July 4th Volunteer Dinner
+UID:7049
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7146
+DTEND;VALUE=DATE:20270624
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20270624
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7146
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7029
+DTEND;TZID=America/Chicago:20270621T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270621T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7029
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7062
+DTEND;VALUE=DATE:20270618
+DTSTAMP;TZID=America/Chicago:20261214T100619
+DTSTART;VALUE=DATE:20270618
+LAST-MODIFIED;TZID=America/Chicago:20261214T100619
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Juneteenth Holiday
+UID:7062
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5663
+DTEND;TZID=America/Chicago:20270614T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270614T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5663
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7048
+DTEND;TZID=America/Chicago:20270614T120000
+DTSTAMP;TZID=America/Chicago:20261111T092634
+DTSTART;TZID=America/Chicago:20270614T110000
+LAST-MODIFIED;TZID=America/Chicago:20261111T092634
+LOCATION:Heritage Park -  963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Flag Day
+UID:7048
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7047
+DTEND;TZID=America/Chicago:20270611T210000
+DTSTAMP;TZID=America/Chicago:20261111T092323
+DTSTART;TZID=America/Chicago:20270611T190000
+LAST-MODIFIED;TZID=America/Chicago:20261111T092323
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Summer Movie Night
+UID:7047
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7017
+DTEND;TZID=America/Chicago:20270607T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20270607T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7017
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7073
+DTEND;TZID=America/Chicago:20270606T173000
+DTSTAMP;TZID=America/Chicago:20261117T114944
+DTSTART;TZID=America/Chicago:20270606T160000
+LAST-MODIFIED;TZID=America/Chicago:20261117T114944
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Masterpiece Concert Series #15
+UID:7073
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7046
+DTEND;TZID=America/Chicago:20270606T150000
+DTSTAMP;TZID=America/Chicago:20261111T091805
+DTSTART;TZID=America/Chicago:20270606T130000
+LAST-MODIFIED;TZID=America/Chicago:20261111T091805
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Mermaid Day
+UID:7046
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5065
+DTEND;TZID=America/Chicago:20270602T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270602T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5065
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7127
+DTEND;TZID=America/Chicago:20270602T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20270602T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7127
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7045
+DTEND;TZID=America/Chicago:20270531T235900
+DTSTAMP;TZID=America/Chicago:20261110T155729
+DTSTART;TZID=America/Chicago:20270531T110000
+LAST-MODIFIED;TZID=America/Chicago:20261110T155729
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Memorial Day Ceremony
+UID:7045
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7061
+DTEND;VALUE=DATE:20270531
+DTSTAMP;TZID=America/Chicago:20261214T100843
+DTSTART;VALUE=DATE:20270531
+LAST-MODIFIED;TZID=America/Chicago:20261214T100843
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Memorial Day
+UID:7061
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7044
+DTEND;TZID=America/Chicago:20270529T180000
+DTSTAMP;TZID=America/Chicago:20261111T091836
+DTSTART;TZID=America/Chicago:20270529T160000
+LAST-MODIFIED;TZID=America/Chicago:20261111T091836
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Aloha Day
+UID:7044
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7043
+DTEND;TZID=America/Chicago:20270528T130000
+DTSTAMP;TZID=America/Chicago:20261110T154949
+DTSTART;TZID=America/Chicago:20270528T110000
+LAST-MODIFIED;TZID=America/Chicago:20261110T154949
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Quarter Century Club BBQ Luncheon
+UID:7043
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7145
+DTEND;VALUE=DATE:20270527
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20270527
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7145
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7118
+DTEND;TZID=America/Chicago:20270520T110000
+DTSTAMP;TZID=America/Chicago:20261214T131951
+DTSTART;TZID=America/Chicago:20270520T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T131951
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Board of Ethics Meeting
+UID:7118
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7028
+DTEND;TZID=America/Chicago:20270517T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270517T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7028
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5662
+DTEND;TZID=America/Chicago:20270510T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270510T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5662
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5064
+DTEND;TZID=America/Chicago:20270505T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270505T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5064
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7126
+DTEND;TZID=America/Chicago:20270505T120000
+DTSTAMP;TZID=America/Chicago:20261218T140646
+DTSTART;TZID=America/Chicago:20270505T090000
+LAST-MODIFIED;TZID=America/Chicago:20261218T140646
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Zoning and Planning Commission (ZAPCO) Regular Meeting
+UID:7126
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7101
+DTEND;TZID=America/Chicago:20270504T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270504T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7101
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7016
+DTEND;TZID=America/Chicago:20270503T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20270503T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7016
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7041
+DTEND;VALUE=DATE:20270501
+DTSTAMP;TZID=America/Chicago:20261110T153506
+DTSTART;VALUE=DATE:20270501
+LAST-MODIFIED;TZID=America/Chicago:20261110T153506
+LOCATION:<p>Lemonade stands throughout Lakeway will be posted on our websit
+ e before the event!</p> -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lemonade Day
+UID:7041
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7100
+DTEND;TZID=America/Chicago:20270427T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270427T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7100
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7006
+DTEND;VALUE=DATE:20270424
+DTSTAMP;TZID=America/Chicago:20260923T101851
+DTSTART;VALUE=DATE:20270424
+LAST-MODIFIED;TZID=America/Chicago:20260923T101851
+LOCATION:<p>Lake Travis Elementary School</p> - 15303 Kollmeyer Dr.  Lakewa
+ y TX 78734
+SEQUENCE:0
+SUMMARY:Public Safety Day
+UID:7006
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7144
+DTEND;VALUE=DATE:20270422
+DTSTAMP;TZID=America/Chicago:20261218T142142
+DTSTART;VALUE=DATE:20270422
+LAST-MODIFIED;TZID=America/Chicago:20261218T142142
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:7144
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7099
+DTEND;TZID=America/Chicago:20270420T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270420T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7099
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7027
+DTEND;TZID=America/Chicago:20270419T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270419T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7027
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7042
+DTEND;TZID=America/Chicago:20270417T100000
+DTSTAMP;TZID=America/Chicago:20261110T154112
+DTSTART;TZID=America/Chicago:20270417T090000
+LAST-MODIFIED;TZID=America/Chicago:20261110T154112
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:April Pools Day
+UID:7042
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7098
+DTEND;TZID=America/Chicago:20270413T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270413T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7098
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5661
+DTEND;TZID=America/Chicago:20270412T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270412T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5661
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7072
+DTEND;TZID=America/Chicago:20270411T173000
+DTSTAMP;TZID=America/Chicago:20261117T114621
+DTSTART;TZID=America/Chicago:20270411T160000
+LAST-MODIFIED;TZID=America/Chicago:20261117T114621
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Masterpiece Concert Series #14
+UID:7072
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7038
+DTEND;VALUE=DATE:20270409
+DTSTAMP;TZID=America/Chicago:20261110T145515
+DTSTART;VALUE=DATE:20270409
+LAST-MODIFIED;TZID=America/Chicago:20261110T145515
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Heritage Trail Bus Tours
+UID:7038
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5063
+DTEND;TZID=America/Chicago:20270407T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270407T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5063
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7097
+DTEND;TZID=America/Chicago:20270406T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270406T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7097
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7015
+DTEND;TZID=America/Chicago:20270405T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20270405T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7015
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7040
+DTEND;TZID=America/Chicago:20270403T120000
+DTSTAMP;TZID=America/Chicago:20261110T151346
+DTSTART;TZID=America/Chicago:20270403T100000
+LAST-MODIFIED;TZID=America/Chicago:20261110T151346
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Summer Kickoff
+UID:7040
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7096
+DTEND;TZID=America/Chicago:20270330T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270330T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7096
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6161
+DTEND;TZID=America/Chicago:20270325T100000
+DTSTAMP;TZID=America/Chicago:20260226T104812
+DTSTART;TZID=America/Chicago:20270325T083000
+LAST-MODIFIED;TZID=America/Chicago:20260226T104812
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:6161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7095
+DTEND;TZID=America/Chicago:20270323T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270323T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7095
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7037
+DTEND;TZID=America/Chicago:20270320T140000
+DTSTAMP;TZID=America/Chicago:20261110T145142
+DTSTART;TZID=America/Chicago:20270320T120000
+LAST-MODIFIED;TZID=America/Chicago:20261110T145142
+LOCATION:City Park - 502 Hurst Creek Road   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:EGGstravaganza
+UID:7037
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7102
+DTEND;TZID=America/Chicago:20270320T120000
+DTSTAMP;TZID=America/Chicago:20261209T161404
+DTSTART;TZID=America/Chicago:20270320T090000
+LAST-MODIFIED;TZID=America/Chicago:20261209T161404
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Indoor Garage Sale
+UID:7102
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7117
+DTEND;TZID=America/Chicago:20270318T110000
+DTSTAMP;TZID=America/Chicago:20261214T131826
+DTSTART;TZID=America/Chicago:20270318T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T131826
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Board of Ethics Meeting
+UID:7117
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7094
+DTEND;TZID=America/Chicago:20270316T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270316T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7094
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7026
+DTEND;TZID=America/Chicago:20270315T235900
+DTSTAMP;TZID=America/Chicago:20261106T112517
+DTSTART;TZID=America/Chicago:20270315T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112517
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7026
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7093
+DTEND;TZID=America/Chicago:20270309T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270309T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7093
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5660
+DTEND;TZID=America/Chicago:20270308T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270308T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5660
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5062
+DTEND;TZID=America/Chicago:20270303T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270303T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5062
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7092
+DTEND;TZID=America/Chicago:20270302T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270302T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7092
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7014
+DTEND;TZID=America/Chicago:20270301T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20270301T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7014
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7010
+DTEND;TZID=America/Chicago:20270228T235900
+DTSTAMP;TZID=America/Chicago:20261019T113649
+DTSTART;TZID=America/Chicago:20270228T160000
+LAST-MODIFIED;TZID=America/Chicago:20261019T113649
+LOCATION:<p>Lake Travis High School Performing Arts Center</p> - 3324 Ranch
+  Road 620 S  Austin TX 78738
+SEQUENCE:0
+SUMMARY:A Night with the Austin Symphony Orchestra
+UID:7010
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6160
+DTEND;TZID=America/Chicago:20270225T100000
+DTSTAMP;TZID=America/Chicago:20260226T104812
+DTSTART;TZID=America/Chicago:20270225T083000
+LAST-MODIFIED;TZID=America/Chicago:20260226T104812
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:6160
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7091
+DTEND;TZID=America/Chicago:20270223T210000
+DTSTAMP;TZID=America/Chicago:20261209T111956
+DTSTART;TZID=America/Chicago:20270223T180000
+LAST-MODIFIED;TZID=America/Chicago:20261209T111956
+LOCATION:Lakeway Police Department - 1941 Lohmans Crossing   Lakeway TX 787
+ 34
+SEQUENCE:0
+SUMMARY:Citizens Police Academy
+UID:7091
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7025
+DTEND;TZID=America/Chicago:20270216T235900
+DTSTAMP;TZID=America/Chicago:20261106T112648
+DTSTART;TZID=America/Chicago:20270216T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112648
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7025
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7060
+DTEND;VALUE=DATE:20270215
+DTSTAMP;TZID=America/Chicago:20261214T100805
+DTSTART;VALUE=DATE:20270215
+LAST-MODIFIED;TZID=America/Chicago:20261214T100805
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Presidents' Day
+UID:7060
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7089
+DTEND;TZID=America/Chicago:20270211T130000
+DTSTAMP;TZID=America/Chicago:20261203T121653
+DTSTART;TZID=America/Chicago:20270211T120000
+LAST-MODIFIED;TZID=America/Chicago:20261203T121653
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Brown Bag Lunch Concert
+UID:7089
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5659
+DTEND;TZID=America/Chicago:20270208T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270208T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5659
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5061
+DTEND;TZID=America/Chicago:20270203T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270203T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5061
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7013
+DTEND;TZID=America/Chicago:20270201T235900
+DTSTAMP;TZID=America/Chicago:20261106T113208
+DTSTART;TZID=America/Chicago:20270201T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T113208
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Special Meeting\, if needed
+UID:7013
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6159
+DTEND;TZID=America/Chicago:20270128T100000
+DTSTAMP;TZID=America/Chicago:20260226T104812
+DTSTART;TZID=America/Chicago:20270128T083000
+LAST-MODIFIED;TZID=America/Chicago:20260226T104812
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Economic Development Committee Meeting
+UID:6159
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7116
+DTEND;TZID=America/Chicago:20270121T110000
+DTSTAMP;TZID=America/Chicago:20261214T131745
+DTSTART;TZID=America/Chicago:20270121T090000
+LAST-MODIFIED;TZID=America/Chicago:20261214T131745
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Board of Ethics Meeting
+UID:7116
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7024
+DTEND;TZID=America/Chicago:20270119T235900
+DTSTAMP;TZID=America/Chicago:20261106T112553
+DTSTART;TZID=America/Chicago:20270119T183000
+LAST-MODIFIED;TZID=America/Chicago:20261106T112553
+LOCATION:City Hall - 1102 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:7024
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7059
+DTEND;VALUE=DATE:20270118
+DTSTAMP;TZID=America/Chicago:20261214T100715
+DTSTART;VALUE=DATE:20270118
+LAST-MODIFIED;TZID=America/Chicago:20261214T100715
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Martin Luther King\, Jr. Day
+UID:7059
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7088
+DTEND;TZID=America/Chicago:20270114T130000
+DTSTAMP;TZID=America/Chicago:20261203T121442
+DTSTART;TZID=America/Chicago:20270114T120000
+LAST-MODIFIED;TZID=America/Chicago:20261203T121442
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Brown Bag Lunch Concert
+UID:7088
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Put on your dancing shoes and bring your own beverages and snac
+ ks to the Lakeway Activity Center\, 105 Cross Creek Road. Enjoy big band m
+ usic from the 17-piece Republic of Texas Big Band\, featuring David Cummin
+ gs on vocals. This event is free and open to all ages! The band accepts do
+ nations after the show. For more event details\, please call 512-555-0100.
+  Presented by the Lakeway Arts Committee. https://www.lakeway-tx.gov/calen
+ dar.aspx?EID=5658
+DTEND;TZID=America/Chicago:20270111T210000
+DTSTAMP;TZID=America/Chicago:20260911T134104
+DTSTART;TZID=America/Chicago:20270111T190000
+LAST-MODIFIED;TZID=America/Chicago:20260911T134104
+LOCATION:Activity Center - 105 Cross Creek  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Big Band Bash
+UID:5658
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=5060
+DTEND;TZID=America/Chicago:20270106T143000
+DTSTAMP;TZID=America/Chicago:20261211T160055
+DTSTART;TZID=America/Chicago:20270106T123000
+LAST-MODIFIED;TZID=America/Chicago:20261211T160055
+LOCATION:Heritage Center - 963 Lohmans Crossing Road  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Lakeway Arts Committee Regular Meeting
+UID:5060
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6140
+DTEND;TZID=America/Chicago:20270101T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20270101T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6140
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6054
+DTEND;VALUE=DATE:20270101
+DTSTAMP;TZID=America/Chicago:20261214T100648
+DTSTART;VALUE=DATE:20270101
+LAST-MODIFIED;TZID=America/Chicago:20261214T100648
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for New Year's Day Holiday
+UID:6054
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6139
+DTEND;TZID=America/Chicago:20261231T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261231T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6139
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6142
+DTEND;TZID=America/Chicago:20261231T235900
+DTSTAMP;TZID=America/Chicago:20261209T154651
+DTSTART;TZID=America/Chicago:20261231T090000
+LAST-MODIFIED;TZID=America/Chicago:20261209T154651
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Polar Bear Plunge
+UID:6142
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=7086
+DTEND;TZID=America/Chicago:20261231T110000
+DTSTAMP;TZID=America/Chicago:20261209T154535
+DTSTART;TZID=America/Chicago:20261231T080000
+LAST-MODIFIED;TZID=America/Chicago:20261209T154535
+LOCATION:Swim Center - 3103 Lakeway Blvd  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:New Year's Swim Challenge
+UID:7086
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6138
+DTEND;TZID=America/Chicago:20261230T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261230T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6138
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6137
+DTEND;TZID=America/Chicago:20261229T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261229T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6137
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6136
+DTEND;TZID=America/Chicago:20261228T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261228T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6136
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6135
+DTEND;TZID=America/Chicago:20261227T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261227T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6135
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6134
+DTEND;TZID=America/Chicago:20261226T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261226T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6134
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6133
+DTEND;TZID=America/Chicago:20261225T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261225T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6133
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6132
+DTEND;TZID=America/Chicago:20261224T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261224T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6132
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6053
+DTEND;TZID=America/Chicago:20261225T170000
+DTSTAMP;TZID=America/Chicago:20251222T112356
+DTSTART;TZID=America/Chicago:20261224T080000
+LAST-MODIFIED;TZID=America/Chicago:20251222T112356
+LOCATION: -   Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:City Offices Closed for Christmas Holiday
+UID:6053
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6131
+DTEND;TZID=America/Chicago:20261223T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261223T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6131
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6130
+DTEND;TZID=America/Chicago:20261222T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261222T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6130
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.lakeway-tx.gov/calendar.aspx?EID=6129
+DTEND;TZID=America/Chicago:20261221T235900
+DTSTAMP;TZID=America/Chicago:20260128T165115
+DTSTART;TZID=America/Chicago:20261221T180000
+LAST-MODIFIED;TZID=America/Chicago:20260128T165115
+LOCATION:City Hall Trail - 1102 Lohmans Crossing Rd.  Lakeway TX 78734
+SEQUENCE:0
+SUMMARY:Trail of Lights
+UID:6129
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+END:VCALENDAR

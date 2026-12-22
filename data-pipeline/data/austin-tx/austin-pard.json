@@ -1,0 +1,3220 @@
+{
+ "_source": [
+  "https://www.austintexas.gov/parks/locations/park-directory",
+  "https://www.austintexas.gov/parks/locations/pools-and-splash-pads"
+ ],
+ "fetchedAt": "2026-12-21",
+ "parks": {
+  "A.B. Dittmar Neighborhood Park": {
+   "address": {
+    "line1": "1009 W Dittmar Rd.",
+    "zip": "78748"
+   },
+   "acres": 16.185
+  },
+  "Adams-Hemphill Neighborhood Park": {
+   "address": {
+    "line1": "201 W 30th St.",
+    "zip": "78705"
+   },
+   "acres": 10.9674
+  },
+  "Agave Neighborhood Park": {
+   "address": null,
+   "acres": 16.36
+  },
+  "Airport Commerce Pocket Park": {
+   "address": {
+    "line1": "1900 Airport Commerce",
+    "zip": "78741"
+   },
+   "acres": 1.273
+  },
+  "Alamo Pocket Park": {
+   "address": {
+    "line1": "2100 Alamo St.",
+    "zip": "78722"
+   },
+   "acres": 1.873
+  },
+  "Alderbrook Pocket Park": {
+   "address": {
+    "line1": "12444 Lamplight Village Ave.",
+    "zip": "78758"
+   },
+   "acres": 1.9
+  },
+  "Alexander Pocket Park": {
+   "address": {
+    "line1": "1909 Alexander Ave",
+    "zip": "78722"
+   },
+   "acres": 0.465
+  },
+  "Archstone Pocket Park": {
+   "address": {
+    "line1": "4308 Staggerbrush Rd.",
+    "zip": "78749"
+   },
+   "acres": 0.53
+  },
+  "Archstone Greenbelt": {
+   "address": {
+    "line1": "4308 Staggerbrush Rd.",
+    "zip": "78749"
+   },
+   "acres": 4.4717
+  },
+  "Armadillo Neighborhood Park": {
+   "address": {
+    "line1": "910 Armadillo Rd.",
+    "zip": "78745"
+   },
+   "acres": 3.06
+  },
+  "Asian American Resource Center": {
+   "address": {
+    "line1": "8401 Cameron Rd.",
+    "zip": "78754"
+   },
+   "acres": 15.0
+  },
+  "Astor Place Greenbelt": {
+   "address": {
+    "line1": "1716 Astor Pl.",
+    "zip": "78721"
+   },
+   "acres": 1.442
+  },
+  "Auditorium Shores at Town Lake Metropolitan Park": {
+   "address": null,
+   "acres": 47.7358
+  },
+  "Austin High Tennis Center": {
+   "address": {
+    "line1": "1717 W Cesar Chavez St.",
+    "zip": "78703"
+   },
+   "acres": 3.22
+  },
+  "Austin Memorial Park Cemetery": {
+   "address": {
+    "line1": "3000 Hancock Dr.",
+    "zip": "78731"
+   },
+   "acres": 84.027
+  },
+  "Austin Recreation Center": {
+   "address": {
+    "line1": "1301 Shoal Creek Blvd.",
+    "zip": "78701"
+   },
+   "acres": 6.413
+  },
+  "Austin's Colony Neighborhood Park": {
+   "address": {
+    "line1": "14501 Lippincott St.",
+    "zip": "78725"
+   },
+   "acres": 29.299
+  },
+  "Bailey Neighborhood Park": {
+   "address": {
+    "line1": "1101 W 33rd St.",
+    "zip": "78705"
+   },
+   "acres": 2.299
+  },
+  "Balcones District Park": {
+   "address": {
+    "line1": "12017 Amherst Dr.",
+    "zip": "78759"
+   },
+   "acres": 51.69
+  },
+  "Barrow Nature Preserve": {
+   "address": {
+    "line1": "7515 Step Down Cv.",
+    "zip": "78731"
+   },
+   "acres": 7.5671
+  },
+  "Bartholomew District Park": {
+   "address": {
+    "line1": "5201 Berkman Dr.",
+    "zip": "78723"
+   },
+   "acres": 57.21
+  },
+  "Barton Creek Greenbelt": {
+   "address": {
+    "line1": "3753 S Capital of Texas Hwy.",
+    "zip": "78746"
+   },
+   "acres": 810.215
+  },
+  "Barton Creek Wilderness Park": {
+   "address": {
+    "line1": "3918 S Mopac Expy Svrd SB",
+    "zip": "78746"
+   },
+   "acres": 1127.7354
+  },
+  "Barton Hills School Park": {
+   "address": {
+    "line1": "2009 Homedale Dr.",
+    "zip": "78704"
+   },
+   "acres": 4.76
+  },
+  "Barwood Neighborhood Park": {
+   "address": {
+    "line1": "606 Barwood Park",
+    "zip": "78753"
+   },
+   "acres": 2.0
+  },
+  "Battlebend Springs Neighborhood Park": {
+   "address": {
+    "line1": "121 Sheraton Ave.",
+    "zip": "78745"
+   },
+   "acres": 4.91
+  },
+  "Bauerle Ranch at Slaughter Creek Greenbelt": {
+   "address": {
+    "line1": "2700 Lynnbrook Dr.",
+    "zip": "78748"
+   },
+   "acres": 351.5818
+  },
+  "Bellingham Meadows Greenbelt": {
+   "address": {
+    "line1": "7601 E Parmer Ln.",
+    "zip": "78653"
+   },
+   "acres": 22.3262
+  },
+  "Bergstrom Spur Greenbelt": {
+   "address": {
+    "line1": "409 1/2 Radam Ln",
+    "zip": "78745"
+   },
+   "acres": 8.573
+  },
+  "Bethany Greenbelt": {
+   "address": {
+    "line1": "1401 Waldorlf Ave.",
+    "zip": "78721"
+   },
+   "acres": 0.191
+  },
+  "Beverly S. Sheffield Northwest District Park": {
+   "address": {
+    "line1": "7000 Ardath St.",
+    "zip": "78757"
+   },
+   "acres": 31.204
+  },
+  "Big Stacy Neighborhood Park": {
+   "address": {
+    "line1": "700 E Live Oak St.",
+    "zip": "78704"
+   },
+   "acres": 4.459
+  },
+  "Big Walnut Creek Nature Preserve": {
+   "address": {
+    "line1": "9221 E US 290 Hwy EB",
+    "zip": "78724"
+   },
+   "acres": 47.952
+  },
+  "Bilbrook Neighborhood Park": {
+   "address": {
+    "line1": "1100 Bilbrook Place",
+    "zip": "78748"
+   },
+   "acres": 8.2666
+  },
+  "Black Capped Vireo Nature Preserve": {
+   "address": {
+    "line1": "1107 N Capital of Texas Hwy",
+    "zip": "78746"
+   },
+   "acres": 298.9679
+  },
+  "Blackshear Pocket Park": {
+   "address": {
+    "line1": "2011 E. 9th Street",
+    "zip": null
+   },
+   "acres": 0.1282
+  },
+  "Blunn Creek Greenbelt": {
+   "address": {
+    "line1": "1901 East Side Dr.",
+    "zip": "78704"
+   },
+   "acres": 13.3981
+  },
+  "Blunn Creek Nature Preserve": {
+   "address": {
+    "line1": "1200 St. Edwards Dr.",
+    "zip": "78704"
+   },
+   "acres": 38.52
+  },
+  "Boggy Creek Greenbelt": {
+   "address": {
+    "line1": "1114 Nile St.",
+    "zip": "78702"
+   },
+   "acres": 49.17
+  },
+  "Bolm District Park": {
+   "address": {
+    "line1": "6700 Bolm Rd.",
+    "zip": "78725"
+   },
+   "acres": 66.543
+  },
+  "Brentwood Neighborhood Park": {
+   "address": {
+    "line1": "6710 Arroyo Seco",
+    "zip": "78757"
+   },
+   "acres": 9.25
+  },
+  "Brook Crest Neighborhood Park": {
+   "address": {
+    "line1": "5932 E. Stassney Ln.",
+    "zip": "78744"
+   },
+   "acres": 9.04
+  },
+  "Brownie Neighborhood Park": {
+   "address": {
+    "line1": "10000 Brownie Dr.",
+    "zip": "78753"
+   },
+   "acres": 7.9424
+  },
+  "Brush Square (O Henry Museum)": {
+   "address": {
+    "line1": "409 E 5th St.",
+    "zip": "78701"
+   },
+   "acres": 1.665
+  },
+  "Brushy Creek Greenbelt": {
+   "address": {
+    "line1": "16533 Along Creek Cv.",
+    "zip": "78717"
+   },
+   "acres": 53.579
+  },
+  "Bull Creek District Park": {
+   "address": {
+    "line1": "6701 Lakewood Dr.",
+    "zip": "78731"
+   },
+   "acres": 48.058
+  },
+  "Bull Creek Bluff Neighborhood Park": {
+   "address": {
+    "line1": "6309 Spicewood Springs",
+    "zip": "78731"
+   },
+   "acres": 21.39
+  },
+  "Burnett \"Blondie\" Pharr Tennis Center": {
+   "address": {
+    "line1": "4201 Brookview Rd.",
+    "zip": "78722"
+   },
+   "acres": 8.45
+  },
+  "Butler Pitch and Putt at Town Lake Metro Park": {
+   "address": {
+    "line1": "201 Lee Barton Dr.",
+    "zip": "78704"
+   },
+   "acres": 6.975
+  },
+  "Buttermilk Branch Greenbelt": {
+   "address": {
+    "line1": "7501 Bethune Ave.",
+    "zip": "78752"
+   },
+   "acres": 4.2595
+  },
+  "Buttermilk Neighborhood Park": {
+   "address": {
+    "line1": "7500 Blessing Ave.",
+    "zip": "78752"
+   },
+   "acres": 6.2885
+  },
+  "Caldwell Treaty Oak Park": {
+   "address": {
+    "line1": "507 Baylor St.",
+    "zip": "78703"
+   },
+   "acres": 0.3082
+  },
+  "Cameron Pocket Park": {
+   "address": {
+    "line1": "5900 Cameron Rd.",
+    "zip": "78723"
+   },
+   "acres": 1.073
+  },
+  "Canyon Ridge Pocket Park": {
+   "address": {
+    "line1": "101 Canyon Ridge Dr.",
+    "zip": null
+   },
+   "acres": 1.534
+  },
+  "Canyon Ridge Bark Park": {
+   "address": {
+    "line1": "12210 Tech Ridge Blvd",
+    "zip": "78753"
+   },
+   "acres": 0.336
+  },
+  "Canyon Vista Pool": {
+   "address": {
+    "line1": "8455 Spicewood Springs Rd.",
+    "zip": "78750"
+   },
+   "acres": 1.3581
+  },
+  "Cardinal Pocket Park": {
+   "address": {
+    "line1": "601 Cardinal Ln",
+    "zip": "78704"
+   },
+   "acres": 1.4834
+  },
+  "Carson Creek Greenbelt": {
+   "address": {
+    "line1": "7025 Ben White Blvd.",
+    "zip": null
+   },
+   "acres": 32.8056
+  },
+  "Carson Ridge Pocket Park": {
+   "address": {
+    "line1": "2405 Montopolis Dr.",
+    "zip": "78741"
+   },
+   "acres": 0.6427
+  },
+  "Carson Ridge Bark Park": {
+   "address": {
+    "line1": "2409 Montopolis Dr.",
+    "zip": "78741"
+   },
+   "acres": 0.961
+  },
+  "Caswell Tennis Center": {
+   "address": {
+    "line1": "2312 Shoal Creek Blvd.",
+    "zip": "78705"
+   },
+   "acres": 3.06
+  },
+  "Charing Cross Pocket Park": {
+   "address": null,
+   "acres": 1.162
+  },
+  "Central Maintenance Complex at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "2525 S Lakeshore Blvd.",
+    "zip": "78741"
+   },
+   "acres": 8.9
+  },
+  "Cherry Creek Neighborhood Park": {
+   "address": {
+    "line1": "3403 Silk Oak Dr.",
+    "zip": "78748"
+   },
+   "acres": 10.25
+  },
+  "Cherrywood Pocket Park": {
+   "address": {
+    "line1": "1600 E 34th St.",
+    "zip": "78722"
+   },
+   "acres": 0.516
+  },
+  "Chestnut Pocket Park": {
+   "address": {
+    "line1": "2207 E 16th St.",
+    "zip": "78702"
+   },
+   "acres": 0.6082
+  },
+  "Circle C Ranch on Slaughter Creek": {
+   "address": {
+    "line1": "6301 W Slaughter Ln.",
+    "zip": "78739"
+   },
+   "acres": 600.7544
+  },
+  "City of Austin/YMCA North Austin Community Recreation Center": {
+   "address": {
+    "line1": "1000 W Rundberg Ln.",
+    "zip": "78758"
+   },
+   "acres": 6.997
+  },
+  "Civitan Neighborhood Park": {
+   "address": {
+    "line1": "513 Vargas Rd.",
+    "zip": "78741"
+   },
+   "acres": 7.12
+  },
+  "Clawson Neighborhood Park": {
+   "address": null,
+   "acres": 3.0154
+  },
+  "College Row Pocket Park": {
+   "address": {
+    "line1": "1901 E. 11th St.",
+    "zip": "78702"
+   },
+   "acres": 0.6303
+  },
+  "Colony Park District Park": {
+   "address": {
+    "line1": "7201 Colony Loop Dr.",
+    "zip": "78724"
+   },
+   "acres": 112.467
+  },
+  "Colorado River Greenbelt": {
+   "address": {
+    "line1": "7503 Shelton Rd.",
+    "zip": "78725"
+   },
+   "acres": 8.475
+  },
+  "Colorado River Wildlife Sanctuary": {
+   "address": {
+    "line1": "5827 Levander Loop",
+    "zip": "78702"
+   },
+   "acres": 43.331
+  },
+  "Colorado/Walnut Greenbelt": {
+   "address": {
+    "line1": "8001 Delwau Ln.",
+    "zip": "78725"
+   },
+   "acres": 100.276
+  },
+  "Comal Pocket Park": {
+   "address": {
+    "line1": "300 Comal St.",
+    "zip": "78702"
+   },
+   "acres": 0.998
+  },
+  "Commons Ford Ranch Metropolitan Park": {
+   "address": {
+    "line1": "614 N Commons Ford Rd.",
+    "zip": "78733"
+   },
+   "acres": 215.235
+  },
+  "Conley-Guerrero Senior Activity Center": {
+   "address": {
+    "line1": "808 Nile St.",
+    "zip": "78702"
+   },
+   "acres": 2.4378
+  },
+  "Convict Hill Quarry Neighborhood Park": {
+   "address": {
+    "line1": "6511 Convict Hill Rd.",
+    "zip": "78749"
+   },
+   "acres": 2.814
+  },
+  "Cook School Park": {
+   "address": {
+    "line1": "1505 Cripple Creek Dr.",
+    "zip": "78758"
+   },
+   "acres": 7.69
+  },
+  "Cooper Neighborhood Park": {
+   "address": {
+    "line1": "7410 Cooper Lane",
+    "zip": "78745"
+   },
+   "acres": 4.957
+  },
+  "Copperfield Neighborhood Park": {
+   "address": {
+    "line1": "1425 E Yager Ln.",
+    "zip": "78753"
+   },
+   "acres": 4.62
+  },
+  "Country Club Creek Neighborhood Park": {
+   "address": {
+    "line1": "2413 Douglas St",
+    "zip": "78741"
+   },
+   "acres": 5.4598
+  },
+  "Country Club Creek Greenbelt West": {
+   "address": {
+    "line1": "3109 Burleson Rd.",
+    "zip": "78741"
+   },
+   "acres": 51.054
+  },
+  "Country Club Creek Greenbelt East": {
+   "address": {
+    "line1": "5907 E. Riverside Rd.",
+    "zip": "78741"
+   },
+   "acres": 2.0566
+  },
+  "Covert Park at Mount Bonnell": {
+   "address": {
+    "line1": "3800 Mount Bonnell Rd.",
+    "zip": "78731"
+   },
+   "acres": 5.36
+  },
+  "Crestland Triangle": {
+   "address": {
+    "line1": "715 W Crestland Dr.",
+    "zip": "78752"
+   },
+   "acres": 0.3271
+  },
+  "Cuevas Trail Greenbelt": {
+   "address": {
+    "line1": "12001 Vista Parke Dr.",
+    "zip": null
+   },
+   "acres": 1.972
+  },
+  "Cunningham School Park": {
+   "address": {
+    "line1": "6213 Buffalo Pass",
+    "zip": "78745"
+   },
+   "acres": 3.55
+  },
+  "Davis Hill Neighborhood Park": {
+   "address": {
+    "line1": "3402 Davis Ln.",
+    "zip": "78745"
+   },
+   "acres": 8.359
+  },
+  "Davis Spring Special Park": {
+   "address": {
+    "line1": "9819 Neenah Ave.",
+    "zip": "78717"
+   },
+   "acres": 15.663
+  },
+  "Davis Spring Greenbelt": {
+   "address": {
+    "line1": "9700 Parmer Lane",
+    "zip": null
+   },
+   "acres": 60.945
+  },
+  "Davis-White Northeast Neighborhood Park": {
+   "address": {
+    "line1": "6705 Crystalbrook Dr.",
+    "zip": "78724"
+   },
+   "acres": 19.694
+  },
+  "Decker Creek Greenbelt": {
+   "address": {
+    "line1": "7000 Gilbert Road",
+    "zip": null
+   },
+   "acres": 13.529
+  },
+  "Decker Crossing Pocket Park": {
+   "address": {
+    "line1": "8601 FM969",
+    "zip": null
+   },
+   "acres": 2.162
+  },
+  "Decker Tallgrass Prairie Preserve": {
+   "address": {
+    "line1": "8001 Decker Ln.",
+    "zip": "78724"
+   },
+   "acres": 347.99
+  },
+  "Deer Park at Maple Run Preserve": {
+   "address": {
+    "line1": "4929 Davis Ln.",
+    "zip": "78749"
+   },
+   "acres": 24.278
+  },
+  "Delta Pocket Park": {
+   "address": {
+    "line1": "10629 Donley Dr.",
+    "zip": "78758"
+   },
+   "acres": 1.104
+  },
+  "Dick Nichols District Park": {
+   "address": {
+    "line1": "8011 Beckett Rd.",
+    "zip": "78749"
+   },
+   "acres": 140.3404
+  },
+  "Don Baylor Neighborhood Park": {
+   "address": {
+    "line1": "2008 Enfield Rd.",
+    "zip": "78703"
+   },
+   "acres": 4.9257
+  },
+  "Doss School Park": {
+   "address": {
+    "line1": "7013 Northledge Dr.",
+    "zip": "78731"
+   },
+   "acres": 2.395
+  },
+  "Dottie Jordan Neighborhood Park": {
+   "address": {
+    "line1": "2803 Loyola Ln.",
+    "zip": "78723"
+   },
+   "acres": 11.45
+  },
+  "Dove Springs District Park": {
+   "address": {
+    "line1": "5801 Ainez Dr.",
+    "zip": "78744"
+   },
+   "acres": 59.021
+  },
+  "Downs Mabson Fields": {
+   "address": {
+    "line1": "2816 E 12th St.",
+    "zip": "78702"
+   },
+   "acres": 9.97
+  },
+  "Dragon Button Park": {
+   "address": null,
+   "acres": 0.2166
+  },
+  "Dry Creek Greenbelt": {
+   "address": {
+    "line1": "6100 Constellation Cir.",
+    "zip": "78617"
+   },
+   "acres": 9.0486
+  },
+  "Dry Creek East Greenbelt": {
+   "address": {
+    "line1": "7524 Elroy Road.",
+    "zip": null
+   },
+   "acres": 7.4167
+  },
+  "Duncan Neighborhood Park": {
+   "address": {
+    "line1": "900 W 9th St.",
+    "zip": "78701"
+   },
+   "acres": 5.91
+  },
+  "Earl J. Pomerleau Pocket Park": {
+   "address": {
+    "line1": "1906 Patton Ln.",
+    "zip": "78723"
+   },
+   "acres": 1.927
+  },
+  "East Boggy Creek Greenbelt": {
+   "address": {
+    "line1": "5609 Stuart Cir.",
+    "zip": "78721"
+   },
+   "acres": 74.8899
+  },
+  "East Bouldin Creek Greenbelt": {
+   "address": {
+    "line1": "901 Bouldin Ave.",
+    "zip": "78704"
+   },
+   "acres": 2.7325
+  },
+  "Easton Park Pocket Park": {
+   "address": {
+    "line1": "8703 Final Drive.",
+    "zip": "78744"
+   },
+   "acres": 1.477
+  },
+  "Easton Park Greenbelt": {
+   "address": {
+    "line1": "8420 Hilock Terrace",
+    "zip": null
+   },
+   "acres": 19.766
+  },
+  "Eastside Pocket Park": {
+   "address": {
+    "line1": "4617 Tannehill Ln",
+    "zip": "78721"
+   },
+   "acres": 5.023
+  },
+  "Eastwoods Neighborhood Park": {
+   "address": {
+    "line1": "3001 Harris Park Ave.",
+    "zip": "78705"
+   },
+   "acres": 9.9
+  },
+  "Edward Rendon Sr. Metropolitan Park at Festival Beach": {
+   "address": {
+    "line1": "2101 Jesse E Segovia St.",
+    "zip": "78702"
+   },
+   "acres": 134.1295
+  },
+  "Eilers (Deep Eddy) Neighborhood Park": {
+   "address": {
+    "line1": "401 Deep Eddy Ave.",
+    "zip": "78703"
+   },
+   "acres": 8.2789
+  },
+  "Elisabet Ney Museum": {
+   "address": {
+    "line1": "304 E 44th St.",
+    "zip": "78751"
+   },
+   "acres": 2.5482
+  },
+  "Ellen Higgins Pocket Park": {
+   "address": {
+    "line1": "2711 Cameron Loop",
+    "zip": "78745"
+   },
+   "acres": 0.61
+  },
+  "Elm Creek Greenbelt": {
+   "address": {
+    "line1": "8707 Hog Eye Rd.",
+    "zip": "78724"
+   },
+   "acres": 14.85
+  },
+  "Elm Ridge Neighborhood Park": {
+   "address": {
+    "line1": "13501 Burnet Rd.",
+    "zip": null
+   },
+   "acres": 4.071
+  },
+  "Elroy Neighborhood Park": {
+   "address": {
+    "line1": "7527 Elroy Rd.",
+    "zip": "78617"
+   },
+   "acres": 4.0
+  },
+  "Emma Long Metropolitan Park": {
+   "address": {
+    "line1": "1600 City Park Rd.",
+    "zip": "78730"
+   },
+   "acres": 1147.2216
+  },
+  "Evergreen Cemetery": {
+   "address": {
+    "line1": "3300 E 12th St.",
+    "zip": "78721"
+   },
+   "acres": 29.925
+  },
+  "Estancia Neighborhood Park": {
+   "address": {
+    "line1": "2005 Estancia Pkwy.",
+    "zip": null
+   },
+   "acres": 3.734
+  },
+  "Forest North Neighborhood Park": {
+   "address": {
+    "line1": "13320 Lyndhurst St.",
+    "zip": "78729"
+   },
+   "acres": 2.486
+  },
+  "Fort Branch Creek Greenbelt": {
+   "address": {
+    "line1": "1143 Lott Ave.",
+    "zip": "78721"
+   },
+   "acres": 1.8219
+  },
+  "Gaines Creek Neighborhood Park": {
+   "address": {
+    "line1": "4801 Republic of Texas Blvd.",
+    "zip": "78735"
+   },
+   "acres": 37.92
+  },
+  "Gaines Greenbelt": {
+   "address": {
+    "line1": "4800 S Mopac Expy.",
+    "zip": "78735"
+   },
+   "acres": 95.1495
+  },
+  "Gaines Park at Barton Creek Greenbelt": {
+   "address": {
+    "line1": "3918 S Mopac Expy Svrd.",
+    "zip": "78746"
+   },
+   "acres": 6.01
+  },
+  "George Washington Carver Museum": {
+   "address": {
+    "line1": "1161 Angelina St.",
+    "zip": "78702"
+   },
+   "acres": 0.2973
+  },
+  "Georgian Acres Neighborhood Park": {
+   "address": {
+    "line1": "500 E Powell Ln.",
+    "zip": "78753"
+   },
+   "acres": 5.2186
+  },
+  "Georgian Pocket Park": {
+   "address": {
+    "line1": "8805 Georgian Dr.",
+    "zip": "78753"
+   },
+   "acres": 0.9571
+  },
+  "Gilleland Creek Greenbelt": {
+   "address": null,
+   "acres": 177.175
+  },
+  "Gillis Neighborhood Park": {
+   "address": {
+    "line1": "2410 Durwood Ave.",
+    "zip": "78704"
+   },
+   "acres": 7.8
+  },
+  "Givens District Park": {
+   "address": {
+    "line1": "3811 E 12th St.",
+    "zip": "78721"
+   },
+   "acres": 41.3719
+  },
+  "Goat Cave Karst Nature Preserve": {
+   "address": {
+    "line1": "3900 Deer Ln.",
+    "zip": "78749"
+   },
+   "acres": 13.03
+  },
+  "Govalle Neighborhood Park": {
+   "address": {
+    "line1": "5200 Bolm Rd.",
+    "zip": "78721"
+   },
+   "acres": 27.6223
+  },
+  "Grackle Green Pocket Park": {
+   "address": {
+    "line1": "2700 Drury Ln.",
+    "zip": "78722"
+   },
+   "acres": 0.2
+  },
+  "Gracywoods Neighborhood Park": {
+   "address": {
+    "line1": "12133 Metric Blvd.",
+    "zip": "78758"
+   },
+   "acres": 28.5729
+  },
+  "Grand Meadow Neighborhood Park": {
+   "address": {
+    "line1": "8022 Thaxton Dr.",
+    "zip": "78747"
+   },
+   "acres": 9.926
+  },
+  "Great Hills Greenbelt": {
+   "address": {
+    "line1": "10801 Sierra Oaks",
+    "zip": "78759"
+   },
+   "acres": 76.2854
+  },
+  "Great Hills Neighborhood Park": {
+   "address": {
+    "line1": "10801 Sierra Oaks",
+    "zip": "78759"
+   },
+   "acres": 10.2543
+  },
+  "Gregg Hill Park at Shoal Creek Greenbelt": {
+   "address": {
+    "line1": "4105 Jefferson St.",
+    "zip": "78731"
+   },
+   "acres": 1.51
+  },
+  "Great Northern Dam Far West Off Leash Area": {
+   "address": {
+    "line1": "7001 Great Northern Blvd.",
+    "zip": "78757"
+   },
+   "acres": 10.2832
+  },
+  "Grey Rock Golf Course": {
+   "address": {
+    "line1": "7401 SH 45 EB",
+    "zip": "78739"
+   },
+   "acres": 292.326
+  },
+  "Guitarland Neighborhood Park": {
+   "address": {
+    "line1": "7506 Shadywood Dr.",
+    "zip": null
+   },
+   "acres": 2.17
+  },
+  "Gullett School Park": {
+   "address": {
+    "line1": "3105 Hunt Trl.",
+    "zip": "78757"
+   },
+   "acres": 17.86
+  },
+  "Gustavo \"Gus\" L. Garcia District Park": {
+   "address": {
+    "line1": "1201 E Rundberg Ln.",
+    "zip": "78753"
+   },
+   "acres": 47.271
+  },
+  "Guthrie Pocket Park": {
+   "address": {
+    "line1": "3424 Sellers St.",
+    "zip": "78702"
+   },
+   "acres": 0.2784
+  },
+  "Hackberry Pocket Park": {
+   "address": {
+    "line1": "417 Hackberry Ln.",
+    "zip": null
+   },
+   "acres": 1.262
+  },
+  "Hall/Goodnight Planting Strip": {
+   "address": {
+    "line1": "6305 Hall St.",
+    "zip": "78757"
+   },
+   "acres": 1.2299
+  },
+  "Hancock Golf Course": {
+   "address": {
+    "line1": "811 E 41st St.",
+    "zip": "78751"
+   },
+   "acres": 51.83
+  },
+  "Harper Neighborhood Park": {
+   "address": {
+    "line1": "5280 Harper Park Dr.",
+    "zip": "78735"
+   },
+   "acres": 2.023
+  },
+  "Harpers Branch Creek Greenbelt": {
+   "address": {
+    "line1": "1405 Kenwood Ave.",
+    "zip": "78704"
+   },
+   "acres": 1.6919
+  },
+  "Harris Branch Greenbelt": {
+   "address": {
+    "line1": "10729 Defender Tr.",
+    "zip": "78754"
+   },
+   "acres": 5.627
+  },
+  "Harris Branch Neighborhood Park": {
+   "address": {
+    "line1": "11200 Farmhaven Rd.",
+    "zip": "78754"
+   },
+   "acres": 10.01
+  },
+  "Harris Triangle": {
+   "address": {
+    "line1": "2409 Windsor Rd.",
+    "zip": "78703"
+   },
+   "acres": 0.18
+  },
+  "Hartford Planting Strip": {
+   "address": {
+    "line1": "2516 Hartford Rd.",
+    "zip": "78703"
+   },
+   "acres": 1.8588
+  },
+  "Hartford Triangle": {
+   "address": {
+    "line1": "1605 Ethridge Ave.",
+    "zip": "78703"
+   },
+   "acres": 0.6
+  },
+  "Haskell House": {
+   "address": {
+    "line1": "1705 Waterston St.",
+    "zip": "78703"
+   },
+   "acres": 0.2405
+  },
+  "Heath Eiland and Morgan Moss BMX Skate Park": {
+   "address": {
+    "line1": "1213 Shoal Creek Blvd.",
+    "zip": "78701"
+   },
+   "acres": 1.297
+  },
+  "Heatherly Pocket Park": {
+   "address": {
+    "line1": "12125 S. IH 35 SVRD NB.",
+    "zip": "78747"
+   },
+   "acres": 3.4517
+  },
+  "Heritage Oaks Neighborhood Park": {
+   "address": {
+    "line1": "2100 Parker Ln.",
+    "zip": "78741"
+   },
+   "acres": 3.527
+  },
+  "Heron Hollow Pocket Park": {
+   "address": {
+    "line1": "801 Payton Gin Rd.",
+    "zip": "78758"
+   },
+   "acres": 0.9709
+  },
+  "Hielscher Tract Greenbelt": {
+   "address": {
+    "line1": "6801 La Crosse Ave.",
+    "zip": "78739"
+   },
+   "acres": 66.58
+  },
+  "Highland Neighborhood Park": {
+   "address": {
+    "line1": "403 W St Johns Ave.",
+    "zip": "78752"
+   },
+   "acres": 0.24
+  },
+  "Highland Neighborhood Park and Reznicek Fields*": {
+   "address": {
+    "line1": "401 W St Johns Ave.",
+    "zip": "78752"
+   },
+   "acres": 5.2983
+  },
+  "Highland Mall Greenbelt": {
+   "address": {
+    "line1": "6415 Airport Blvd.",
+    "zip": "78752"
+   },
+   "acres": 3.549
+  },
+  "Highland South Greenway": {
+   "address": {
+    "line1": "6015 Airport Blvd.",
+    "zip": "78752"
+   },
+   "acres": 2.176
+  },
+  "Hill Country View Neighborhood Park": {
+   "address": {
+    "line1": "6901 Pasture Rd.",
+    "zip": "78749"
+   },
+   "acres": 3.2889
+  },
+  "Hill School Park": {
+   "address": {
+    "line1": "8405 Tallwood Dr.",
+    "zip": "78759"
+   },
+   "acres": 1.14
+  },
+  "Holly Shores at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "2711 Canterbury St.",
+    "zip": "78702"
+   },
+   "acres": 19.2705
+  },
+  "Hubert C. Schroeter Neighborhood Park": {
+   "address": {
+    "line1": "11701 Big Trl.",
+    "zip": "78759"
+   },
+   "acres": 12.08
+  },
+  "Jacob Fontaine Plaze": {
+   "address": {
+    "line1": "110 Jacob Fontaine Lane",
+    "zip": "78752"
+   },
+   "acres": 1.375
+  },
+  "Jain Bark Park": {
+   "address": {
+    "line1": "8400 Jain Ln.",
+    "zip": "78721"
+   },
+   "acres": 2.8426
+  },
+  "James Pfluger Pedestrian Bridge": {
+   "address": {
+    "line1": "1300 W Riverside Dr.",
+    "zip": "78704"
+   },
+   "acres": 0.592
+  },
+  "J.J. Seabrook Greenbelt": {
+   "address": {
+    "line1": "2000 Pershing Dr.",
+    "zip": "78723"
+   },
+   "acres": 3.9
+  },
+  "James A. Garrison District Park": {
+   "address": {
+    "line1": "6001 Menchaca Rd.",
+    "zip": "78745"
+   },
+   "acres": 40.0603
+  },
+  "Jamestown Neighborhood Park": {
+   "address": {
+    "line1": "7212 Jamestown Dr.",
+    "zip": "78758"
+   },
+   "acres": 3.4732
+  },
+  "Janet Long Fish Park at Harris Branch Greenbelt": {
+   "address": {
+    "line1": "13840 Dessau Rd.",
+    "zip": "78660"
+   },
+   "acres": 27.872
+  },
+  "Jimmy Clay Golf Course": {
+   "address": {
+    "line1": "5400 Jimmy Clay Dr.",
+    "zip": "78744"
+   },
+   "acres": 205.28
+  },
+  "John Trevino Jr. Metropolitan Park at Morrison Ranch": {
+   "address": {
+    "line1": "9501 FM 969 Rd.",
+    "zip": "78725"
+   },
+   "acres": 330.22
+  },
+  "Johnson Creek Greenbelt": {
+   "address": {
+    "line1": "2001 Enfield Rd.",
+    "zip": "78703"
+   },
+   "acres": 59.47
+  },
+  "Joslin Neighborhood Park": {
+   "address": {
+    "line1": "2106 Cimarron Trl.",
+    "zip": "78745"
+   },
+   "acres": 5.58
+  },
+  "Kealing School Park": {
+   "address": {
+    "line1": "1500 Rosewood Ave.",
+    "zip": "78702"
+   },
+   "acres": 14.7
+  },
+  "Kendra Page Neighborhood Park": {
+   "address": {
+    "line1": "2203 Blue Meadow Dr.",
+    "zip": "78744"
+   },
+   "acres": 15.2491
+  },
+  "Kennemer Pool": {
+   "address": {
+    "line1": "1031 Payton Gin Rd.",
+    "zip": "78758"
+   },
+   "acres": 1.04
+  },
+  "Kinney Oaks Pocket Park": {
+   "address": {
+    "line1": "2750 Kinney Oaks Cr.",
+    "zip": "78704"
+   },
+   "acres": 0.5225
+  },
+  "Kramer Bark Park": {
+   "address": {
+    "line1": "2401 Esperanza Crossing",
+    "zip": "78758"
+   },
+   "acres": 0.2613
+  },
+  "Lady Bird Lake (water)": {
+   "address": null,
+   "acres": 487.94
+  },
+  "Lakeline Greenbelt": {
+   "address": {
+    "line1": "9833 Northlake Creek Pkwy",
+    "zip": "78717"
+   },
+   "acres": 0.3585
+  },
+  "Lakes at Techridge Greenbelt": {
+   "address": {
+    "line1": "14303 The Lakes Blvd.",
+    "zip": "78660"
+   },
+   "acres": 15.1015
+  },
+  "Lake Walter E. Long Metropolitan Park": {
+   "address": {
+    "line1": "6620 Blue Bluff Rd.",
+    "zip": "78724"
+   },
+   "acres": 1165.44
+  },
+  "Lakeshore at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "2200 S Lakeshore Blvd.",
+    "zip": "78741"
+   },
+   "acres": 13.746
+  },
+  "Lamar Senior Activity Center": {
+   "address": {
+    "line1": "2874 Shoal Crest Ave.",
+    "zip": "78705"
+   },
+   "acres": 1.876
+  },
+  "Lantana Neighborhood Park": {
+   "address": {
+    "line1": "7206 Rialto Blvd.",
+    "zip": "78735"
+   },
+   "acres": 7.427
+  },
+  "Latta Branch Greenbelt": {
+   "address": {
+    "line1": "7910 Beckett Rd.",
+    "zip": "78749"
+   },
+   "acres": 131.7243
+  },
+  "Lawrence Street Pocket Park": {
+   "address": {
+    "line1": "1805 Lawrence St.",
+    "zip": "78741"
+   },
+   "acres": 0.9854
+  },
+  "Legend Oaks Neighborhood Park": {
+   "address": {
+    "line1": "7724 Escarpment Blvd.",
+    "zip": "78749"
+   },
+   "acres": 7.3
+  },
+  "Lewis Mountain Ranch Neighborhood Park": {
+   "address": {
+    "line1": "8206 Lewis Mountain Dr.",
+    "zip": "78737"
+   },
+   "acres": 6.06
+  },
+  "Lions Municipal Golf Course": {
+   "address": {
+    "line1": "2901 Enfield Rd.",
+    "zip": "78703"
+   },
+   "acres": 155.62
+  },
+  "Little Deer Pocket": {
+   "address": {
+    "line1": "7914 Little Deer Crossing",
+    "zip": "78749"
+   },
+   "acres": 3.342
+  },
+  "Little Stacy Neighborhood Park": {
+   "address": {
+    "line1": "1500 Alameda Dr.",
+    "zip": "78704"
+   },
+   "acres": 6.7793
+  },
+  "Little Walnut Creek Greenbelt": {
+   "address": {
+    "line1": "6201 Springdale Rd.",
+    "zip": "78723"
+   },
+   "acres": 214.532
+  },
+  "Little Zilker Neighborhood Park": {
+   "address": {
+    "line1": "2016 Bluebonnet Ln.",
+    "zip": "78704"
+   },
+   "acres": 4.57
+  },
+  "Longhorn Shores at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "60 S Pleasant Valley Rd.",
+    "zip": "78741"
+   },
+   "acres": 13.76
+  },
+  "Longview Neighborhood Park": {
+   "address": {
+    "line1": "7609 Longview Rd.",
+    "zip": "78745"
+   },
+   "acres": 20.056
+  },
+  "Lott Pocket Park": {
+   "address": {
+    "line1": "1180 Curve St.",
+    "zip": "78702"
+   },
+   "acres": 1.3375
+  },
+  "Louis René Barrera Indiangrass Wildlife Sanctuary": {
+   "address": {
+    "line1": "9138 Blue Bluff Rd.",
+    "zip": "78724"
+   },
+   "acres": 290.62
+  },
+  "Lower Bull Creek Greenbelt": {
+   "address": {
+    "line1": "7806 N Capital of Texas Hwy.",
+    "zip": "78731"
+   },
+   "acres": 115.5453
+  },
+  "Lucy Read School Park": {
+   "address": {
+    "line1": "7509 Silvercrest Dr.",
+    "zip": "78757"
+   },
+   "acres": 0.774
+  },
+  "Mabel Davis District Park": {
+   "address": {
+    "line1": "3427 Parker Ln.",
+    "zip": "78741"
+   },
+   "acres": 52.747
+  },
+  "Maggie Boatright Area at the Bull Creek Greenbelt": {
+   "address": {
+    "line1": "6958 Spicewood Springs Rd.",
+    "zip": "78759"
+   },
+   "acres": 8.986
+  },
+  "Manuel and Robert Donley Pocket Park": {
+   "address": {
+    "line1": "2301 Haskell St.",
+    "zip": "78702"
+   },
+   "acres": 0.3873
+  },
+  "Marble Creek Greenbelt": {
+   "address": {
+    "line1": "6605 E William Cannon Dr.",
+    "zip": "78744"
+   },
+   "acres": 106.131
+  },
+  "Marble Creek Neighborhood Park": {
+   "address": {
+    "line1": "6704 Zequiel  Dr.",
+    "zip": "78744"
+   },
+   "acres": 8.511
+  },
+  "Margaret Hoffman Oak Park": {
+   "address": {
+    "line1": "315 W Cesar Chavez St.",
+    "zip": "78701"
+   },
+   "acres": 0.2209
+  },
+  "Mary Dawson Pocket Park": {
+   "address": {
+    "line1": "650 Dawson Rd.",
+    "zip": "78704"
+   },
+   "acres": 0.92
+  },
+  "Mary Frances Baylor Clarksville Pocket Park": {
+   "address": {
+    "line1": "1811 W 11th St.",
+    "zip": "78703"
+   },
+   "acres": 1.43
+  },
+  "Mary Moore Searight Metropolitan Park": {
+   "address": {
+    "line1": "907 W Slaughter Ln.",
+    "zip": "78748"
+   },
+   "acres": 342.4702
+  },
+  "Mayfield Park": {
+   "address": {
+    "line1": "3805 W 35th St.",
+    "zip": "78703"
+   },
+   "acres": 23.331
+  },
+  "Meadow Lea Pocket Park": {
+   "address": {
+    "line1": "126 Meadow Lea Dr.",
+    "zip": "78745"
+   },
+   "acres": 1.229
+  },
+  "Meadowview Triangle": {
+   "address": {
+    "line1": "414 W Crestland Dr.",
+    "zip": "78752"
+   },
+   "acres": 0.4683
+  },
+  "Metcalfe Pocket Park": {
+   "address": {
+    "line1": "2645 Metcalfe Rd.",
+    "zip": "78741"
+   },
+   "acres": 0.9423
+  },
+  "Metz Neighborhood Park": {
+   "address": {
+    "line1": "2407 Canterbury St.",
+    "zip": "78702"
+   },
+   "acres": 6.915
+  },
+  "Metropolitan Pocket Park at Redline Trail": {
+   "address": {
+    "line1": "10300 Metropolitan Dr.",
+    "zip": "78758"
+   },
+   "acres": 0.6677
+  },
+  "Michael Butler Park at Town Lake Metro Park": {
+   "address": {
+    "line1": "1000 Barton Springs Rd.",
+    "zip": "78704"
+   },
+   "acres": 16.95
+  },
+  "Michael Butler Shores at Town Lake Metro Park": {
+   "address": {
+    "line1": "200 S Lamar Blvd.",
+    "zip": "78704"
+   },
+   "acres": 31.25
+  },
+  "Millenium Center": {
+   "address": {
+    "line1": "1156 Hargrave St.",
+    "zip": "78702"
+   },
+   "acres": 5.5415
+  },
+  "MLK Station Neighborhood Park": {
+   "address": {
+    "line1": "2907 E Martin Luther King Jr Blvd.",
+    "zip": "78702"
+   },
+   "acres": 7.917
+  },
+  "Moccasin Neighborhood Park": {
+   "address": {
+    "line1": "6700 Halesboro Dr.",
+    "zip": "78736"
+   },
+   "acres": 16.364
+  },
+  "Mokan Greenbelt": {
+   "address": {
+    "line1": "1136 Shady Lane",
+    "zip": null
+   },
+   "acres": 0.292
+  },
+  "Montopolis Neighborhood Park": {
+   "address": {
+    "line1": "1200 Montopolis Dr.",
+    "zip": "78741"
+   },
+   "acres": 7.61
+  },
+  "Montopolis Greenbelt": {
+   "address": {
+    "line1": "520 Bastrop SWY  SB",
+    "zip": "78741"
+   },
+   "acres": 0.261
+  },
+  "Montopolis Practice Fields": {
+   "address": {
+    "line1": "901 Vasquez St.",
+    "zip": "78741"
+   },
+   "acres": 4.11
+  },
+  "Montopoils School": {
+   "address": {
+    "line1": "500 Montopolis",
+    "zip": null
+   },
+   "acres": 2.204
+  },
+  "Morris Williams Golf Course": {
+   "address": {
+    "line1": "3851 Manor Rd.",
+    "zip": "78723"
+   },
+   "acres": 178.733
+  },
+  "Mountain View Neighborhood Park": {
+   "address": {
+    "line1": "8900 Westerkirk Dr.",
+    "zip": "78750"
+   },
+   "acres": 8.273
+  },
+  "Murchison Pool": {
+   "address": {
+    "line1": "7022 Hart Ln.",
+    "zip": "78731"
+   },
+   "acres": 1.15
+  },
+  "Musket Valley Neighborhood Park": {
+   "address": {
+    "line1": "11605 Bachman Dr.",
+    "zip": "78754"
+   },
+   "acres": 20.1241
+  },
+  "Mustang Button Park": {
+   "address": {
+    "line1": "6001 Guadalupe St.",
+    "zip": "78752"
+   },
+   "acres": 0.13
+  },
+  "Nicholas Dawson Neighborhood Park": {
+   "address": {
+    "line1": "704 W James St.",
+    "zip": "78704"
+   },
+   "acres": 3.1977
+  },
+  "Norman-Sims School Park": {
+   "address": {
+    "line1": "3901 Tannehill Ln.",
+    "zip": "78721"
+   },
+   "acres": 5.74
+  },
+  "North Acres Greenbelt": {
+   "address": {
+    "line1": "1112 Hermitage Dr.",
+    "zip": "78753"
+   },
+   "acres": 3.6285
+  },
+  "North Bluff Neighborhood": {
+   "address": {
+    "line1": "601 North Bluff Dr.",
+    "zip": null
+   },
+   "acres": 2.154
+  },
+  "North Cat Mountain Greenbelt": {
+   "address": {
+    "line1": "6801 Cat Creek Trl.",
+    "zip": "78731"
+   },
+   "acres": 30.9022
+  },
+  "North Lake Creek Neighborhood Park": {
+   "address": {
+    "line1": "9201 North Lake Creek",
+    "zip": "78753"
+   },
+   "acres": 4.931
+  },
+  "North Oaks Neighborhood Park": {
+   "address": {
+    "line1": "820 Plaza Dr.",
+    "zip": "78753"
+   },
+   "acres": 4.616
+  },
+  "North Star Greenbelt": {
+   "address": {
+    "line1": "11701 Tallow Field Way",
+    "zip": "78758"
+   },
+   "acres": 24.7587
+  },
+  "Northern Walnut Creek Greenbelt": {
+   "address": {
+    "line1": "2611 Park Bend Rd.",
+    "zip": "78758"
+   },
+   "acres": 429.6119
+  },
+  "Northwest Balcones Neighborhood Park": {
+   "address": {
+    "line1": "10225 Talleyran Dr.",
+    "zip": "78750"
+   },
+   "acres": 6.5
+  },
+  "Northwest Greenway Greenbelt": {
+   "address": null,
+   "acres": 15.7857
+  },
+  "Northwest Recreation Center": {
+   "address": {
+    "line1": "2913 Northland Dr.",
+    "zip": "78731"
+   },
+   "acres": 6.86
+  },
+  "Norwood Hill Neighborhood Park": {
+   "address": {
+    "line1": "5401 Springdale Rd.",
+    "zip": null
+   },
+   "acres": 2.56
+  },
+  "Oak View Neighborhood Park": {
+   "address": {
+    "line1": "10902 Oak View Dr.",
+    "zip": "78759"
+   },
+   "acres": 6.98
+  },
+  "Oakhill Neighborhood Park": {
+   "address": {
+    "line1": "5408 Southwest Pkwy.",
+    "zip": "78735"
+   },
+   "acres": 14.495
+  },
+  "Oakwood Annex Cemetery": {
+   "address": {
+    "line1": "1509 E MLK Jr Blvd.",
+    "zip": "78702"
+   },
+   "acres": 18.6
+  },
+  "Oakwood Cemetery": {
+   "address": {
+    "line1": "1012 E 16th St.",
+    "zip": "78702"
+   },
+   "acres": 39.5126
+  },
+  "Odom School Park": {
+   "address": {
+    "line1": "1001 Sahara Ave.",
+    "zip": "78745"
+   },
+   "acres": 4.3
+  },
+  "Oertli Neighborhood Park": {
+   "address": {
+    "line1": "12613 Blaine Rd.",
+    "zip": "78753"
+   },
+   "acres": 6.0
+  },
+  "Old Bakery and Emporium": {
+   "address": {
+    "line1": "1006 Congress Ave.",
+    "zip": "78701"
+   },
+   "acres": 0.312
+  },
+  "Old Moore's Crossing Neighborhood Park": {
+   "address": {
+    "line1": "7420 Apperson St.",
+    "zip": "78617"
+   },
+   "acres": 12.745
+  },
+  "Old San Antonio District Park": {
+   "address": {
+    "line1": "12110 Old San Antonio Rd.",
+    "zip": "78652"
+   },
+   "acres": 106.9533
+  },
+  "Onion Creek Greenbelt": {
+   "address": {
+    "line1": "7004 Onion Creek Dr.",
+    "zip": "78744"
+   },
+   "acres": 323.6675
+  },
+  "Onion Creek Metropolitan Park": {
+   "address": {
+    "line1": "8652 Nuckols Crossing Rd.",
+    "zip": "78744"
+   },
+   "acres": 650.3721
+  },
+  "Onion Creek Soccer Complex": {
+   "address": {
+    "line1": "5600 E William Cannon Dr.",
+    "zip": "78744"
+   },
+   "acres": 121.46
+  },
+  "Onion Creek Wildlife Sanctuary": {
+   "address": {
+    "line1": "4435 E SH 71",
+    "zip": "78617"
+   },
+   "acres": 180.0
+  },
+  "Ortega School Park": {
+   "address": {
+    "line1": "5308 Chico St.",
+    "zip": "78721"
+   },
+   "acres": 4.1336
+  },
+  "Palma Plaza Pocket Park": {
+   "address": {
+    "line1": "1524 Palma Plz.",
+    "zip": "78703"
+   },
+   "acres": 0.2066
+  },
+  "Pan American Neighborhood Park": {
+   "address": {
+    "line1": "307 Chicon St.",
+    "zip": "78702"
+   },
+   "acres": 5.235
+  },
+  "Park Ridge Neighborhood Park": {
+   "address": {
+    "line1": "211 Ralph Ablanedo Dr",
+    "zip": "78748"
+   },
+   "acres": 2.0
+  },
+  "Parkfield Neighborhood Park": {
+   "address": null,
+   "acres": 2.172
+  },
+  "Parque Zaragoza Neighborhood Park": {
+   "address": {
+    "line1": "2608 Gonzales St.",
+    "zip": "78702"
+   },
+   "acres": 15.275
+  },
+  "Pastor Edward Clarence Craig Jr. Neighborhood Park": {
+   "address": {
+    "line1": "4800 Copperbend Blvd.",
+    "zip": "78744"
+   },
+   "acres": 5.505
+  },
+  "Patterson Neighborhood Park": {
+   "address": {
+    "line1": "4200 Brookview Rd.",
+    "zip": "78722"
+   },
+   "acres": 9.29
+  },
+  "Peace Point at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "2200 S Lakeshore Blvd.",
+    "zip": "78741"
+   },
+   "acres": 11.2015
+  },
+  "Pearson Pocket Park": {
+   "address": {
+    "line1": "9407 Spectrum Drive",
+    "zip": "78717"
+   },
+   "acres": 2.43
+  },
+  "Pease District Park": {
+   "address": {
+    "line1": "1100 Kingsbury St.",
+    "zip": "78703"
+   },
+   "acres": 41.4897
+  },
+  "Pease Point at Town Lake Metropolitan Park": {
+   "address": null,
+   "acres": 11.2015
+  },
+  "Penick Neighborhood Park": {
+   "address": {
+    "line1": "5719 Penick Dr.",
+    "zip": "78741"
+   },
+   "acres": 2.5453
+  },
+  "Perry Neighborhood Park": {
+   "address": {
+    "line1": "4800 Fairview Dr.",
+    "zip": "78731"
+   },
+   "acres": 6.6
+  },
+  "Pfluger Bridge": {
+   "address": null,
+   "acres": 0.592
+  },
+  "Pickfair Pocket Park": {
+   "address": {
+    "line1": "10904 Pickfair Dr.",
+    "zip": "78750"
+   },
+   "acres": 1.8207
+  },
+  "Pillow School Park": {
+   "address": {
+    "line1": "8500 Rockwood Ln.",
+    "zip": "78757"
+   },
+   "acres": 7.2
+  },
+  "Piney Bend Neighborhood Park": {
+   "address": {
+    "line1": "8601 Piney Creek Bnd.",
+    "zip": "78745"
+   },
+   "acres": 4.335
+  },
+  "Pioneer Crossing Neighborhood Park": {
+   "address": {
+    "line1": "11544 Samsung Blvd.",
+    "zip": "78754"
+   },
+   "acres": 17.96
+  },
+  "Plaza Saltillo": {
+   "address": {
+    "line1": "1501 E 5th St.",
+    "zip": "78702"
+   },
+   "acres": 1.1248
+  },
+  "Pleasant Hill Creek Greenbelt": {
+   "address": {
+    "line1": "705 North Bluff Dr.",
+    "zip": "78745"
+   },
+   "acres": 6.291
+  },
+  "Plummers Cemetery": {
+   "address": {
+    "line1": "1150 Blk of Springdale Rd.",
+    "zip": "78721"
+   },
+   "acres": 6.911
+  },
+  "Ponciana Neighborhood Park": {
+   "address": {
+    "line1": "5201 Freidrich Ln.",
+    "zip": "78744"
+   },
+   "acres": 5.179
+  },
+  "Poquito Creek Greenbelt": {
+   "address": {
+    "line1": "1411 1/2 Poquito St.",
+    "zip": "78702"
+   },
+   "acres": 0.4711
+  },
+  "Possum Cave Neighborhood Park": {
+   "address": null,
+   "acres": 11.469
+  },
+  "Quail Creek Neighborhood Park": {
+   "address": {
+    "line1": "1101 Mearns Meadow Dr.",
+    "zip": "78758"
+   },
+   "acres": 16.299
+  },
+  "Ramsey Neighborhood Park": {
+   "address": {
+    "line1": "4301 Rosedale Ave.",
+    "zip": "78756"
+   },
+   "acres": 5.278
+  },
+  "Rattan Creek Neighborhood Park": {
+   "address": null,
+   "acres": 10.479
+  },
+  "Red Bluff Nature Preserve": {
+   "address": {
+    "line1": "5607 Harold Ct.",
+    "zip": "78721"
+   },
+   "acres": 49.735
+  },
+  "Red Bluff Neighborhood Park": {
+   "address": {
+    "line1": "5805 Harold Ct.",
+    "zip": "78721"
+   },
+   "acres": 7.196
+  },
+  "Red Bud Isle": {
+   "address": {
+    "line1": "3401 Red Bud Trl.",
+    "zip": "78746"
+   },
+   "acres": 17.5028
+  },
+  "Redline Trail Greenbelt": {
+   "address": {
+    "line1": "2900 Manor Rd.",
+    "zip": "78722"
+   },
+   "acres": 0.1859
+  },
+  "Reed Neighborhood Park": {
+   "address": {
+    "line1": "2614 Pecos St.",
+    "zip": "78703"
+   },
+   "acres": 6.369
+  },
+  "Reilly School Park": {
+   "address": {
+    "line1": "6001 Guadalupe St.",
+    "zip": "78752"
+   },
+   "acres": 6.965
+  },
+  "Renaissance Market": {
+   "address": {
+    "line1": "2300 Blk of Guadalupe St.",
+    "zip": "78705"
+   },
+   "acres": 0.1663
+  },
+  "Republic Square": {
+   "address": {
+    "line1": "422 Guadalupe St.",
+    "zip": "78701"
+   },
+   "acres": 1.748
+  },
+  "Rialto Neighborhood Park": {
+   "address": {
+    "line1": "7025 Rialto Blvd.",
+    "zip": "78735"
+   },
+   "acres": 3.356
+  },
+  "Riata Neighborhood Park": {
+   "address": {
+    "line1": "12401 Riata Trace Pkwy.",
+    "zip": "78727"
+   },
+   "acres": 8.08
+  },
+  "Ricky Guerrero Neighborhood Park": {
+   "address": {
+    "line1": "2006 S 6th St.",
+    "zip": "78704"
+   },
+   "acres": 2.0145
+  },
+  "Riddle Point Neighborhood Park": {
+   "address": {
+    "line1": "2210 Riddle Rd.",
+    "zip": null
+   },
+   "acres": 2.675
+  },
+  "Ridge Oak Triangle": {
+   "address": {
+    "line1": "4621 Lake View",
+    "zip": "78731"
+   },
+   "acres": 1.0
+  },
+  "Ridgeline Neighborhood Park": {
+   "address": {
+    "line1": "2701 S Lakeline Blvd.",
+    "zip": "78613"
+   },
+   "acres": 10.8115
+  },
+  "Rinard Creek Greenbelt": {
+   "address": {
+    "line1": "10625 Bradshaw Rd.",
+    "zip": "78747"
+   },
+   "acres": 133.2923
+  },
+  "Riverside Shores at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "1009 Edgecliff Terrace",
+    "zip": null
+   },
+   "acres": 21.4016
+  },
+  "Roberta Crenshaw Overlook at Shoal Beach at Town Lake Metro Park": {
+   "address": {
+    "line1": "201 W Cesar Chavez St.",
+    "zip": "78701"
+   },
+   "acres": 1.5331
+  },
+  "Ron Rigsby Pocket Park": {
+   "address": {
+    "line1": "1110 Little Elm Park",
+    "zip": "78758"
+   },
+   "acres": 0.8357
+  },
+  "Rosewood Neighborhood Park": {
+   "address": {
+    "line1": "2300 Rosewood Ave.",
+    "zip": "78702"
+   },
+   "acres": 14.1535
+  },
+  "Roy G. Guerrero Colorado River Metropolitan Park": {
+   "address": {
+    "line1": "400 Grove Blvd.",
+    "zip": "78741"
+   },
+   "acres": 394.9687
+  },
+  "Roy Kizer Golf Course": {
+   "address": {
+    "line1": "5400 Jimmy Clay Dr.",
+    "zip": "78744"
+   },
+   "acres": 238.06
+  },
+  "Royal Crest Pocket Park": {
+   "address": {
+    "line1": "1400 Royal Crest Drive",
+    "zip": "78741"
+   },
+   "acres": 0.582
+  },
+  "Ruby Neighborhood Park": {
+   "address": {
+    "line1": "10711 Joseph Clayton Dr.",
+    "zip": "78753"
+   },
+   "acres": 3.21
+  },
+  "Ryan Planting Strip": {
+   "address": {
+    "line1": "6900 Ryan Dr.",
+    "zip": "78757"
+   },
+   "acres": 0.2365
+  },
+  "Salt Springs Neighborhood Park": {
+   "address": {
+    "line1": "6401 E William Cannon Dr.",
+    "zip": "78744"
+   },
+   "acres": 8.2154
+  },
+  "Sanchez School Park": {
+   "address": {
+    "line1": "64 Waller St.",
+    "zip": "78702"
+   },
+   "acres": 1.3
+  },
+  "Saucedo Pocket Park": {
+   "address": {
+    "line1": "1137 Saucedo St",
+    "zip": "78721"
+   },
+   "acres": 2.37
+  },
+  "Scenic Brook Pocket Park": {
+   "address": {
+    "line1": "7300 Oak Meadow Drive",
+    "zip": "78736"
+   },
+   "acres": 0.892
+  },
+  "Schieffer Tract": {
+   "address": {
+    "line1": "3404 Hycreek Dr.",
+    "zip": "78723"
+   },
+   "acres": 4.359
+  },
+  "Scofield Farms Neighborhood Park": {
+   "address": {
+    "line1": "12901 Scofield Farms Dr.",
+    "zip": "78727"
+   },
+   "acres": 20.6445
+  },
+  "Seiders Springs at Shoal Creek Greenbelt": {
+   "address": {
+    "line1": "1380 W 34th St.",
+    "zip": "78731"
+   },
+   "acres": 4.22
+  },
+  "Sendera Mesa Neighborhood Park": {
+   "address": {
+    "line1": "4717 Davis Ln.",
+    "zip": "78749"
+   },
+   "acres": 4.62
+  },
+  "Shinoak Valley Greenbelt": {
+   "address": {
+    "line1": "3900 Dry Creek Dr.",
+    "zip": "78731"
+   },
+   "acres": 10.4617
+  },
+  "Shipe Neighborhood Park": {
+   "address": {
+    "line1": "4400 Avenue G",
+    "zip": "78751"
+   },
+   "acres": 2.616
+  },
+  "Shoal Beach at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "707 W Cesar Chavez St.",
+    "zip": "78701"
+   },
+   "acres": 12.9846
+  },
+  "Shoal Creek Greenbelt": {
+   "address": {
+    "line1": "2600 N Lamar Blvd.",
+    "zip": "78705"
+   },
+   "acres": 94.7596
+  },
+  "Silk Oak Neighborhood Park": {
+   "address": {
+    "line1": "3204 Silk Oak Dr.",
+    "zip": "78748"
+   },
+   "acres": 17.544
+  },
+  "Silver Creek Pocket Park": {
+   "address": {
+    "line1": "13007 Silver Creek Dr.",
+    "zip": "78727"
+   },
+   "acres": 1.889
+  },
+  "Sir Swante Palm Neighborhood Park": {
+   "address": {
+    "line1": "200 N IH 35 Svrd SB",
+    "zip": "78701"
+   },
+   "acres": 3.017
+  },
+  "Slaughter Creek Greenbelt": {
+   "address": {
+    "line1": "10003 S 1st St.",
+    "zip": "78748"
+   },
+   "acres": 98.066
+  },
+  "Slaughter Creek Neighborhood Park": {
+   "address": {
+    "line1": "10413 S IH 35 SVRD NB",
+    "zip": "78747"
+   },
+   "acres": 12.3017
+  },
+  "Solaris Pocket Park": {
+   "address": {
+    "line1": "11501 Burnet Rd",
+    "zip": "78758"
+   },
+   "acres": 0.296
+  },
+  "South Austin Island": {
+   "address": {
+    "line1": "2205 S Congress Ave.",
+    "zip": "78704"
+   },
+   "acres": 0.1389
+  },
+  "South Austin Neighborhood Park": {
+   "address": {
+    "line1": "1100 Cumberland Rd.",
+    "zip": "78704"
+   },
+   "acres": 12.27
+  },
+  "South Austin Senior Activity Center": {
+   "address": {
+    "line1": "3911 Menchaca Rd.",
+    "zip": "78704"
+   },
+   "acres": 4.63
+  },
+  "South Austin Tennis Center": {
+   "address": {
+    "line1": "1000 Cumberland Rd.",
+    "zip": "78704"
+   },
+   "acres": 12.05
+  },
+  "South Boggy Creek Greenbelt": {
+   "address": {
+    "line1": "7701 Circle S Rd.",
+    "zip": "78745"
+   },
+   "acres": 43.3778
+  },
+  "Southeast Greenway Greenway": {
+   "address": {
+    "line1": "3601 Zach Scott Street",
+    "zip": "78723"
+   },
+   "acres": 31.5349
+  },
+  "Southern Walnut Creek Greenbelt": {
+   "address": {
+    "line1": "6013 Loyola Ln",
+    "zip": "78724"
+   },
+   "acres": 689.2548
+  },
+  "Southland Oaks Neighborhood Park": {
+   "address": {
+    "line1": "3505 Green Emerald Ter.",
+    "zip": "78739"
+   },
+   "acres": 18.503
+  },
+  "Southwest Greenway Greenbelt": {
+   "address": {
+    "line1": "2000 Anchor Ln.",
+    "zip": "78723"
+   },
+   "acres": 31.0366
+  },
+  "Sparky Pocket Park": {
+   "address": {
+    "line1": "3701 Grooms St.",
+    "zip": "78705"
+   },
+   "acres": 0.3979
+  },
+  "Springbrook Park": {
+   "address": null,
+   "acres": 56.886
+  },
+  "Springdale Neighborhood Park": {
+   "address": {
+    "line1": "1175 Nickols Ave.",
+    "zip": "78721"
+   },
+   "acres": 17.5288
+  },
+  "Springwoods Neighborhood Park": {
+   "address": {
+    "line1": "9117 Anderson Mill Rd.",
+    "zip": "78729"
+   },
+   "acres": 15.4487
+  },
+  "St. Edwards Greenbelt": {
+   "address": {
+    "line1": "7301 Spicewood Springs Rd.",
+    "zip": "78750"
+   },
+   "acres": 79.8
+  },
+  "St. Elmo School Park": {
+   "address": {
+    "line1": "4312 S 1st St.",
+    "zip": "78745"
+   },
+   "acres": 6.17
+  },
+  "St. Elmo Greenbelt": {
+   "address": {
+    "line1": "6230 E. Stassney Ln.",
+    "zip": null
+   },
+   "acres": 12.23
+  },
+  "St. John's Pocket Park": {
+   "address": {
+    "line1": "889 Wilks Ave.",
+    "zip": "78752"
+   },
+   "acres": 0.971
+  },
+  "Steck Valley Greenbelt": {
+   "address": {
+    "line1": "8403 Adirondack Trl.",
+    "zip": "78759"
+   },
+   "acres": 37.9972
+  },
+  "Stephenson Nature Preserve and Outdoor Education Center": {
+   "address": {
+    "line1": "7501 Longview Rd.",
+    "zip": "78745"
+   },
+   "acres": 147.282
+  },
+  "Stillhouse Hollow Nature Preserve": {
+   "address": {
+    "line1": "7810 Sterling Dr.",
+    "zip": "78731"
+   },
+   "acres": 19.8278
+  },
+  "Stoney Ridge Neighborhood Park": {
+   "address": {
+    "line1": "7000 Moores Crossing Blvd.",
+    "zip": "78617"
+   },
+   "acres": 4.01
+  },
+  "Stratford Overlook Greenbelt": {
+   "address": {
+    "line1": "3006 Stratford Dr.",
+    "zip": "78746"
+   },
+   "acres": 0.07
+  },
+  "Superstar Button Park": {
+   "address": {
+    "line1": "5306 Chico St.",
+    "zip": "78721"
+   },
+   "acres": 0.1464
+  },
+  "Swede Hill Pocket Park": {
+   "address": {
+    "line1": "907 E 14th St.",
+    "zip": "78702"
+   },
+   "acres": 0.8694
+  },
+  "Sweeney Pocket Park": {
+   "address": {
+    "line1": "2712 Sweeney Lane",
+    "zip": "78723"
+   },
+   "acres": 0.502
+  },
+  "Symphony Square": {
+   "address": {
+    "line1": "1101 Red River St.",
+    "zip": "78701"
+   },
+   "acres": 2.8708
+  },
+  "T.A. Brown Neighborhood Park": {
+   "address": {
+    "line1": "520 Northway Dr.",
+    "zip": "78752"
+   },
+   "acres": 2.29
+  },
+  "Tahoe Trail Pocket Park": {
+   "address": {
+    "line1": "5205 Tahoe Trl.",
+    "zip": "78745"
+   },
+   "acres": 0.308
+  },
+  "Tanglewood Neighborhood Park": {
+   "address": {
+    "line1": "11409 Rustic Rock Dr.",
+    "zip": "78750"
+   },
+   "acres": 14.1402
+  },
+  "Tannehill Branch Greenbelt": {
+   "address": {
+    "line1": "2403 E 51st St.",
+    "zip": "78723"
+   },
+   "acres": 5.496
+  },
+  "Tarrytown Neighborhood Park": {
+   "address": {
+    "line1": "2106 Tower Dr.",
+    "zip": "78703"
+   },
+   "acres": 2.2502
+  },
+  "Tech Ridge Greenbelt": {
+   "address": {
+    "line1": "12600 McCellen Pass",
+    "zip": null
+   },
+   "acres": 13.9901
+  },
+  "The Circle Greenbelt": {
+   "address": {
+    "line1": "1300 The Circle",
+    "zip": "78704"
+   },
+   "acres": 1.208
+  },
+  "Theckla Button Park": {
+   "address": {
+    "line1": "5613 Joe Sayers",
+    "zip": "78756"
+   },
+   "acres": 0.192
+  },
+  "The War Memorial": {
+   "address": null,
+   "acres": 0.0312
+  },
+  "Thrasher Pocket Park": {
+   "address": {
+    "line1": "6507 Riverside Dr.",
+    "zip": "78741"
+   },
+   "acres": 0.5611
+  },
+  "Tiller-Pecan": {
+   "address": {
+    "line1": "1131 Tillery St.",
+    "zip": "78702"
+   },
+   "acres": 2.5
+  },
+  "Tom Lasseter-South Lamar Neighborhood Park": {
+   "address": {
+    "line1": "3000 Del Curto Rd.",
+    "zip": "78704"
+   },
+   "acres": 2.084
+  },
+  "Town Lake Metropolitan Park": {
+   "address": null,
+   "acres": 439.3882
+  },
+  "Trailhead Neighborhood Park": {
+   "address": {
+    "line1": "10984 Boulder Ln.",
+    "zip": "78726"
+   },
+   "acres": 13.6382
+  },
+  "Travesia Greenbelt": {
+   "address": {
+    "line1": "15701 Apex Plz.",
+    "zip": "78728"
+   },
+   "acres": 0.9632
+  },
+  "Triangle Commons Neighborhood Park": {
+   "address": {
+    "line1": "722 W 46th St.",
+    "zip": "78751"
+   },
+   "acres": 6.05
+  },
+  "Umlauf Sculpture Garden": {
+   "address": {
+    "line1": "605 Robert E Lee Rd.",
+    "zip": "78704"
+   },
+   "acres": 7.8449
+  },
+  "Upper Bull Creek Greenbelt": {
+   "address": {
+    "line1": "7800 Spicewood Springs Rd.",
+    "zip": "78759"
+   },
+   "acres": 171.1611
+  },
+  "Upper Bull Creek Franklin Tract Nature Preserve": {
+   "address": {
+    "line1": "9601 Old Lampasas Trail",
+    "zip": "78750"
+   },
+   "acres": 150.75
+  },
+  "Upper Little Walnut Creek Greenbelt": {
+   "address": {
+    "line1": "8512 N IH35 SVRD SB.",
+    "zip": "78753"
+   },
+   "acres": 8.971
+  },
+  "Vega Pocket Park": {
+   "address": null,
+   "acres": 3.231
+  },
+  "Vernon R. Wattinger Jr. Neighborhood Park": {
+   "address": {
+    "line1": "9400 Texas Oaks Dr",
+    "zip": "78748"
+   },
+   "acres": 4.2
+  },
+  "Veterans Park": {
+   "address": {
+    "line1": "2200 Veterans Dr.",
+    "zip": "78703"
+   },
+   "acres": 0.6736
+  },
+  "Vic Mathias Shores at Town Lake Metropolitan Park": {
+   "address": null,
+   "acres": 5.76
+  },
+  "Volma Overton,Sr. at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "1200 Cesar Chavez St.",
+    "zip": "78703"
+   },
+   "acres": 54.7064
+  },
+  "Walden Bark Park": {
+   "address": null,
+   "acres": 1.177
+  },
+  "Waller Beach at Town Lake Metropolitan Park": {
+   "address": {
+    "line1": "30 East Ave.",
+    "zip": "78701"
+   },
+   "acres": 34.2855
+  },
+  "Waller Creek Greenbelt": {
+   "address": {
+    "line1": "703 E 6th St.",
+    "zip": "78701"
+   },
+   "acres": 7.4232
+  },
+  "Walnut Bend Neighborhood Park": {
+   "address": {
+    "line1": "10321 Pioneer Farms Dr.",
+    "zip": "78754"
+   },
+   "acres": 14.9082
+  },
+  "Walnut Creek Metropolitan Park": {
+   "address": {
+    "line1": "12138 N Lamar Blvd",
+    "zip": "78758"
+   },
+   "acres": 295.95
+  },
+  "Walnut Creek Sports Park": {
+   "address": {
+    "line1": "7800 Johnny Morris Rd.",
+    "zip": "78724"
+   },
+   "acres": 217.215
+  },
+  "Walsh Boat Landing": {
+   "address": {
+    "line1": "1600 Scenic Dr.",
+    "zip": "78703"
+   },
+   "acres": 6.1466
+  },
+  "Walter E. Long Metropolitan Park": {
+   "address": {
+    "line1": "6620 Blue Bluff Rd.",
+    "zip": "78724"
+   },
+   "acres": 2480.4119
+  },
+  "Waterloo Neighborhood Park": {
+   "address": {
+    "line1": "500 E 12th St.",
+    "zip": "78701"
+   },
+   "acres": 10.74
+  },
+  "Wells Creek Greenbelt": {
+   "address": {
+    "line1": "13120 Metric Blvd.",
+    "zip": "78727"
+   },
+   "acres": 32.79
+  },
+  "West Austin Neighborhood Park": {
+   "address": {
+    "line1": "1317 W 10th St.",
+    "zip": "78703"
+   },
+   "acres": 3.27
+  },
+  "West Bouldin Creek Greenbelt": {
+   "address": {
+    "line1": "1200 S 6th St.",
+    "zip": "78704"
+   },
+   "acres": 17.9301
+  },
+  "West Bull Creek Nature Preserve": {
+   "address": {
+    "line1": "7810 1/2 Ranch to Market Rd 2222",
+    "zip": "78750"
+   },
+   "acres": 54.438
+  },
+  "Westcreek Pocket Park": {
+   "address": {
+    "line1": "6044 Westcreek Dr.",
+    "zip": "78749"
+   },
+   "acres": 1.293
+  },
+  "Westminster Pocket Park": {
+   "address": {
+    "line1": "5900 Westminster Dr.",
+    "zip": "78723"
+   },
+   "acres": 1.5987
+  },
+  "Wildcat Button Park": {
+   "address": {
+    "line1": "419 Blue Valley Dr.",
+    "zip": "78748"
+   },
+   "acres": 0.1553
+  },
+  "Wilhelmina Delco Pocket Park": {
+   "address": {
+    "line1": "6102 Wilhelmina Dr.",
+    "zip": "78752"
+   },
+   "acres": 1.034
+  },
+  "William H. Russell Karst Nature Preserve": {
+   "address": {
+    "line1": "3705 Deer Ln.",
+    "zip": "78749"
+   },
+   "acres": 190.921
+  },
+  "Williams School Park": {
+   "address": {
+    "line1": "605 Blue Valley Dr.",
+    "zip": "78748"
+   },
+   "acres": 9.7367
+  },
+  "Williamson Creek Central Greenbelt": {
+   "address": {
+    "line1": "5120 S 1st St.",
+    "zip": "78745"
+   },
+   "acres": 96.072
+  },
+  "Williamson Creek East Greenbelt": {
+   "address": {
+    "line1": "4618 E William Cannon Dr.",
+    "zip": "78744"
+   },
+   "acres": 111.9231
+  },
+  "Williamson Creek West Greenbelt": {
+   "address": {
+    "line1": "6310 Brush Country Rd.",
+    "zip": "78749"
+   },
+   "acres": 92.3235
+  },
+  "Williamson Creek Greenbelt West at Lantana": {
+   "address": {
+    "line1": "7259 Rialto Blvd.",
+    "zip": "78735"
+   },
+   "acres": 3.39
+  },
+  "Wood Street Settlement Button Park": {
+   "address": {
+    "line1": "702 Wood Street",
+    "zip": "78703"
+   },
+   "acres": 0.214
+  },
+  "Woodland Pocket Park": {
+   "address": {
+    "line1": "1810 Woodland Ave.",
+    "zip": "78741"
+   },
+   "acres": 0.326
+  },
+  "Woodrow Pocket Park": {
+   "address": {
+    "line1": "5809 Woodrow Ave.",
+    "zip": "78756"
+   },
+   "acres": 2.049
+  },
+  "Wooldridge Square": {
+   "address": {
+    "line1": "900 Guadalupe St.",
+    "zip": "78701"
+   },
+   "acres": 1.7488
+  },
+  "Wooten Neighborhood Park": {
+   "address": {
+    "line1": "1500 Dale Dr.",
+    "zip": "78757"
+   },
+   "acres": 6.28
+  },
+  "Wunneburger Neighborhood Park": {
+   "address": {
+    "line1": "11901 Old San Antonio Rd.",
+    "zip": "78652"
+   },
+   "acres": 24.73
+  },
+  "Yates Pocket Park": {
+   "address": {
+    "line1": "6015 Felix Ave.",
+    "zip": "78741"
+   },
+   "acres": 0.9338
+  },
+  "Yett Creek Neighborhood Park": {
+   "address": {
+    "line1": "12538 Riata Vista Cir.",
+    "zip": "78727"
+   },
+   "acres": 40.54
+  },
+  "Zilker Metropolitan Park": {
+   "address": {
+    "line1": "2100 Barton Springs Rd.",
+    "zip": "78746"
+   },
+   "acres": 274.615
+  },
+  "Zilker Nature Preserve": {
+   "address": {
+    "line1": "301 Nature Center Dr.",
+    "zip": "78746"
+   },
+   "acres": 77.39
+  },
+  "Park Type": {
+   "address": null,
+   "acres": null
+  },
+  "Button": {
+   "address": null,
+   "acres": 1.0543
+  },
+  "Pocket": {
+   "address": null,
+   "acres": 75.4158
+  },
+  "Neighborhood": {
+   "address": null,
+   "acres": 1186.921
+  },
+  "School": {
+   "address": null,
+   "acres": 98.4143
+  },
+  "District": {
+   "address": null,
+   "acres": 847.1563
+  },
+  "Metropolitan": {
+   "address": null,
+   "acres": 1653.369
+  },
+  "Greenbelt": {
+   "address": null,
+   "acres": 5361.9017
+  },
+  "Special": {
+   "address": null,
+   "acres": 574.1196
+  },
+  "Planting Strip/Triangle": {
+   "address": null,
+   "acres": 6.2603
+  },
+  "Golf Course": {
+   "address": null,
+   "acres": 1121.849
+  },
+  "Nature Preserve": {
+   "address": null,
+   "acres": 2495.0572
+  },
+  "Cemetery": {
+   "address": null,
+   "acres": 178.9756
+  },
+  "Total Number of Parks": {
+   "address": null,
+   "acres": null
+  },
+  "Dedicated Parkland Acres": {
+   "address": null,
+   "acres": 18228.098
+  },
+  "Non-Dedicated Parkland Acres": {
+   "address": null,
+   "acres": 494.8204
+  },
+  "Total Land Managed Acres": {
+   "address": null,
+   "acres": 15430.6575
+  },
+  "Water Based Recreation Acres": {
+   "address": null,
+   "acres": 1653.369
+  },
+  "Total Parkland Managed by BCCP": {
+   "address": null,
+   "acres": 3694.9609
+  },
+  "Total Maintained Parkland and Water": {
+   "address": null,
+   "acres": null
+  }
+ },
+ "pools": [
+  {
+   "name": "Bartholomew",
+   "line1": "1800 E. 51st St",
+   "free": false
+  },
+  {
+   "name": "Barton Springs",
+   "line1": "2131 William Barton Dr",
+   "free": false
+  },
+  {
+   "name": "Big Stacy",
+   "line1": "700 E. Live Oak St",
+   "free": true
+  },
+  {
+   "name": "Colony Park",
+   "line1": "7400 Loyola Ln",
+   "free": true
+  },
+  {
+   "name": "Deep Eddy",
+   "line1": "401 Deep Eddy Ave",
+   "free": false
+  },
+  {
+   "name": "Springwoods",
+   "line1": "13320 Lyndhurst St",
+   "free": false
+  },
+  {
+   "name": "Balcones",
+   "line1": "12017 Amherst Dr",
+   "free": true
+  },
+  {
+   "name": "Brentwood",
+   "line1": "6710 Arroyo Seco St",
+   "free": true
+  },
+  {
+   "name": "Canyon Vista",
+   "line1": "8455 Spicewood Springs Rd",
+   "free": true
+  },
+  {
+   "name": "Civitan",
+   "line1": "513 Vargas Rd",
+   "free": true
+  },
+  {
+   "name": "Dick Nichols",
+   "line1": "8011 Beckett Rd",
+   "free": true
+  },
+  {
+   "name": "Dittmar",
+   "line1": "1009 W. Dittmar Dr",
+   "free": true
+  },
+  {
+   "name": "Dottie Jordan",
+   "line1": "2803 Loyola Ln",
+   "free": true
+  },
+  {
+   "name": "Dove Springs",
+   "line1": "5801 Ainez Dr",
+   "free": true
+  },
+  {
+   "name": "Garrison",
+   "line1": "6001 Menchaca Rd",
+   "free": false
+  },
+  {
+   "name": "Gillis",
+   "line1": "2410 Durwood Ave",
+   "free": true
+  },
+  {
+   "name": "Givens",
+   "line1": "3811 E. 12th St",
+   "free": true
+  },
+  {
+   "name": "Govalle",
+   "line1": "5200 Bolm Rd",
+   "free": true
+  },
+  {
+   "name": "Kennemer",
+   "line1": "1031 Peyton Gin Rd",
+   "free": true
+  },
+  {
+   "name": "Mabel Davis",
+   "line1": "3427 Parker Ln",
+   "free": true
+  },
+  {
+   "name": "Martin",
+   "line1": "1626 Nash Hernandez Sr. Dr",
+   "free": true
+  },
+  {
+   "name": "Metz",
+   "line1": "2309 Canterbury St",
+   "free": true
+  },
+  {
+   "name": "Montopolis",
+   "line1": "1200 Montopolis Dr",
+   "free": true
+  },
+  {
+   "name": "Murchison",
+   "line1": "7022 Hart Ln",
+   "free": true
+  },
+  {
+   "name": "Parque Zaragoza",
+   "line1": "2611 Webberville Rd",
+   "free": true
+  },
+  {
+   "name": "Patterson",
+   "line1": "4200 Brookview Dr",
+   "free": true
+  },
+  {
+   "name": "Ramsey",
+   "line1": "4201 Burnet Rd",
+   "free": true
+  },
+  {
+   "name": "Reed",
+   "line1": "2614 Pecos St",
+   "free": true
+  },
+  {
+   "name": "Rosewood",
+   "line1": "2300 Rosewood Ave",
+   "free": true
+  },
+  {
+   "name": "Shipe",
+   "line1": "4400 Avenue G",
+   "free": true
+  },
+  {
+   "name": "Sheffield Northwest",
+   "line1": "7000 Ardath St",
+   "free": false
+  },
+  {
+   "name": "Stacy Wading",
+   "line1": "1401 Sunset Ln",
+   "free": true
+  },
+  {
+   "name": "Walnut Creek",
+   "line1": "12138 N Lamar Blvd",
+   "free": true
+  },
+  {
+   "name": "West Austin",
+   "line1": "1317 W. 10th St",
+   "free": true
+  },
+  {
+   "name": "Westenfield",
+   "line1": "2000 Enfield Rd",
+   "free": true
+  }
+ ],
+ "splashPads": [
+  {
+   "name": "Bailey Splash Pad",
+   "line1": "1201 W. 33rd St",
+   "free": true
+  },
+  {
+   "name": "Bartholomew Splash Pad",
+   "line1": "5201 Berkman Dr",
+   "free": true
+  },
+  {
+   "name": "Chestnut Splash Pad",
+   "line1": "2205 E. 16th St",
+   "free": true
+  },
+  {
+   "name": "Clarksville Splash Pad",
+   "line1": "1811 W. 11th St",
+   "free": true
+  },
+  {
+   "name": "Eastwoods Splash Pad",
+   "line1": "3001 Harris Park Blvd",
+   "free": true
+  },
+  {
+   "name": "Liz Carpenter Splash Pad",
+   "line1": "200 Dawson Rd",
+   "free": true
+  },
+  {
+   "name": "Lott Splash Pad",
+   "line1": "1180 Curve St",
+   "free": true
+  },
+  {
+   "name": "Metz Splash Pad",
+   "line1": "2407 Canterbury St",
+   "free": true
+  },
+  {
+   "name": "Ricky Guerrero Splash Pad",
+   "line1": "1100 Brodie St",
+   "free": true
+  },
+  {
+   "name": "Rosewood Splash Pad",
+   "line1": "2300 Rosewood Ave",
+   "free": true
+  },
+  {
+   "name": "Pease Splashpad",
+   "line1": "1100 Kingsbury St",
+   "free": true
+  }
+ ]
+}

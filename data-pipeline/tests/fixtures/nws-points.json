@@ -1,0 +1,112 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "s": "https://schema.org/",
+            "geo": "http://www.opengis.net/ont/geosparql#",
+            "unit": "http://codes.wmo.int/common/unit/",
+            "@vocab": "https://api.weather.gov/ontology#",
+            "geometry": {
+                "@id": "s:GeoCoordinates",
+                "@type": "geo:wktLiteral"
+            },
+            "city": "s:addressLocality",
+            "state": "s:addressRegion",
+            "distance": {
+                "@id": "s:Distance",
+                "@type": "s:QuantitativeValue"
+            },
+            "bearing": {
+                "@type": "s:QuantitativeValue"
+            },
+            "value": {
+                "@id": "s:value"
+            },
+            "unitCode": {
+                "@id": "s:unitCode",
+                "@type": "@id"
+            },
+            "forecastOffice": {
+                "@type": "@id"
+            },
+            "forecastGridData": {
+                "@type": "@id"
+            },
+            "publicZone": {
+                "@type": "@id"
+            },
+            "county": {
+                "@type": "@id"
+            }
+        }
+    ],
+    "id": "https://api.weather.gov/points/30.4394,-97.62",
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -97.62,
+            30.4394
+        ]
+    },
+    "properties": {
+        "@id": "https://api.weather.gov/points/30.4394,-97.62",
+        "@type": "wx:Point",
+        "cwa": "EWX",
+        "type": "land",
+        "forecastOffice": "https://api.weather.gov/offices/EWX",
+        "gridId": "EWX",
+        "gridX": 161,
+        "gridY": 98,
+        "forecast": "https://api.weather.gov/gridpoints/EWX/161,98/forecast",
+        "forecastHourly": "https://api.weather.gov/gridpoints/EWX/161,98/forecast/hourly",
+        "forecastGridData": "https://api.weather.gov/gridpoints/EWX/161,98",
+        "observationStations": "https://api.weather.gov/gridpoints/EWX/161,98/stations",
+        "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -97.6013258,
+                    30.4465963
+                ]
+            },
+            "properties": {
+                "city": "Pflugerville",
+                "state": "TX",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 0
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 0
+                }
+            }
+        },
+        "forecastZone": "https://api.weather.gov/zones/forecast/TXZ192",
+        "county": "https://api.weather.gov/zones/county/TXC453",
+        "fireWeatherZone": "https://api.weather.gov/zones/fire/TXZ192",
+        "timeZone": "America/Chicago",
+        "radarStation": "KGRK",
+        "astronomicalData": {
+            "sunrise": "2026-12-19T07:22:12-06:00",
+            "sunset": "2026-12-19T17:33:09-06:00",
+            "transit": "2026-12-19T12:27:41-06:00",
+            "civilTwilightBegin": "2026-12-19T06:55:48-06:00",
+            "civilTwilightEnd": "2026-12-19T17:59:34-06:00",
+            "nauticalTwilightBegin": "2026-12-19T06:25:47-06:00",
+            "nauticalTwilightEnd": "2026-12-19T18:29:35-06:00",
+            "astronomicalTwilightBegin": "2026-12-19T05:56:24-06:00",
+            "astronomicalTwilightEnd": "2026-12-19T18:58:58-06:00"
+        },
+        "nwr": {
+            "transmitter": "WXK27",
+            "sameCode": "048453",
+            "areaBroadcast": "https://api.weather.gov/radio/WXK27/broadcast",
+            "pointBroadcast": "https://api.weather.gov/points/30.4394,-97.62/radio"
+        }
+    }
+}

@@ -1,0 +1,684 @@
+{
+ "_doc": "Source registry. kind=places|events (default events). type picks the adapter in kiddoscout_pipeline/sources/. fixture(s) name sample files in tests/fixtures for --fixtures builds. kid: per-source kid-relevance rules (mode=all, include/exclude regexes, include/excludeCategories). free: default price when no cost is given. venue: default venue (placeId from places.json). See SOURCES.md for the test log of every candidate.",
+ "sources": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "kind": "places",
+   "type": "osm_overpass",
+   "enabled": true,
+   "bbox": [
+    29.8,
+    -98.2,
+    30.86,
+    -97.25
+   ],
+   "refreshDays": 3,
+   "fixture": "osm-overpass.json"
+  },
+  {
+   "id": "apl-rss",
+   "name": "Austin Public Library",
+   "type": "apl_rss",
+   "enabled": true,
+   "free": true,
+   "setting": "indoor",
+   "urls": [
+    "https://library.austintexas.gov/events-feed.xml",
+    "https://library.austintexas.gov/events-feed.xml?page=0"
+   ],
+   "fixtures": [
+    "apl-rss.xml",
+    "apl-rss-fresh.xml"
+   ],
+   "venue": {
+    "name": "Austin Public Library",
+    "cityId": "austin"
+   },
+   "expectEvents": true
+  },
+  {
+   "id": "apl-events",
+   "name": "Austin Public Library (event listings)",
+   "type": "apl_html",
+   "enabled": true,
+   "free": true,
+   "setting": "indoor",
+   "fixtures": [
+    "apl-events-p0.html",
+    "apl-events-p1.html"
+   ],
+   "venue": {
+    "name": "Austin Public Library",
+    "cityId": "austin"
+   },
+   "expectEvents": true
+  },
+  {
+   "id": "round-rock-library",
+   "name": "Round Rock Public Library",
+   "type": "libcal",
+   "enabled": true,
+   "host": "roundrocktexas.libcal.com",
+   "cid": 19825,
+   "free": true,
+   "setting": "indoor",
+   "excludeAudiences": [
+    "Adults (ages 18+)"
+   ],
+   "kidAudiences": [
+    "Young Children (birth-6 years)",
+    "School Age Children (ages 5-12)",
+    "Teens (ages 13-18)"
+   ],
+   "fixtures": [
+    "libcal-roundrock.json"
+   ],
+   "venue": {
+    "name": "Round Rock Public Library",
+    "placeId": "round-rock-library"
+   },
+   "venueIsDefault": true,
+   "expectEvents": true
+  },
+  {
+   "id": "westbank-library",
+   "name": "Westbank Community Libraries",
+   "type": "libcal",
+   "enabled": true,
+   "host": "westbanklibrary.libcal.com",
+   "cid": 21635,
+   "free": true,
+   "setting": "indoor",
+   "excludeAudiences": [
+    "Adults"
+   ],
+   "kidAudiences": [
+    "Kids",
+    "Teens"
+   ],
+   "campusMap": {
+    "Laura's": "Laura Bush Community Library (Westbank)",
+    "Westbank": "Westbank Library"
+   },
+   "fixtures": [
+    "libcal-westbank.json"
+   ],
+   "venue": {
+    "name": "Westbank Library",
+    "placeId": "westbank-library"
+   }
+  },
+  {
+   "id": "dripping-springs-library",
+   "name": "Dripping Springs Community Library",
+   "type": "libcal",
+   "enabled": true,
+   "host": "dscl.libcal.com",
+   "cid": 22214,
+   "free": true,
+   "setting": "indoor",
+   "excludeAudiences": [
+    "Adults"
+   ],
+   "kidAudiences": [
+    "Early Childhood (0-5)",
+    "Children",
+    "Children (6-11)",
+    "Teens",
+    "High School (14-18)",
+    "Middle School (10-13)"
+   ],
+   "fixtures": [
+    "libcal-dscl.json"
+   ],
+   "venue": {
+    "name": "Dripping Springs Community Library",
+    "placeId": "dripping-springs-library"
+   },
+   "venueIsDefault": true
+  },
+  {
+   "id": "buda-library",
+   "name": "Buda Public Library",
+   "type": "libcal",
+   "enabled": true,
+   "host": "budalibrary.libcal.com",
+   "cid": 17294,
+   "free": true,
+   "setting": "indoor",
+   "excludeAudiences": [
+    "Adults",
+    "Older Adults"
+   ],
+   "kidAudiences": [
+    "Children",
+    "Teens"
+   ],
+   "fixtures": [
+    "libcal-buda.json"
+   ],
+   "venue": {
+    "name": "Buda Public Library",
+    "placeId": "buda-library"
+   },
+   "venueIsDefault": true
+  },
+  {
+   "id": "lake-travis-library",
+   "name": "Lake Travis Community Library",
+   "type": "assabet_rss",
+   "enabled": true,
+   "url": "https://laketravislibrary.assabetinteractive.com/calendar/upcoming-events.rss",
+   "free": true,
+   "setting": "indoor",
+   "excludeAudiences": [
+    "Adult"
+   ],
+   "kidAudiences": [
+    "Children",
+    "Teen",
+    "Teens"
+   ],
+   "fixture": "assabet-laketravis.rss",
+   "venue": {
+    "name": "Lake Travis Community Library",
+    "placeId": "lake-travis-library"
+   }
+  },
+  {
+   "id": "taylor-library",
+   "name": "Taylor Public Library",
+   "type": "ical",
+   "enabled": true,
+   "url": "https://www.taylortx.gov/common/modules/iCalendar/iCalendar.aspx?catID=15&feed=calendar",
+   "eventUrl": "https://www.taylortx.gov/Calendar.aspx?CID=15",
+   "free": true,
+   "setting": "indoor",
+   "fixture": "ical-taylor-library.ics",
+   "venue": {
+    "name": "Taylor Public Library",
+    "placeId": "taylor-library"
+   },
+   "venueIsDefault": true
+  },
+  {
+   "id": "lago-vista-library",
+   "name": "Lago Vista Public Library",
+   "type": "ical",
+   "enabled": true,
+   "url": "https://www.lagovistatexas.gov/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar",
+   "eventUrl": "https://www.lagovistatexas.gov/Calendar.aspx?CID=25",
+   "free": true,
+   "setting": "indoor",
+   "fixture": "ical-lagovista-library.ics",
+   "venue": {
+    "name": "Lago Vista Public Library",
+    "placeId": "lago-vista-library"
+   },
+   "venueIsDefault": true
+  },
+  {
+   "id": "round-rock-city",
+   "name": "City of Round Rock",
+   "type": "tribe_json",
+   "enabled": true,
+   "url": "https://www.roundrocktexas.gov/wp-json/tribe/events/v1/events",
+   "addParams": false,
+   "free": true,
+   "kid": {
+    "includeCategories": [
+     "Kids",
+     "Parks and Recreation Family",
+     "Parks and Recreation Kids",
+     "Parks and Recreation Holiday",
+     "Parks and Recreation Disability Inclusive",
+     "Teens"
+    ],
+    "include": [
+     "egg hunt",
+     "movie",
+     "festival",
+     "parade",
+     "lights",
+     "dance",
+     "carnival"
+    ]
+   },
+   "fixtures": [
+    "tribe-roundrock.json"
+   ],
+   "venue": {
+    "name": "Round Rock",
+    "cityId": "round-rock"
+   }
+  },
+  {
+   "id": "wildflower-center",
+   "name": "Lady Bird Johnson Wildflower Center",
+   "type": "tribe_json",
+   "enabled": true,
+   "url": "https://www.wildflower.org/wp-json/tribe/events/v1/events",
+   "kid": {
+    "include": [
+     "nature play",
+     "little",
+     "explorer",
+     "camp",
+     "story",
+     "family",
+     "garden.*kids",
+     "bloom",
+     "luminations",
+     "lights"
+    ]
+   },
+   "fixtures": [
+    "tribe-wildflower.json"
+   ],
+   "venue": {
+    "name": "Lady Bird Johnson Wildflower Center",
+    "placeId": "wildflower-center"
+   },
+   "venueIsDefault": true
+  },
+  {
+   "id": "contemporary-austin",
+   "name": "The Contemporary Austin",
+   "type": "tribe_json",
+   "enabled": true,
+   "url": "https://thecontemporaryaustin.org/wp-json/tribe/events/v1/events",
+   "kid": {
+    "include": [
+     "family",
+     "kids",
+     "free day",
+     "laguna gloria.*(day|fest)"
+    ]
+   },
+   "fixtures": [
+    "tribe-contemporary.json"
+   ],
+   "venue": {
+    "name": "The Contemporary Austin",
+    "cityId": "austin"
+   }
+  },
+  {
+   "id": "bullock-museum",
+   "name": "Bullock Texas State History Museum",
+   "type": "wp_event_slug",
+   "enabled": true,
+   "url": "https://www.thestoryoftexas.com/wp-json/wp/v2/event",
+   "excludeTitle": "^(virtual|member|educator|high noon)|reception|sale",
+   "kid": {
+    "include": [
+     "little texans",
+     "homeschool",
+     "free first sunday",
+     "family",
+     "sensory",
+     "kids",
+     "teen"
+    ]
+   },
+   "fixture": "wp-bullock.json",
+   "venue": {
+    "name": "Bullock Texas State History Museum",
+    "placeId": "bullock-museum"
+   },
+   "venueIsDefault": true
+  },
+  {
+   "id": "long-center",
+   "name": "Long Center for the Performing Arts",
+   "type": "jsonld_events",
+   "enabled": true,
+   "urls": [
+    "https://thelongcenter.org/upcoming-calendar/"
+   ],
+   "kid": {
+    "include": [
+     "family",
+     "kids",
+     "children",
+     "nutcracker",
+     "puppet",
+     "sing-?along",
+     "disney",
+     "storybook",
+     "young",
+     "magic",
+     "circus",
+     "sesame",
+     "bluey",
+     "paw patrol"
+    ]
+   },
+   "fixtures": [
+    "jsonld-longcenter.html"
+   ],
+   "venue": {
+    "name": "Long Center for the Performing Arts",
+    "cityId": "austin"
+   }
+  },
+  {
+   "id": "austin-parks-foundation",
+   "name": "Austin Parks Foundation",
+   "type": "jsonld_events",
+   "enabled": true,
+   "urls": [
+    "https://austinparks.org/events/"
+   ],
+   "kid": {
+    "include": [
+     "family",
+     "kids",
+     "movies in the park",
+     "it's my park",
+     "concert",
+     "festival"
+    ]
+   },
+   "fixtures": [
+    "jsonld-apf.html"
+   ],
+   "venue": {
+    "name": "Austin",
+    "cityId": "austin"
+   }
+  },
+  {
+   "id": "san-marcos-city",
+   "name": "City of San Marcos",
+   "type": "ical",
+   "enabled": true,
+   "urls": [
+    "https://www.sanmarcostx.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "https://www.sanmarcostx.gov/common/modules/iCalendar/iCalendar.aspx?catID=37&feed=calendar"
+   ],
+   "eventUrl": "https://www.sanmarcostx.gov/Calendar.aspx",
+   "kid": {
+    "include": [
+     "festival",
+     "parade",
+     "lights",
+     "movie",
+     "egg hunt",
+     "trick",
+     "santa",
+     "holiday",
+     "splash",
+     "fair",
+     "fiesta",
+     "family"
+    ]
+   },
+   "fixtures": [
+    "ical-sanmarcos-main.ics",
+    "ical-sanmarcos-parks.ics"
+   ],
+   "venue": {
+    "name": "San Marcos",
+    "cityId": "san-marcos"
+   }
+  },
+  {
+   "id": "lakeway-city",
+   "name": "City of Lakeway",
+   "type": "ical",
+   "enabled": true,
+   "url": "https://www.lakeway-tx.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+   "eventUrl": "https://www.lakeway-tx.gov/Calendar.aspx",
+   "kid": {
+    "include": [
+     "festival",
+     "parade",
+     "trail of lights",
+     "movie",
+     "egg hunt",
+     "santa",
+     "holiday",
+     "family",
+     "fishing"
+    ]
+   },
+   "fixture": "ical-lakeway.ics",
+   "venue": {
+    "name": "Lakeway",
+    "cityId": "lakeway"
+   }
+  },
+  {
+   "id": "taylor-city",
+   "name": "City of Taylor",
+   "type": "ical",
+   "enabled": true,
+   "url": "https://www.taylortx.gov/common/modules/iCalendar/iCalendar.aspx?catID=16&feed=calendar",
+   "eventUrl": "https://www.taylortx.gov/Calendar.aspx?CID=16",
+   "kid": {
+    "include": [
+     "festival",
+     "parade",
+     "lights",
+     "movie",
+     "egg hunt",
+     "santa",
+     "holiday",
+     "family",
+     "rodeo"
+    ]
+   },
+   "fixture": "ical-taylor-city.ics",
+   "venue": {
+    "name": "Taylor",
+    "cityId": "taylor"
+   }
+  },
+  {
+   "id": "georgetown-city",
+   "name": "City of Georgetown (library & parks calendar)",
+   "type": "revize_calendar",
+   "enabled": true,
+   "url": "https://www.georgetowntexas.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=georgetowntx&relative_revize_url=//cms3.revize.com&protocol=https:",
+   "calendars": [
+    "Library",
+    "Library: Kids",
+    "Library: Teen",
+    "Library: Arts",
+    "Parks: Programs & Events",
+    "City Event",
+    "Recreation Events",
+    "Parks Events"
+   ],
+   "eventUrl": "https://www.georgetowntexas.gov/calendar.php",
+   "fixture": "revize-georgetown.json",
+   "kid": {
+    "includeCategories": [
+     "Library: Kids",
+     "Library: Teen"
+    ]
+   },
+   "venue": {
+    "name": "Georgetown",
+    "cityId": "georgetown"
+   }
+  },
+  {
+   "id": "bee-cave-city",
+   "name": "City of Bee Cave (library calendar)",
+   "type": "revize_calendar",
+   "enabled": true,
+   "url": "https://www.beecavetexas.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=beecavetx&relative_revize_url=//cms5.revize.com&protocol=https:",
+   "calendars": [
+    "Library Events",
+    "Library-Events",
+    "City Events"
+   ],
+   "eventUrl": "https://www.beecavetexas.gov/residents/library/index.php",
+   "fixture": "revize-beecave.json",
+   "free": true,
+   "kid": {
+    "include": [
+     "lego",
+     "bee creative",
+     "beetweens",
+     "tween",
+     "teen",
+     "storytime",
+     "story time",
+     "family"
+    ]
+   },
+   "venue": {
+    "name": "Bee Cave Public Library",
+    "placeId": "bee-cave-library"
+   }
+  },
+  {
+   "id": "elgin-library",
+   "name": "Elgin Public Library",
+   "type": "ical",
+   "enabled": true,
+   "url": "https://www.elgintexas.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+   "eventUrl": "https://www.elgintexas.gov/Calendar.aspx?CID=26",
+   "free": true,
+   "setting": "indoor",
+   "fixture": "ical-elgin-library.ics",
+   "kid": {
+    "include": [
+     "bebe",
+     "baby",
+     "bookworm",
+     "little learners",
+     "sensory storytime",
+     "lego",
+     "kids",
+     "teen",
+     "tween",
+     "family",
+     "story"
+    ]
+   },
+   "venue": {
+    "name": "Elgin Public Library",
+    "cityId": "elgin"
+   }
+  },
+  {
+   "id": "elgin-parks",
+   "name": "City of Elgin Parks & Recreation",
+   "type": "ical",
+   "enabled": true,
+   "url": "https://www.elgintexas.gov/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+   "eventUrl": "https://www.elgintexas.gov/Calendar.aspx?CID=27",
+   "fixture": "ical-elgin-parks.ics",
+   "kid": {
+    "include": [
+     "kids",
+     "youth",
+     "family",
+     "egg hunt",
+     "movie",
+     "festival",
+     "parade",
+     "santa",
+     "holiday",
+     "camp"
+    ]
+   },
+   "venue": {
+    "name": "Elgin",
+    "cityId": "elgin"
+   }
+  },
+  {
+   "id": "hutto-connect",
+   "name": "City of Hutto (Hutto Connect calendar)",
+   "type": "withapps_connect",
+   "enabled": true,
+   "base": "https://connect.huttotx.gov",
+   "cid": 24,
+   "organizers": [
+    "Hutto Public Library",
+    "Hutto Parks & Recreation",
+    "Kristin Phillips",
+    "City of Hutto"
+   ],
+   "fixtures": [
+    "withapps-hutto-p1.json",
+    "withapps-hutto-p2.json",
+    "withapps-hutto-p3.json"
+   ],
+   "detailFixtures": {
+    "260233792": "withapps-hutto-260233792.html",
+    "260230166": "withapps-hutto-260230166.html",
+    "260233793": "withapps-hutto-260233793.html",
+    "260237269": "withapps-hutto-260237269.html",
+    "260230164": "withapps-hutto-260230164.html"
+   },
+   "venue": {
+    "name": "Hutto",
+    "cityId": "hutto"
+   },
+   "organizerVenues": {
+    "Hutto Public Library": "Hutto Public Library",
+    "Kristin Phillips": "Hutto Public Library"
+   }
+  },
+  {
+   "id": "wimberley-library",
+   "name": "Wimberley Village Library",
+   "type": "assabet_rss",
+   "enabled": true,
+   "url": "https://wimberleylibrary.assabetinteractive.com/calendar/upcoming-events.rss",
+   "free": true,
+   "setting": "indoor",
+   "excludeAudiences": [
+    "Adults",
+    "Adult",
+    "Adult Crafts"
+   ],
+   "kidAudiences": [
+    "Youth",
+    "Teens",
+    "Teen"
+   ],
+   "fixture": "assabet-wimberley.rss",
+   "venue": {
+    "name": "Wimberley Village Library",
+    "cityId": "wimberley"
+   }
+  },
+  {
+   "id": "recurring",
+   "name": "Verified recurring programs",
+   "type": "recurring",
+   "enabled": true
+  },
+  {
+   "id": "picks",
+   "name": "KiddoScout Picks",
+   "type": "recurring",
+   "file": "picks.json",
+   "enabled": true,
+   "_doc": "Hand-verified third-party family events (concerts, markets, holiday lights, theatre…) found by search and confirmed on the organiser/venue page. Expired entries drop out automatically; refresh by searching again."
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit (LLM extraction)",
+   "type": "reddit_llm",
+   "enabled": false,
+   "subreddits": [
+    "Austin",
+    "RoundRock",
+    "Pflugerville",
+    "CedarPark",
+    "georgetowntx",
+    "SanMarcos"
+   ],
+   "_why_disabled": "reddit.com robots.txt disallows generic crawlers (2026-12-21); needs ANTHROPIC_API_KEY too."
+  }
+ ]
+}

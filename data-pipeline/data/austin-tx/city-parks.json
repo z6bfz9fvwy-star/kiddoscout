@@ -1,0 +1,1542 @@
+{
+ "_doc": "Official city park directories (see sourceUrl). Regenerate with tools/fetch_city_parks.py.",
+ "fetchedAt": "2026-12-21",
+ "parks": [
+  {
+   "name": "Barley Field Park",
+   "line1": "2813 Barley Field Pass",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.460178,
+    "lon": -97.58072
+   }
+  },
+  {
+   "name": "Black Locust Park",
+   "line1": "608 Black Locust Drive West",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Pavillion",
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.461652,
+    "lon": -97.637133
+   }
+  },
+  {
+   "name": "Bohls Park",
+   "line1": "200 Immanuel Rd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground",
+    "Restrooms",
+    "Sports Field"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.434819,
+    "lon": -97.612983
+   }
+  },
+  {
+   "name": "Central Park at Falcon Pointe",
+   "line1": "18720 Falcon Pointe Blvd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Disc Golf",
+    "Pavillion",
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.459466,
+    "lon": -97.586038
+   }
+  },
+  {
+   "name": "Creekside Park",
+   "line1": "418 Settlers Valley Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.436478,
+    "lon": -97.629028
+   }
+  },
+  {
+   "name": "Geneva's Park",
+   "line1": "1622 Royal Ascot Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground",
+    "Basketball"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.495549,
+    "lon": -97.576717
+   }
+  },
+  {
+   "name": "Gilleland Creek Park",
+   "line1": "700 N Railroad Ave",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground",
+    "Pavillion",
+    "Pool",
+    "Restrooms",
+    "Facility Rentals"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.44523,
+    "lon": -97.62021
+   }
+  },
+  {
+   "name": "Hanging Rock at Falcon Pointe",
+   "line1": "2004 Hayfield Square",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground",
+    "Pavillion"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.471341,
+    "lon": -97.584059
+   }
+  },
+  {
+   "name": "Heritage Park",
+   "line1": "901 Old Austin Hutto Rd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Basketball",
+    "Bocce Court",
+    "Pavilion",
+    "Playground",
+    "Pool",
+    "Facility Rentals",
+    "Sand Volleyball Court"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.443233,
+    "lon": -97.606321
+   }
+  },
+  {
+   "name": "Highland Park Linear Park",
+   "line1": "1105 Craters of the Moon Blvd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.46753,
+    "lon": -97.609747
+   }
+  },
+  {
+   "name": "Kelly Lane Park",
+   "line1": "512-990-6350 17916 Falcon Pointe Blvd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.460653,
+    "lon": -97.574135
+   }
+  },
+  {
+   "name": "Lake Pflugerville Park",
+   "line1": "18216 Weiss Ln",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Pavilion",
+    "Playground",
+    "Restrooms",
+    "Facility Rentals"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.444114,
+    "lon": -97.572565
+   }
+  },
+  {
+   "name": "Mallard Pond Park at Falcon Pointe",
+   "line1": "19500 Mallard Pond Trail",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.474923,
+    "lon": -97.581277
+   }
+  },
+  {
+   "name": "Moose Park",
+   "line1": "1218 Settlers Valley Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground",
+    "Basketball Court"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.440979,
+    "lon": -97.634546
+   }
+  },
+  {
+   "name": "Mountain Creek Park",
+   "line1": "10th St",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.440871,
+    "lon": -97.62909
+   }
+  },
+  {
+   "name": "North Park",
+   "line1": "1407 Suzi Ln",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.458066,
+    "lon": -97.654012
+   }
+  },
+  {
+   "name": "Old Town Park",
+   "line1": "200 W Hoopes Ave",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Playground",
+    "Benches",
+    "Grill",
+    "Picnic Tables"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.438288,
+    "lon": -97.623477
+   }
+  },
+  {
+   "name": "Pfennig Park",
+   "line1": "1301 W Pfennig Ln",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Two Pavillions",
+    "Practice Field",
+    "Restrooms"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.452048,
+    "lon": -97.628204
+   }
+  },
+  {
+   "name": "Pfluger Park",
+   "line1": "515 City Park Rd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Basketball Court",
+    "Pavillion",
+    "Playground",
+    "Facility Rentals",
+    "Practice Field",
+    "Restrooms",
+    "Sand Volleyball Court"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.447571,
+    "lon": -97.622626
+   }
+  },
+  {
+   "name": "Pflugerville Heights Park",
+   "line1": "18301 Stevie Ray Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Pavillion",
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.481204,
+    "lon": -97.63727
+   }
+  },
+  {
+   "name": "Royal Pointe Park",
+   "line1": "18712 Candace Loop",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Basketball Court",
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.478498,
+    "lon": -97.623504
+   }
+  },
+  {
+   "name": "Secluded Willow Park at Falcon Pointe",
+   "line1": "1701 Secluded Willow Cove",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Pavilion",
+    "Playground",
+    "Grill",
+    "Benches",
+    "Picnic Tables"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.472286,
+    "lon": -97.59074
+   }
+  },
+  {
+   "name": "Skate Spot",
+   "line1": "200 Immanuel Rd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.431995,
+    "lon": -97.61236
+   }
+  },
+  {
+   "name": "Stone Hill Park",
+   "line1": "1124 Town Center Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Dog Park",
+    "Pavilion",
+    "Playground",
+    "Practice Field",
+    "Restrooms",
+    "Splash Pad"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.472459,
+    "lon": -97.606604
+   }
+  },
+  {
+   "name": "Verona Park",
+   "line1": "19130 Elk Horn Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Pavilion",
+    "Playground"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.447973,
+    "lon": -97.546884
+   }
+  },
+  {
+   "name": "Vine Creek Park",
+   "line1": "19600 Landmark Dr",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Basketball Court",
+    "Playground",
+    "Sand Volleyball Court"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.450809,
+    "lon": -97.535972
+   }
+  },
+  {
+   "name": "Wells Point Park Soccer Complex",
+   "line1": "800 S Heatherwilde Blvd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Pavilion",
+    "Restrooms",
+    "Sports Field"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.44648,
+    "lon": -97.638979
+   }
+  },
+  {
+   "name": "Wilbarger Creek Park",
+   "line1": "1211 Kingston Lacy Blvd",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Dog Park",
+    "Playground",
+    "Restrooms",
+    "Practice Field"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.469069,
+    "lon": -97.615191
+   }
+  },
+  {
+   "name": "Windermere Park & Pool",
+   "line1": "16800 Gower St",
+   "zip": "78660",
+   "city": "Pflugerville",
+   "features": [
+    "Basketball",
+    "Playground",
+    "Pool",
+    "Facility Rental",
+    "Restrooms",
+    "Practice Field",
+    "Tennis Court",
+    "Pavilion"
+   ],
+   "sourceUrl": "https://www.pflugervilletx.gov/city-parks",
+   "hoursNote": "Dawn to 10 p.m. unless posted (City of Pflugerville park hours).",
+   "geo": {
+    "lat": 30.45792,
+    "lon": -97.641359
+   }
+  },
+  {
+   "name": "Splash Pad",
+   "line1": "151 Holly St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Dog Park/Loop Trail",
+    "Bark Park",
+    "Dog Park",
+    "Agility course for dogs",
+    "Water fountains with dog bowl",
+    "Mutt Mitt stations",
+    "Loop Trail"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.643824,
+    "lon": -97.668041
+   }
+  },
+  {
+   "name": "Bedford Park",
+   "line1": "812 Bedford Court",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Loop Trail",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.68713,
+    "lon": -97.710507
+   }
+  },
+  {
+   "name": "Berry Creek Highlands Park",
+   "line1": "1601 BCH Way",
+   "zip": "78633",
+   "city": "Georgetown",
+   "features": [
+    "Loop Trail",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.72852,
+    "lon": -97.683102
+   }
+  },
+  {
+   "name": "Berry Creek Park",
+   "line1": "1100 Shinnecock Hills Drive",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Picnic",
+    "Playscape",
+    "Restrooms"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.695204,
+    "lon": -97.688092
+   }
+  },
+  {
+   "name": "Blue Hole Park",
+   "line1": "100 Blue Hole Park",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Fishing",
+    "Picnic",
+    "Restrooms",
+    "Trail Access",
+    "Other: Natural Water Swimming"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.642569,
+    "lon": -97.681318
+   }
+  },
+  {
+   "name": "Booty’s Road Park",
+   "line1": "1631 Bootys Crossing Rd",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Pavilion -",
+    "Reserve This Pavilion",
+    "Picnic",
+    "Restrooms",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.662822,
+    "lon": -97.712815
+   }
+  },
+  {
+   "name": "Carlson Place Park",
+   "line1": "605 Wey Hill Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Pavilion",
+    "Picnic"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.627354,
+    "lon": -97.641569
+   }
+  },
+  {
+   "name": "Chandler Park",
+   "line1": "108 Spring Valley Road",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Fishing",
+    "Picnic",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.654419,
+    "lon": -97.6997
+   }
+  },
+  {
+   "name": "Chautauqua Park",
+   "line1": "602 Rucker St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Backstop",
+    "Basketball",
+    "Pavilion",
+    "Playscape",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.637496,
+    "lon": -97.684868
+   }
+  },
+  {
+   "name": "Creative Playscape",
+   "line1": "1003 N. Austin Ave.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Pavilion",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.652295,
+    "lon": -97.672896
+   }
+  },
+  {
+   "name": "Creekside Park",
+   "line1": "705 Village Commons Blvd.",
+   "zip": "78633",
+   "city": "Georgetown",
+   "features": [
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.702141,
+    "lon": -97.711365
+   }
+  },
+  {
+   "name": "Crystal Knoll Park",
+   "line1": "555 Stadium Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Loop Trail",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.670073,
+    "lon": -97.657814
+   }
+  },
+  {
+   "name": "Donegal Park",
+   "line1": "700 Donegal Lane",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Coming in 2026!",
+    "Loop Trail",
+    "Picnic"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.59449,
+    "lon": -97.649538
+   }
+  },
+  {
+   "name": "Splash Pad",
+   "line1": "816 S. Main St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Downtown Splash Pad",
+    "Splash Pad"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.635945,
+    "lon": -97.677234
+   }
+  },
+  {
+   "name": "Edwards Park",
+   "line1": "704 Ash St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Picnic",
+    "Playscape",
+    "Volleyball Net"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.637387,
+    "lon": -97.673265
+   }
+  },
+  {
+   "name": "Emerald Springs Park",
+   "line1": "3604 Old Mill Road",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Backstop",
+    "Pavilion",
+    "Picnic",
+    "Playscape",
+    "Soccer"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.673839,
+    "lon": -97.693062
+   }
+  },
+  {
+   "name": "Founder’s Park",
+   "line1": "814 S. Church St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Picnic",
+    "Restrooms"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.635948,
+    "lon": -97.676261
+   }
+  },
+  {
+   "name": "Garey Park",
+   "line1": "6450 RM 2243",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Disc Golf",
+    "Dog Park",
+    "Fishing",
+    "Loop Trail",
+    "Pavilion -",
+    "Garey Park Pavilion Rentals",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Skate Park",
+    "Splash Pad",
+    "Trail Access",
+    "Other: Equestrian Center/Trails"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.60601,
+    "lon": -97.797662
+   }
+  },
+  {
+   "name": "Geneva Park",
+   "line1": "1021 Quail Valley Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.623726,
+    "lon": -97.666496
+   }
+  },
+  {
+   "name": "Playscape",
+   "line1": "107 Golden Bear Drive",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Golden Bear Park",
+    "Exercise Equipment",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.713232,
+    "lon": -97.664404
+   }
+  },
+  {
+   "name": "Restrooms",
+   "line1": "2100 Hutto Rd.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Heritage Community Garden",
+    "Restrooms",
+    "Other: Community Garden"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.627878,
+    "lon": -97.660179
+   }
+  },
+  {
+   "name": "Highland Village Park",
+   "line1": "1201 Stonehill Drive",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Loop Trail",
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.734002,
+    "lon": -97.777898
+   }
+  },
+  {
+   "name": "Kelley Park",
+   "line1": "805 W. 17th St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.629267,
+    "lon": -97.683433
+   }
+  },
+  {
+   "name": "La Conterra North Park",
+   "line1": "377 Tordesillas Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Exercise Equipment",
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.60454,
+    "lon": -97.657672
+   }
+  },
+  {
+   "name": "Lakeside Park",
+   "line1": "1520 Lakeside Ranch Road",
+   "zip": "78633",
+   "city": "Georgetown",
+   "features": [
+    "Loop Trail",
+    "Pavilion",
+    "Picnic",
+    "Playscape",
+    "Splash Pad (HOA owned/maintained)"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.687993,
+    "lon": -97.731466
+   }
+  },
+  {
+   "name": "Picnic",
+   "line1": "115 Madison Oaks Ave.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Madison Oaks Park",
+    "Coming in 2026!",
+    "Loop trail",
+    "Picnic"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.616564,
+    "lon": -97.681398
+   }
+  },
+  {
+   "name": "Madrone Park",
+   "line1": "923 Madrone Drive",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.691877,
+    "lon": -97.704583
+   }
+  },
+  {
+   "name": "McMaster Athletic Complex",
+   "line1": "101 W.L. Walden Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Pickleball",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Soccer",
+    "Softball",
+    "Tennis",
+    "Trail Access",
+    "Sand Volleyball"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.647719,
+    "lon": -97.667097
+   }
+  },
+  {
+   "name": "Old Town Park",
+   "line1": "1262 S. Austin Ave.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Backstop",
+    "Picnic",
+    "Playscape",
+    "Sand Volleyball"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.630485,
+    "lon": -97.679124
+   }
+  },
+  {
+   "name": "Playscape",
+   "line1": "1869 Painted Flower Place",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Painted Flower Park",
+    "Coming in 2026!",
+    "Playscape",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.706688,
+    "lon": -97.701704
+   }
+  },
+  {
+   "name": "Pinnacle Park",
+   "line1": "309 Green Slope Lane",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Disc Golf",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.607922,
+    "lon": -97.653078
+   }
+  },
+  {
+   "name": "Rabbit Hill Park",
+   "line1": "1109 Blue Ridge Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Exercise Equipment",
+    "Loop Trail",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Splash Pad"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.591657,
+    "lon": -97.675052
+   }
+  },
+  {
+   "name": "Playscape",
+   "line1": "302 Raintree Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Raintree Park",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.625605,
+    "lon": -97.65448
+   }
+  },
+  {
+   "name": "River Ridge Park",
+   "line1": "414 South Ridge Circle",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.613326,
+    "lon": -97.705636
+   }
+  },
+  {
+   "name": "Rivery Park",
+   "line1": "1125 Woodlawn Ave.",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Disc Golf",
+    "Fishing",
+    "Loop Trail",
+    "Pavilion -",
+    "Reserve This Pavilion",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.649741,
+    "lon": -97.684875
+   }
+  },
+  {
+   "name": "Rowan Park",
+   "line1": "1301 Rowan Dr",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Loop Trail",
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.691174,
+    "lon": -97.707941
+   }
+  },
+  {
+   "name": "San Gabriel Park",
+   "line1": "445 E. Morrow St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Disc Golf",
+    "Event Lawn",
+    "Exercise Equipment",
+    "Fishing",
+    "Loop Trail",
+    "Pavilion -",
+    "Reserve A Pavilion",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Skate Park",
+    "Soccer",
+    "Splash Pad",
+    "Trail Access",
+    "Sand Volleyball"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.649802,
+    "lon": -97.669753
+   }
+  },
+  {
+   "name": "San Jose Park and Splash Pad",
+   "line1": "1707 San Jose St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Loop Trail",
+    "Pavilion -",
+    "Reserve This Pavilion",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Splash Pad"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.62985,
+    "lon": -97.668704
+   }
+  },
+  {
+   "name": "Stillwater Park",
+   "line1": "1703 Coldwater Ave.",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Basketball",
+    "Loop Trail",
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.655861,
+    "lon": -97.649532
+   }
+  },
+  {
+   "name": "Playscape",
+   "line1": "1201 Ashberry Trail",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Summercrest Park",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.636415,
+    "lon": -97.651357
+   }
+  },
+  {
+   "name": "Summers Green Park",
+   "line1": "113 Summers Green",
+   "zip": "78633",
+   "city": "Georgetown",
+   "features": [
+    "Benches",
+    "Open Play Field"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.692624,
+    "lon": -97.711643
+   }
+  },
+  {
+   "name": "University Park",
+   "line1": "2510 University Park Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.630163,
+    "lon": -97.651095
+   }
+  },
+  {
+   "name": "VFW Park",
+   "line1": "401 E. 2nd St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Baseball/Softball",
+    "Picnic",
+    "Playscape",
+    "Restrooms",
+    "Trail Access"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.643402,
+    "lon": -97.673378
+   }
+  },
+  {
+   "name": "Village Pool and Park",
+   "line1": "370 Village Commons Blvd.",
+   "zip": "78633",
+   "city": "Georgetown",
+   "features": [
+    "Picnic",
+    "Playscape",
+    "Swimming Pool"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.69635,
+    "lon": -97.712943
+   }
+  },
+  {
+   "name": "Pavilion",
+   "line1": "1110 Vista View Drive",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Vista Vera Park",
+    "Coming in 2026!",
+    "Fishing",
+    "Loop Trail",
+    "Picnic"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.582337,
+    "lon": -97.675932
+   }
+  },
+  {
+   "name": "Basketball",
+   "line1": "3201 Williams Drive",
+   "zip": "78628",
+   "city": "Georgetown",
+   "features": [
+    "Williams Drive Pool and Park",
+    "Basketball",
+    "Swimming Pool"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.665447,
+    "lon": -97.69333
+   }
+  },
+  {
+   "name": "Playscape",
+   "line1": "1302 E. 3rd St.",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Windridge Village Park",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.642611,
+    "lon": -97.666784
+   }
+  },
+  {
+   "name": "Woodfield Park",
+   "line1": "601 Grand View Road",
+   "zip": "78626",
+   "city": "Georgetown",
+   "features": [
+    "Coming in 2026!",
+    "Loop Trail",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.69706,
+    "lon": -97.705142
+   }
+  },
+  {
+   "name": "Woodlake Park",
+   "line1": "249 Wildwood Dr.",
+   "zip": "78633",
+   "city": "Georgetown",
+   "features": [
+    "Loop Trail",
+    "Pavilion",
+    "Picnic",
+    "Playscape"
+   ],
+   "sourceUrl": "https://www.georgetowntexas.gov/parks/parks_and_trails/park_directory.php",
+   "weekly": [
+    "05:00",
+    "22:00"
+   ],
+   "geo": {
+    "lat": 30.683158,
+    "lon": -97.724938
+   }
+  }
+ ]
+}
