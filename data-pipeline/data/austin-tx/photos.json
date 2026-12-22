@@ -1,0 +1,472 @@
+{
+ "photos": {
+  "austin-aquarium": {
+   "author": "Larry D. Moore",
+   "file": "austin-aquarium.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_Aquarium_Exterior_2021.jpg"
+  },
+  "austin-nature-science-center": {
+   "author": "Larry D. Moore",
+   "file": "austin-nature-science-center.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_nature_center_entrance.jpg"
+  },
+  "austin-zoo": {
+   "author": "Scott218",
+   "file": "austin-zoo.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_Zoo_Lion.jpg"
+  },
+  "barton-springs-pool": {
+   "author": "Huzzar",
+   "file": "barton-springs-pool.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:BartonSprings2.jpg"
+  },
+  "blue-hole-park": {
+   "author": "Austex • Talk",
+   "file": "blue-hole-park.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:GeorgetownParksBH.jpg"
+  },
+  "buda-library": {
+   "author": "Larry D. Moore",
+   "file": "buda-library.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Hall_and_Public_Library_Buda_Texas_2026.jpg"
+  },
+  "bull-creek-park": {
+   "author": "Larry D. Moore",
+   "file": "bull-creek-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bull_Creek_District_Park_Austin,_Texas_2022.jpg"
+  },
+  "bullock-museum": {
+   "author": "WhisperToMe",
+   "file": "bullock-museum.jpg",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:BobBullockMuseumAustinTX.JPG"
+  },
+  "butler-park": {
+   "author": "Larry D. Moore",
+   "file": "butler-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butler_Metro_Park_Austin_View.jpg"
+  },
+  "carver-museum": {
+   "author": "2C2K Photography",
+   "file": "carver-museum.jpg",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Washington_Carver_Museum_Austin_aug2019-3.jpg"
+  },
+  "central-library": {
+   "author": "CarmenEsparzaAmoux",
+   "file": "central-library.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_Public_Library,_downtown_branch.jpg"
+  },
+  "deep-eddy-pool": {
+   "author": "Larry D. Moore",
+   "file": "deep-eddy-pool.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_eddy_pool_stairs_and_retaining_walls.jpg"
+  },
+  "dick-nichols-park": {
+   "author": "Larry D. Moore",
+   "file": "dick-nichols-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playground_Nichols_Park_Austin_Texas_2026.jpg"
+  },
+  "elisabet-ney": {
+   "author": "WhisperToMe",
+   "file": "elisabet-ney.jpg",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:ElisabetNeyMuseumAustinTX.JPG"
+  },
+  "emma-long-park": {
+   "author": "Larry D. Moore",
+   "file": "emma-long-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emma_long_park_shoreline_2014.jpg"
+  },
+  "garey-park": {
+   "author": "Larry D. Moore",
+   "file": "garey-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Splash_Pad_and_Playground_Garey_Park_Georgetown_Texas_2019.jpg"
+  },
+  "hamilton-pool": {
+   "author": "Redsully at English Wikipedia",
+   "file": "hamilton-pool.jpg",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamiltonpool.jpg"
+  },
+  "inner-space-cavern": {
+   "author": "Another Believer",
+   "file": "inner-space-cavern.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Georgetown,_Texas_(2018)_-_174.jpg"
+  },
+  "kyle-library": {
+   "author": "GaoKyle",
+   "file": "kyle-library.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyle_Public_Library_exterior,_Texas.jpg"
+  },
+  "lake-travis-library": {
+   "author": "Larry D. Moore",
+   "file": "lake-travis-library.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Travis_Community_Library.jpg"
+  },
+  "mckinney-falls": {
+   "author": "Larry D. Moore",
+   "file": "mckinney-falls.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mckinney_lower_falls.jpg"
+  },
+  "mount-bonnell": {
+   "author": "Eighties~enwiki at English Wikipedia",
+   "file": "mount-bonnell.jpg",
+   "license": "CC BY 2.5",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_bonnell.jpg"
+  },
+  "osm-node-2356768405": {
+   "author": "Larry D. Moore",
+   "file": "osm-node-2356768405.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spicewood_Texas_Community_Library.jpg"
+  },
+  "osm-node-685480214": {
+   "author": "Larry D. Moore",
+   "file": "osm-node-685480214.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:1929_Stutz_Model_M_LeBaron.jpg"
+  },
+  "osm-node-8568299378": {
+   "author": "Larry D. Moore",
+   "file": "osm-node-8568299378.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Williamson_Museum_Georgetown_Texas.jpg"
+  },
+  "osm-relation-20972967": {
+   "author": "Stevensaylor",
+   "file": "osm-relation-20972967.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_grounds_and_plaza_by_Sn%C3%B8hetta_at_the_Blanton_Museum_of_Art_in_Austin--photo_by_Steven_Saylor.jpg"
+  },
+  "osm-way-1022115924": {
+   "author": "Billy Hathorn at en.wikipedia",
+   "file": "osm-way-1022115924.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bastrop_Library,_Bastrop,_TX_IMG_0512.JPG"
+  },
+  "osm-way-1274621238": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-1274621238.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pier_South_Shore_Lake_Bastrop_Texas_2026.jpg"
+  },
+  "osm-way-1274621239": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-1274621239.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_bastrop_north_shore.jpg"
+  },
+  "osm-way-1528618064": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-1528618064.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circuit_Breaker_COTALAND_Austin_Texas_2026.jpg"
+  },
+  "osm-way-162129140": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-162129140.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caldwell_county_jail_2013.jpg"
+  },
+  "osm-way-188456560": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-188456560.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shelter_Roy_Guererro_Park_Austin_Texas_2024.jpg"
+  },
+  "osm-way-206760312": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-206760312.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comal_Pocket_Park_Austin_Texas_2026.jpg"
+  },
+  "osm-way-209087518": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-209087518.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joslin_Neighborhood_Park_Austin_Texas_2026.jpg"
+  },
+  "osm-way-231041830": {
+   "author": "Another Believer",
+   "file": "osm-way-231041830.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Round_Rock,_Texas,_2021_-_38.jpg"
+  },
+  "osm-way-259502003": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-259502003.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohls_House_Pflugerville_Texas_2022.jpg"
+  },
+  "osm-way-267594829": {
+   "author": "StuckInLagToad",
+   "file": "osm-way-267594829.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:SolandONP_08.jpg"
+  },
+  "osm-way-268302428": {
+   "author": "Slamforeman",
+   "file": "osm-way-268302428.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fritz_Hughes_Park_Austin,_Texas_at_sunset_Jan_2024.jpg"
+  },
+  "osm-way-28720643": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-28720643.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockhart_state_park_combination_building.jpg"
+  },
+  "osm-way-33715936": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-33715936.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_Basin_Trail_Bridge_Austin_Texas.jpg"
+  },
+  "osm-way-379165902": {
+   "author": "Nyttend",
+   "file": "osm-way-379165902.jpg",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Susanna_Dickinson-Hannig_home.jpg"
+  },
+  "osm-way-379166081": {
+   "author": "Daderot",
+   "file": "osm-way-379166081.jpg",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:O._Henry_Museum_-_Austin,_Texas_-_DSC09197.jpg"
+  },
+  "osm-way-379199990": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-379199990.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eustasio_Cepeda_Library_Austin_Texas_2026.jpg"
+  },
+  "osm-way-379208448": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-379208448.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:French_legation_2011.jpg"
+  },
+  "osm-way-380916245": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-380916245.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neill_cochran_house_2007.jpg"
+  },
+  "osm-way-381997357": {
+   "author": "Chris.w.braun",
+   "file": "osm-way-381997357.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Texas-Military-Forces-Museum-Sign.jpg"
+  },
+  "osm-way-382491744": {
+   "author": "PiperMcCorkle",
+   "file": "osm-way-382491744.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_Public_Library_Twin_Oaks_Branch.jpg"
+  },
+  "osm-way-384041816": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-384041816.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampton_Branch_Library_Austin_Texas_2026.jpg"
+  },
+  "osm-way-384246738": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-384246738.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pleasant_Hill_Branch_Library_Austin_Texas_2026.jpg"
+  },
+  "osm-way-440848915": {
+   "author": "Slamforeman",
+   "file": "osm-way-440848915.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Towne_Square_Community_Park_Placard_Nov_2023.jpg"
+  },
+  "osm-way-583977849": {
+   "author": "CMBJ",
+   "file": "osm-way-583977849.jpg",
+   "license": "CC BY-SA 2.5",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rio_Vista_Dam_(2005).jpg"
+  },
+  "osm-way-585548000": {
+   "author": "City of Austin",
+   "file": "osm-way-585548000.jpg",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Standing_cypress_2.jpg"
+  },
+  "osm-way-631931900": {
+   "author": "Slamforeman",
+   "file": "osm-way-631931900.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Quinlan_Park_Sign_Nov_2023.jpg"
+  },
+  "osm-way-696047386": {
+   "author": "Nan Palmero from San Antonio, TX, USA",
+   "file": "osm-way-696047386.jpg",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Hole_Regional_Park_(23904593553).jpg"
+  },
+  "osm-way-732967963": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-732967963.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquarena_springs_hotel_2006.jpg"
+  },
+  "osm-way-778099602": {
+   "author": "Slamforeman",
+   "file": "osm-way-778099602.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypress_Creek_Park,_Travis_County,_Texas,_Dec_2023.jpg"
+  },
+  "osm-way-823590726": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-823590726.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Baldy_Wimberley_Texas_2020.jpg"
+  },
+  "osm-way-901417377": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-901417377.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southeast_Branch_Library_Austin_Texas_2026.jpg"
+  },
+  "osm-way-92460015": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-92460015.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_Trees_Waterloo_Park_Austin_Texas_2026.jpg"
+  },
+  "osm-way-929863362": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-929863362.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexic_arte_storefront_2012.jpg"
+  },
+  "osm-way-964335551": {
+   "author": "Brian P. Barnes",
+   "file": "osm-way-964335551.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ks-2013.0507-0411.4x6.jpg"
+  },
+  "osm-way-971380188": {
+   "author": "Matthew Fuller",
+   "file": "osm-way-971380188.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMOA-Laguna_Gloria.jpg"
+  },
+  "osm-way-97336071": {
+   "author": "Larry D. Moore",
+   "file": "osm-way-97336071.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Givens_Park_Amphitheater_Austin_Texas.jpg"
+  },
+  "pease-park": {
+   "author": "Bryanrutherford0",
+   "file": "pease-park.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pease_Park_Gate.jpg"
+  },
+  "pioneer-farms": {
+   "author": "Larry D. Moore",
+   "file": "pioneer-farms.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jourdan_Bachman_Pioneer_Farms_Entrance.jpg"
+  },
+  "rosewood-park": {
+   "author": "Wilcoxdf",
+   "file": "rosewood-park.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosewood_Park_baseball_field_and_Rec_Center.png"
+  },
+  "round-rock-library": {
+   "author": "TerraFrost",
+   "file": "round-rock-library.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Round_Rock_Public_Library_-_new_building.jpg"
+  },
+  "san-gabriel-park": {
+   "author": "Larry D. Moore",
+   "file": "san-gabriel-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_gabriel_park.jpg"
+  },
+  "taylor-library": {
+   "author": "Billy Hathorn",
+   "file": "taylor-library.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taylor,_TX,_Public_Library_IMG_2215.JPG"
+  },
+  "texas-capitol": {
+   "author": "Daniel Mayer",
+   "file": "texas-capitol.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Texas_State_Capitol_building-front_left_front_oblique_view.JPG"
+  },
+  "texas-science-natural-history": {
+   "author": "Larry D. Moore",
+   "file": "texas-science-natural-history.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Texas_memorial_museum_west_elevation.jpg"
+  },
+  "thinkery": {
+   "author": "Larry D. Moore",
+   "file": "thinkery.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_thinkery_austin_2014.jpg"
+  },
+  "typhoon-texas-austin": {
+   "author": "Larry D. Moore",
+   "file": "typhoon-texas-austin.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Typhoon_Texas_Waterpark_Austin_2020_a.jpg"
+  },
+  "umlauf-sculpture-garden": {
+   "author": "Sculptor: Charles Umlauf , Photographer: Larry D. Moore",
+   "file": "umlauf-sculpture-garden.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umlauf_garden1_2006.jpg"
+  },
+  "walnut-creek-park": {
+   "author": "Larry D. Moore",
+   "file": "walnut-creek-park.jpg",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trail_Walnut_Creek_Metro_Park_Austin_Texas_2022.jpg"
+  },
+  "wildflower-center": {
+   "author": "Margaretwmiller",
+   "file": "wildflower-center.jpg",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lady_Bird_Johnson_Wildflower_Center.jpg"
+  },
+  "zilker-botanical-garden": {
+   "author": "Daderot",
+   "file": "zilker-botanical-garden.jpg",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mabel_Davis_Rose_Garden_-_Zilker_Botanical_Garden_-_Austin,_Texas_-_DSC08873.jpg"
+  },
+  "zilker-park": {
+   "author": "Mwyzykowski0821",
+   "file": "zilker-park.jpg",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin-skyline.jpg"
+  }
+ }
+}

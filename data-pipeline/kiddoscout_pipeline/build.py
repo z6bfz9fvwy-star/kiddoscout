@@ -123,6 +123,8 @@ def load_region_data(region_id: str, data_dir: str = DATA_DIR) -> Dict[str, Any]
         "featured": opt("featured.json", {}),
         "glossary": opt("glossary.zh.json", {}),
         "pard": opt("austin-pard.json", None),
+        "photos": {k: v for k, v in opt("photos.json", {}).get("photos", {}).items()
+                   if os.path.exists(os.path.join(STATIC_DIR, "photos", v["file"]))},
         "cityParks": opt("city-parks.json", None),
     }
 
@@ -175,7 +177,7 @@ def merge_curated(curated: List[Dict[str, Any]], osm: List[Dict[str, Any]]) -> T
 
 
 def finalize_places(places: List[Dict[str, Any]], prev_places: Dict[str, Dict[str, Any]], featured_ids: List[str],
-                    today: str) -> List[Dict[str, Any]]:
+                    today: str, photos: Optional[Dict[str, Dict[str, str]]] = None) -> List[Dict[str, Any]]:
     out = []
     for p in places:
         p = json.loads(json.dumps(p))  # deep copy; data files stay untouched
@@ -188,6 +190,15 @@ def finalize_places(places: List[Dict[str, Any]], prev_places: Dict[str, Dict[st
         if p["id"] in featured_ids:
             p["featured"] = True
         p["name"] = {"en": p["name"]["en"]}  # place names are English-only (user request)
+        if not p.get("ages"):
+            typical = nz.typical_place_ages(p["categories"])
+            if typical:
+                p["ages"], p["agesEstimated"] = typical, True
+        p.pop("photo", None)
+        if p["id"] in (photos or {}):
+            ph = photos[p["id"]]
+            p["photo"] = {"path": "photos/" + ph["file"], "author": ph["author"], "license": ph["license"],
+                          "sourceUrl": ph["sourceUrl"]}
         p.setdefault("tips", [])
         p.setdefault("tags", [])
         p.setdefault("amenities", {})
@@ -272,6 +283,8 @@ class VenueMatcher:
         if raw.get("placeId") and raw["placeId"] in self.place_by_id:
             return self.from_place(self.place_by_id[raw["placeId"]], raw.get("venueName", ""))
         name, addr = nz.split_venue(raw.get("venueName") or "", raw.get("venueAddress") or "")
+        if self.city_for_name(name):
+            name = ""  # "Hutto" is where it is, not the venue's name
         if addr:
             raw["venueAddress"] = addr
         city = (self.city_for_name(raw.get("city", "")) or self.city_in_text(addr)
@@ -336,7 +349,7 @@ def event_id(source_id: str, guid: str) -> str:
 
 
 CANCELLED = re.compile(r"^\W*(cancell?ed|postponed|closed)\b|\b(library|libraries|branch|center|museum) (is |are |will be )?closed\b|"
-                       r"\bno events\b|\bclosure\b|\bclosed (for|on)\b", re.I)
+                       r"\b(offices?|facilit(y|ies)) (is |are |will be )?closed\b|\bno events\b|\bclosure\b|\bclosed (for|on)\b", re.I)
 STRONG_ADULT = re.compile(r"adults? only|\b(18|21)\s*\+|for adults\b", re.I)
 
 
@@ -344,9 +357,9 @@ def to_event(raw: RawEvent, cfg: Dict[str, Any], matcher: VenueMatcher, glossary
              featured_rx: List[re.Pattern]) -> Optional[Event]:
     title = nz.clean_title(raw.get("title", ""))
     url = (raw.get("url") or "").strip()
-    if not title or not url.startswith("http") or CANCELLED.match(title):
+    if not title or not url.startswith("http") or CANCELLED.search(title):
         return None
-    text = raw.get("html", "") or ""
+    text = nz.drop_past_years(nz.tidy_text(raw.get("html", "") or ""), raw["start"].year)
     cats = raw.get("categories", []) or []
     age_text = raw.get("ageText", "") or ""
     if nz.is_non_outing(title):
@@ -364,7 +377,7 @@ def to_event(raw: RawEvent, cfg: Dict[str, Any], matcher: VenueMatcher, glossary
     if explicit:
         ages = {"minMonths": explicit[0], "maxMonths": explicit[1]}
     elif re.search(r"\bfamil(y|ies)\b|\ball ages\b", title, re.I):
-        ages = None  # family programs are for everyone, whatever audience tag the calendar uses
+        ages = dict(nz.ALL_AGES)  # family programs are for everyone, whatever audience tag the calendar uses
     elif ages is not None:
         # A specific title keyword ("Toddlertime", "Baby Storytime") narrows a broad audience tag.
         kw = nz.parse_ages(title)
@@ -374,17 +387,24 @@ def to_event(raw: RawEvent, cfg: Dict[str, Any], matcher: VenueMatcher, glossary
     else:
         parsed = nz.parse_ages(title + " " + age_text, keywords=False) or \
             nz.parse_ages(title + " " + age_text + " " + text[:300])
-        ages = {"minMonths": parsed[0], "maxMonths": parsed[1]} if parsed else None
+        if parsed:
+            ages = {"minMonths": parsed[0], "maxMonths": parsed[1]}
+        elif nz.mentions_all_ages(age_text + " " + text):
+            ages = dict(nz.ALL_AGES)
     price = raw.get("price")
     if price is None:
         default_free = cfg.get("free")
-        price = nz.parse_price(raw.get("cost", ""), text, default_free=default_free)
+        price = nz.parse_price(raw.get("cost", ""), title + ". " + text, default_free=default_free)
     if raw.get("isFree") is True:
         price = {"isFree": True}
     default_setting = raw.get("setting") or cfg.get("setting") or (place["setting"] if place and place["setting"] != "mixed" else None)
     setting = raw.get("setting") or nz.infer_setting(" ".join([title, text[:400]]), default_setting)
     registration = raw.get("registration") or nz.infer_registration(text)
     categories = raw.get("eventCategories") or nz.classify(title, text, cats)
+    estimated = None
+    if not ages or (ages.get("minMonths") is None and ages.get("maxMonths") is None):
+        ages = nz.typical_event_ages(title, categories)
+        estimated = True if ages else None
     start = raw["start"]
     end = raw.get("end")
     all_day = bool(raw.get("allDay"))
@@ -399,7 +419,7 @@ def to_event(raw: RawEvent, cfg: Dict[str, Any], matcher: VenueMatcher, glossary
         end = None
     zh = raw.get("zh") or nz.translate_title(title, glossary)
     summary = None
-    if text:
+    if len(text) >= 20:  # shorter leftovers ("Registration") say nothing
         summary = LocalizedText(en=nz.summarize(text), zh=raw.get("zhSummary") or None)
     featured = bool(raw.get("featured")) or any(rx.search(title) for rx in featured_rx)
     recurring = raw.get("isRecurringProgram")
@@ -422,6 +442,7 @@ def to_event(raw: RawEvent, cfg: Dict[str, Any], matcher: VenueMatcher, glossary
         venue=venue,
         price=p,
         ages=AgeRange(ages.get("minMonths"), ages.get("maxMonths")) if ages and (ages.get("minMonths") is not None or ages.get("maxMonths") is not None) else None,
+        agesEstimated=estimated,
         registration=registration,
         url=url,
         isRecurringProgram=bool(recurring),
@@ -476,6 +497,55 @@ def dedupe_events(events: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], i
     kept = [e for lst in by_day.values() for e in lst]
     kept.sort(key=lambda x: (x["start"], x["title"]["en"]))
     return kept, removed
+
+
+def _same_venue(a: Dict[str, Any], b: Dict[str, Any], metres: float = 500) -> bool:
+    va, vb = a["venue"], b["venue"]
+    if va.get("placeId") and va.get("placeId") == vb.get("placeId"):
+        return True
+    if nz.jaccard(va["name"], vb["name"]) >= 0.8:
+        return True
+    return "geo" in va and "geo" in vb and \
+        nz.haversine_m(va["geo"]["lat"], va["geo"]["lon"], vb["geo"]["lat"], vb["geo"]["lon"]) < metres
+
+
+def _minutes_apart(a: str, b: str) -> float:
+    return abs((dt.datetime.fromisoformat(a) - dt.datetime.fromisoformat(b)).total_seconds()) / 60
+
+
+def _same_show(a: str, b: str) -> bool:
+    """One title contains the other's words ("Fortlandia" / "Fortlandia at the Wildflower Center")."""
+    drop = {"the", "a", "an", "of", "at", "and", "in", "for", "on", "with", "to", "austin"}
+    ta, tb = set(nz.norm_tokens(a)) - drop, set(nz.norm_tokens(b)) - drop
+    return bool(ta and tb) and (ta <= tb or tb <= ta)
+
+
+def merge_picks(events: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], int]:
+    """A hand-checked pick and the organiser's own calendar often list the same show. The organiser's
+    entries have exact times, the pick has the Chinese text, price and ages: keep the former, enriched."""
+    drop = set()
+    for p in events:
+        if p["sourceId"] != "picks":
+            continue
+        first, last = p["start"][:10], (p.get("end") or p["start"])[:10]
+        twins = [e for e in events if e["sourceId"] != "picks" and first <= e["start"][:10] <= last
+                 and _same_show(p["title"]["en"], e["title"]["en"]) and _same_venue(p, e)
+                 and (p["allDay"] or e["allDay"] or _minutes_apart(p["start"], e["start"]) <= 60)]
+        if not twins:
+            continue
+        for e in twins:
+            if p["title"].get("zh"):
+                e["title"] = dict(p["title"])
+            for key in ("summary", "price", "featured"):
+                if p.get(key):
+                    e[key] = json.loads(json.dumps(p[key]))
+            if p.get("ages") and (not e.get("ages") or e.get("agesEstimated")):
+                e["ages"] = dict(p["ages"])
+                e.pop("agesEstimated", None)
+                if p.get("agesEstimated"):
+                    e["agesEstimated"] = True
+        drop.add(p["id"])
+    return [e for e in events if e["id"] not in drop], len(drop)
 
 
 def apply_translations(events: List[Dict[str, Any]], prev: Optional[Dict[str, Any]], env: Dict[str, str],
@@ -611,6 +681,8 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
         st.eventCount = len(osm_places)
         statuses.append(st)
 
+    # Also when the previous bundle's places are reused, so a rule change applies at once.
+    osm_places = [p for p in osm_places if not osm_filter.unsuitable_name(p["name"]["en"])]
     if data["pard"] and osm_places:
         enrich_austin(osm_places, data["pard"], report.osm_stats)
         osm_places = osm_filter.dedupe_places(osm_places, report.osm_stats)
@@ -629,7 +701,7 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
         report.notes.append(f"official city parks: {len(official)} (duplicates of curated dropped: {dropped_official})")
     places, dropped = merge_curated([json.loads(json.dumps(p)) for p in curated] + official, osm_places)
     report.notes.append(f"curated places: {len(curated)}; OSM duplicates of curated dropped: {dropped}")
-    places = finalize_places(places, prev_places_by_id, data["featured"].get("places", []), today)
+    places = finalize_places(places, prev_places_by_id, data["featured"].get("places", []), today, data["photos"])
     report.place_count = len(places)
 
     # ---- events
@@ -687,6 +759,8 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
         all_events.extend(events)
 
     events, removed = dedupe_events(all_events)
+    events, merged = merge_picks(events)
+    removed += merged
     picks_cfg = next((c for c in data["sources"] if c.get("id") == "picks" and c.get("enabled", True)), None)
     if picks_cfg:
         soon = [e for e in events if e["sourceId"] == "picks" and parse_iso(e["start"]) <= now + dt.timedelta(days=14)]
@@ -760,6 +834,9 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
     index = os.path.join(STATIC_DIR, "index.html")
     if os.path.exists(index):
         shutil.copy(index, os.path.join(out_dir, "index.html"))
+        os.makedirs(os.path.join(out_v1, "photos"), exist_ok=True)
+        for ph in data["photos"].values():
+            shutil.copy(os.path.join(STATIC_DIR, "photos", ph["file"]), os.path.join(out_v1, "photos", ph["file"]))
         with open(os.path.join(out_dir, ".nojekyll"), "w") as f:
             f.write("")
 

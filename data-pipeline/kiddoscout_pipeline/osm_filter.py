@@ -28,6 +28,17 @@ _EXCLUDE_NAME = re.compile(
     r"rv park|mobile home|trailer park|cemetery|university|college|seminary|law library|little free library|"
     r"medical|hospital|clinic|jail|correctional|amenity cent(er|re)|clubhouse|leasing|"
     r"(at|of) the (preserve|park|lakes?|reserve)$|\bprivate\b|residents? only)", re.I)
+# Not for children, whatever the map calls it: Hippie Hollow is a clothing-optional, 18+ park.
+_ADULT_NAME = re.compile(r"\b(hippie hollow|nudist|naturist|clothing[- ]optional|adults? only|gentlemen'?s club|casino|brewery|saloon|"
+                         r"tavern|shooting range|gun range)\b", re.I)
+# Second map entry of a place listed under another name.
+_KNOWN_DUPLICATE = re.compile(r"^laguna gloria art museum$", re.I)
+
+
+def unsuitable_name(name: str) -> bool:
+    return bool(_ADULT_NAME.search(name) or _KNOWN_DUPLICATE.match(name))
+
+
 _EXCLUDE_OPERATOR = re.compile(r"\b(isd|school|elementary|hoa|homeowners?|association|apartments?|church|"
                                r"management|property|properties|llc|inc\.?|university|college)\b", re.I)
 _PUBLIC_OPERATOR = re.compile(r"\b(city|county|parks?|recreation|pard|state|national|municipal|public|ymca|lcra|"
@@ -106,6 +117,12 @@ def exclusion_reason(tags: Dict[str, str], category: str) -> Optional[str]:
     if category == "playground" and tags.get("playground") in _EQUIPMENT and tags.get("leisure") != "playground":
         return "equipment"
     name = tags.get("name", "")
+    min_age = re.match(r"\d+", tags.get("min_age", ""))
+    if _ADULT_NAME.search(name) or tags.get("nudism") in ("yes", "designated", "permissive", "obligatory", "customary") or \
+            (min_age and int(min_age.group()) >= 16):
+        return "adults"
+    if _KNOWN_DUPLICATE.match(name):
+        return "known duplicate"
     # Austin "School Park"s are public PARD parks next to schools.
     if name and _EXCLUDE_NAME.search(re.sub(r"\bschool park\b", "park", name, flags=re.I)):
         return "name"

@@ -1,0 +1,22 @@
+{
+ "skip": [
+  "osm-way-1225643898",
+  "osm-way-201864155",
+  "osm-way-482110503",
+  "osm-way-594338574",
+  "osm-way-904012259",
+  "osm-way-929864020",
+  "osm-node-368165064"
+ ],
+ "use": {
+  "typhoon-texas-austin": "Typhoon Texas Waterpark Austin 2020 a.jpg",
+  "san-gabriel-park": "San gabriel park.jpg",
+  "garey-park": "Splash Pad and Playground Garey Park Georgetown Texas 2019.jpg",
+  "kyle-library": "Kyle Public Library exterior, Texas.jpg",
+  "austin-nature-science-center": "Austin nature center entrance.jpg",
+  "butler-park": "Butler Metro Park Austin View.jpg",
+  "bull-creek-park": "Bull Creek District Park Austin, Texas 2022.jpg",
+  "wildflower-center": "Lady Bird Johnson Wildflower Center.jpg",
+  "taylor-library": "Taylor, TX, Public Library IMG 2215.JPG"
+ }
+}

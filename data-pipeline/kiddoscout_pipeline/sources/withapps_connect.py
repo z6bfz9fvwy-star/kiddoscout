@@ -2,7 +2,8 @@
 
 The listing endpoint ``/site/communities/groups?cid=<id>&type=regular&view=auto&page=N`` returns
 HTML fragments with organiser, title, description snippet, address/geo and a date (range).
-Only single-day items from the configured organisers (library, parks…) are used; their detail
+The listing's dates are UTC, so evening events show up a day late there;
+the detail page has the local date, which is the one used. Only single-day items from the configured organisers (library, parks…) are used; their detail
 page supplies the exact "Event Time". Multi-day series without per-day times are skipped
 rather than guessed.
 """
@@ -88,6 +89,25 @@ def parse_detail_time(page: str) -> Optional[Tuple[Tuple[int, int], Optional[Tup
     return hm(times[0]), (hm(times[1]) if len(times) > 1 else None)
 
 
+def parse_detail_field(page: str, label: str) -> str:
+    m = re.search(r"\| " + re.escape(label) + r" \| ([^|]+)\|", _text(page))
+    return m.group(1).strip() if m else ""
+
+
+_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def outside_stated_dates(text: str, day: dt.date) -> bool:
+    """True when the text states a run in day ranges ("December 9–11 and December 13–23") that leaves ``day`` out."""
+    ranges = []
+    for m in re.finditer(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? "
+                         r"((?:\d{1,2}\s?[-–]\s?\d{1,2}(?!\d)(?:, | and |, and )?)+)", text, re.I):
+        for a, b in re.findall(r"(\d{1,2})\s?[-–]\s?(\d{1,2})", m.group(2)):
+            ranges.append((_MONTHS[m.group(1).lower()], int(a), int(b)))
+    same_month = [r for r in ranges if r[0] == day.month]
+    return bool(same_month) and not any(a <= day.day <= b for _, a, b in same_month)
+
+
 def fetch(cfg: Dict[str, Any], ctx: SourceContext) -> List[RawEvent]:
     base = cfg["base"].rstrip("/")
     organizers = set(cfg.get("organizers", []))
@@ -116,12 +136,19 @@ def fetch(cfg: Dict[str, Any], ctx: SourceContext) -> List[RawEvent]:
         day = dt.datetime.strptime(it["date"], "%b %d, %Y").replace(tzinfo=TZ)
         if day < ctx.now.replace(hour=0, minute=0, second=0) or day > ctx.window_end:
             continue
-        times = None
+        times, page = None, ""
         if it["url"]:
             fx = detail_fx.get(it["key"])
             if ctx.fetcher.offline and not fx:
                 continue
-            times = parse_detail_time(ctx.fetcher.get(it["url"], fx).decode("utf-8", "replace"))
+            page = ctx.fetcher.get(it["url"], fx).decode("utf-8", "replace")
+            times = parse_detail_time(page)
+            try:
+                day = dt.datetime.strptime(parse_detail_field(page, "Event Date"), "%b %d, %Y").replace(tzinfo=TZ)
+            except ValueError:
+                continue  # no plain local date: better no entry than one on the wrong day
+            if outside_stated_dates(nz.tidy_text(it["snippet"]), day.date()):
+                continue
         if not times:
             continue
         (sh, sm), end = times
@@ -138,6 +165,12 @@ def fetch(cfg: Dict[str, Any], ctx: SourceContext) -> List[RawEvent]:
             "venueAddress": it["address"],
             "categories": [it["organizer"]],
         }
+        where = parse_detail_field(page, "Location").split(",")[0].strip()
+        if where and not where[0].isdigit():
+            ev["venueName"] = where
+        cost = parse_detail_field(page, "Price")
+        if cost:
+            ev["cost"] = cost
         if it["geo"]:
             ev["lat"], ev["lon"] = it["geo"]
         out.append(ev)

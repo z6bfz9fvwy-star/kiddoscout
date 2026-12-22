@@ -91,6 +91,7 @@ class Event(JsonModel):
     summary: Optional[LocalizedText] = None
     end: Optional[str] = None
     ages: Optional[AgeRange] = None
+    agesEstimated: Optional[bool] = None
 
 
 @dataclass

@@ -111,7 +111,7 @@ class EventQualityTests(unittest.TestCase):
     def test_ages_examples(self):
         e = to_event(raw("Family Yoga @ Laura's", kidChecked=True, ages={"minMonths": 156, "maxMonths": 216}),
                      {"id": "s", "name": "S"}, matcher(), {}, [])
-        self.assertIsNone(e.ages)
+        self.assertEqual((e.ages.minMonths, e.ages.maxMonths), (0, 216))
         e = to_event(raw("Baby Bloomers at Thinkery", kidChecked=True,
                          html="Thinkery opens early for babies and toddlers."), {"id": "s", "name": "S"}, matcher(), {}, [])
         self.assertEqual((e.ages.minMonths, e.ages.maxMonths), (0, 36))
@@ -193,6 +193,11 @@ class NewSourceTests(unittest.TestCase):
         for e in evs:
             self.assertIsNotNone(e["start"].tzinfo)
             self.assertNotEqual(e["start"].hour, 0)
+            # the listing's date is UTC; the detail page has the local one
+            f = next((f for i, f in cfg["detailFixtures"].items() if i in e["url"]), None)
+            if f:
+                with open(os.path.join(FIXTURES, f), encoding="utf-8") as fh:
+                    self.assertEqual(withapps_connect.parse_detail_field(fh.read(), "Event Date"), e["start"].strftime("%b %d, %Y"))
 
     def test_city_park_to_place(self):
         p = {"name": "Stone Hill Park", "line1": "1124 Town Center Dr", "zip": "78660", "city": "Pflugerville",

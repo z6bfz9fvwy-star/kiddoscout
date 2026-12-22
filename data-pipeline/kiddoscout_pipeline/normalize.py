@@ -15,13 +15,62 @@ _BLOCK = re.compile(r"(?i)<\s*(br|/p|/div|/li|/h\d)\s*/?>")
 _WS = re.compile(r"[ \t\r\f\v]+")
 
 
+# WordPress page-builder shortcodes ("[et_pb_section fb_built=”1″ …]", "[/vc_row]", "[caption id=…]").
+_SHORTCODE = re.compile(r"\[/?(?:[a-z]+(?:_[a-z0-9]+)+|caption|gallery|embed|audio|video|playlist|button)(?:\s[^\]]*)?/?\]", re.I)
+_UNCLOSED_SHORTCODE = re.compile(r"\[/?[a-z]+(?:_[a-z0-9]+)+\s[^\]]*$", re.I)
+_INVISIBLE = re.compile("[\u200b\u2060\ufeff\u00ad\ufffd]")
+
+
+def strip_shortcodes(s: str) -> str:
+    return _UNCLOSED_SHORTCODE.sub(" ", _SHORTCODE.sub("\n", s))
+
+
+def unglue(s: str) -> str:
+    """Put back the breaks some calendars lose: "HUTTO)December 13–236pm … Park.Admission"."""
+    s = re.sub(r"(\d{1,2}\s?[-–]\s?\d{2})(\d{1,2}(?::\d{2})?\s?[ap]\.?m)", r"\1, \2", s)
+    s = re.sub(r"\)(?=[A-Z][a-z])", ") ", s)
+    s = re.sub(r"([a-z]{2}[.!?])(?=[A-Z][a-z]+\b(?!\.))", r"\1 ", s)
+    s = re.sub(r"(\d[ap]m)(?=[A-Z])", r"\1 ", s)
+    return s
+
+
+# "Out of an abundance of caution, Luminations is canceled tonight, Dec. 7 …" left on every later date.
+_STALE_NOTICE = re.compile(r"\b(cancell?ed|postponed|closed|rescheduled?)\b.{0,60}\b(tonight|today|this evening)\b|"
+                           r"\b(tonight|today|this evening)\b.{0,60}\b(cancell?ed|postponed|closed)\b", re.I)
+
+
+def drop_stale_notice(text: str) -> str:
+    """Removes the paragraph of a one-day cancellation notice from a description used for many dates."""
+    return "\n".join(ln for ln in text.split("\n") if not _STALE_NOTICE.search(ln))
+
+
+_FULL_DATE = re.compile(r"\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}(?:st|nd|rd|th)?,? (20\d\d)\b", re.I)
+
+
+def drop_past_years(text: str, year: int) -> str:
+    """Some yearly events keep the texts of former years; everything from the first such date on is old."""
+    lines = text.split("\n")
+    for i, ln in enumerate(lines):
+        if any(int(y) <= year - 2 for y in _FULL_DATE.findall(ln)):
+            keep = [x for x in lines[:i] if not re.match(r"\W*(mon|tues|wednes|thurs|fri|satur|sun)days?\b", x, re.I)]
+            return "\n".join(keep)
+    return text
+
+
+def tidy_text(s: Optional[str]) -> str:
+    """Readable plain text from whatever a source delivered (HTML, shortcodes, glued lines)."""
+    return _INVISIBLE.sub("", unglue(drop_stale_notice(strip_html(s))))
+
+
 def strip_html(s: Optional[str]) -> str:
     if not s:
         return ""
+    s = strip_shortcodes(s)
     s = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", s)
     s = _BLOCK.sub("\n", s)
     s = _TAG.sub(" ", s)
     s = htmllib.unescape(htmllib.unescape(s)).replace("\xa0", " ")
+    s = strip_shortcodes(s)  # again: some feeds escape the brackets or quotes
     lines = [_WS.sub(" ", ln).strip() for ln in s.split("\n")]
     return "\n".join(ln for ln in lines if ln).strip()
 
@@ -136,7 +185,7 @@ NON_OUTING = [
     r"\bp?sat\W+(prep|practice|test|exam|bootcamp|boot camp|strateg|math|reading)|\b(practice|digital) p?sat\b|\bpsat\b|\bact prep\b", r"\bcollege (prep|application|essay)", r"\bjob\b|\bresume\b|\binternship\b",
     r"\breading (challenge|program)\b.*\b(ends|begins|starts|kicks off)\b|\b(ends|begins|starts) today\b",
     r"\breading challenge\b", r"\bvolunteer (orientation|training|meeting)\b", r"\badvisory (board|council)\b",
-    r"\b(closing|closes|closed) early\b", r"^\W*end of\b", r"\bexhibit(ion)? (closes|ends)\b", r"\blast day of\b",
+    r"\b(closing|closes|closed) early\b", r"\b(library|libraries|center|branch|city hall|offices?|facilit(y|ies))\b.{0,20}\b(closing|closes|closed|opens late)\b", r"^\W*end of\b", r"\bexhibit(ion)? (closes|ends)\b", r"\blast day of\b",
 ]
 KID_WORDS = r"\b(toddlers?|kids?|child(ren)?|famil(y|ies)|bab(y|ies)|young|preschool(ers)?|storytime|story time|tots?|little|mini|parent|grown-?up)\b"
 
@@ -193,12 +242,23 @@ def _grade_months(g: str) -> int:
     return (int(g) + 5) * 12
 
 
+# Ages that only belong to a ticket price ("$20 ages 3-12", "2 and under free") say nothing about who the event is for.
+_N = r"(?:ages?\s*)?\d{1,2}(?:\s*(?:-|to)\s*\d{1,2}|\s*\+)?(?:\s*(?:months?|years?|yrs?))?(?:\s*(?:and|&)\s*(?:under|younger|up|older|over))?"
+_TICKET_AGES = re.compile(
+    r"\$\s?\d[\d.,]*\s*(?:for\s+|per\s+|/\s*)?(?:(?:kids|children|child|youth)\s*)?\(?(?:ages?\s*" + _N + r"|under\s+\d{1,2})\)?"
+    r"|(?:kids\s+|children\s+)?(?:" + _N + r"|under\s+(?:age\s+)?\d{1,2}(?:\s*(?:months?|years?))?)\)?\s*(?:are\s+|get\s+in\s+|for\s+|:\s*)?(?:free\b|\$\s?\d[\d.]*)"
+    r"|\bfree\s+(?:for\s+)?(?:(?:kids|children)\s+)?(?:" + _N + r"|under\s+\d{1,2})(?=\s*(?:[.,;)]|$))", re.I)
+
+
 def parse_ages(text: str, keywords: bool = True) -> Optional[Tuple[Optional[int], Optional[int]]]:
     """Return (minMonths, maxMonths) or None when nothing reliable is found.
     ``keywords=False`` only accepts explicit numbers/grades (no "babies", "teens" …)."""
     if not text:
         return None
-    t = text.lower().replace("–", "-").replace("—", "-")
+    t = _TICKET_AGES.sub(" ", text.lower().replace("–", "-").replace("—", "-"))
+    m = re.search(r"\bunder (\d{1,2}) months?\b", t)
+    if m:
+        return 0, _cap(int(m.group(1)))
     m = re.search(r"(\d{1,2})\s*(?:-|to)\s*(\d{1,2})\s*(?:months?|mos?)\b", t)
     if m:
         return _cap(int(m.group(1))), _cap(int(m.group(2)))
@@ -245,6 +305,52 @@ def parse_ages(text: str, keywords: bool = True) -> Optional[Tuple[Optional[int]
     return None
 
 
+ALL_AGES = {"minMonths": 0, "maxMonths": 216}
+_ALL_AGES = (r"\ball[- ]ages\b|\b(people|kids|children|guests|visitors|families) of all ages\b|\bfamily[- ](friendly|fun)\b|"
+             r"\b(the |entire |whole )+family\b|\bfor families\b|\bfun for everyone\b|\bkids of all ages\b")
+
+
+def mentions_all_ages(text: str) -> bool:
+    return re.search(_ALL_AGES, text or "", re.I) is not None
+
+
+def typical_event_ages(title: str, categories: Sequence[str]) -> Optional[Dict[str, int]]:
+    """Usual audience of a kind of event whose listing names none; None when it really varies.
+    Marked ``agesEstimated`` in the bundle so the app can say so."""
+    cats = set(categories)
+    if re.search(r"\bhomeschool\b", title, re.I):
+        return {"minMonths": 60, "maxMonths": 216}
+    if re.search(r"\blego|\bpok[eé]mon", title, re.I):
+        return {"minMonths": 60, "maxMonths": 155}
+    if "sports" in cats and re.search(r"\b(vs\.?|home games?|game|hockey|spurs|stars|lovb|monster trucks|race|run|dash|5k)\b", title, re.I):
+        return dict(ALL_AGES)  # spectator sports and community runs
+    if "classes" in cats or "performance" in cats:
+        return None
+    if "playgroup" in cats:
+        return {"minMonths": 0, "maxMonths": 71}
+    if "storytime" in cats:
+        return {"minMonths": 0, "maxMonths": 95}
+    if cats & {"market", "festival", "holiday", "freeDay", "music"}:
+        return dict(ALL_AGES)
+    return None
+
+
+def typical_place_ages(categories: Sequence[str]) -> Optional[Dict[str, int]]:
+    """Usual ages for a kind of place (playgrounds are built for 2–12; parks and libraries suit everyone)."""
+    kid = {"playground", "splashPad", "indoorPlay"}
+    everyone = {"park", "nature", "trail", "garden", "farm", "zoo", "aquarium", "museum", "library", "pool", "waterPark",
+                "recCenter", "attraction", "landmark"}
+    if categories and categories[0] in kid:
+        return {"minMonths": 12, "maxMonths": 155}
+    if everyone & set(categories):
+        return dict(ALL_AGES)
+    if kid & set(categories):
+        return {"minMonths": 12, "maxMonths": 155}
+    if "sports" in categories:
+        return {"minMonths": 60, "maxMonths": 216}
+    return None
+
+
 # ------------------------------------------------------------------ price
 
 def parse_price(cost: str = "", text: str = "", default_free: Optional[bool] = None) -> Dict[str, Any]:
@@ -267,7 +373,9 @@ def parse_price(cost: str = "", text: str = "", default_free: Optional[bool] = N
         if re.search(r"\bfree\b", cl):
             return {"isFree": True}
     tl = (text or "").lower()
-    if re.search(r"\b(this|the) (event|program|class) is free\b|\bfree (event|admission|and open to the public|of charge)\b|\bfree!|\bno cost\b|\bfree for (all|kids|children|families)\b", tl):
+    if re.search(r"\b(this|the) (event|program|class) is free\b|\bfree (event|admission|and open to the public|of charge)\b|\bfree!|\bno cost\b|\bfree for (all|kids|children|families)\b|"
+                 r"\b(admission|entry|attendance) is free\b(?! (for|with|to) )|\bfree to attend\b|\ba free, |"
+                 r"\bfree (first|second|third|fourth|fifth) (sun|mon|tues|wednes|thurs|fri|satur)day\b", tl):
         return {"isFree": True}
     if default_free is True and not re.search(r"\$\s*\d", tl):
         return {"isFree": True}
