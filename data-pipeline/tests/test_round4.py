@@ -3,7 +3,7 @@ import datetime as dt
 import unittest
 
 from kiddoscout_pipeline import normalize as nz, osm_filter
-from kiddoscout_pipeline.build import merge_picks
+from kiddoscout_pipeline.build import merge_picks, reclean_previous
 from kiddoscout_pipeline.sources import withapps_connect as wc
 
 
@@ -70,6 +70,16 @@ class TicketAgeTests(unittest.TestCase):
         self.assertEqual(nz.parse_ages("Free for ages 3-5 with a caregiver"), (36, 71))
         self.assertEqual(nz.parse_ages("Ages 6 and up. Free!"), (72, None))
         self.assertEqual(nz.parse_ages("Ages 8-12. $5 materials fee"), (96, 155))
+
+
+class PreviousBundleTests(unittest.TestCase):
+    def test_reused_entries_are_cleaned_again(self):
+        e = ev("a", "w", "Homeschool Day", "2027-02-03T00:00:00-06:00")
+        e["summary"] = {"en": "[et_pb_section fb_built=”1″ _builder_version=”4.16″][et_pb_column type=”4_4″…"}
+        self.assertNotIn("summary", reclean_previous(e))
+        e["summary"] = {"en": "A calm walk in the garden.", "zh": "花园散步"}
+        self.assertEqual(reclean_previous(e), e)
+        self.assertIsNone(reclean_previous(ev("b", "w", "Library Closing at 6 p.m. for Christmas", "2026-12-23T18:00:00-06:00")))
 
 
 class NoticeTests(unittest.TestCase):

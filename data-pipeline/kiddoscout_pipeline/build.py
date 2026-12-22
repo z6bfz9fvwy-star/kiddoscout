@@ -616,7 +616,9 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
     prev_places_by_id: Dict[str, Dict[str, Any]] = {}
     if prev:
         for e in prev.get("events", []):
-            prev_events_by_source.setdefault(e["sourceId"], []).append(e)
+            e = reclean_previous(e)
+            if e:
+                prev_events_by_source.setdefault(e["sourceId"], []).append(e)
         prev_status = {s["id"]: s for s in prev.get("sources", [])}
         prev_places_by_id = {p["id"]: p for p in prev.get("places", [])}
 
@@ -863,6 +865,26 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
             cc[c] = cc.get(c, 0) + 1
     report.category_counts = cc
     return report
+
+
+def reclean_previous(e: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    """Entries kept from the last bundle may predate today's text rules: apply those again.
+    None when the entry is a notice that is no longer listed."""
+    title = e["title"]["en"]
+    if CANCELLED.search(title) or nz.is_non_outing(title):
+        return None
+    old = (e.get("summary") or {}).get("en")
+    if not old:
+        return e
+    new = nz.drop_past_years(nz.tidy_text(old), int(e["start"][:4])).strip(" \n…")
+    if new == old.strip(" \n…"):
+        return e
+    e = dict(e)
+    if len(new) < 20:
+        e.pop("summary")
+    else:
+        e["summary"] = {"en": new + ("…" if old.rstrip().endswith("…") else "")}
+    return e
 
 
 def _fallback_events(prev_list: List[Dict[str, Any]], now: dt.datetime, matcher: VenueMatcher) -> List[Dict[str, Any]]:
