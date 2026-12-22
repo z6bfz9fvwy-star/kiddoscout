@@ -730,6 +730,7 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
 
     # Also when the previous bundle's places are reused, so a rule change applies at once.
     osm_places = [p for p in osm_places if not osm_filter.unsuitable_name(p["name"]["en"])]
+    osm_filter.mark_indoor(osm_places)
     if data["pard"] and osm_places:
         enrich_austin(osm_places, data["pard"], report.osm_stats)
         osm_places = osm_filter.dedupe_places(osm_places, report.osm_stats)

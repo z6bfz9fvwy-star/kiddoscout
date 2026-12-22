@@ -69,6 +69,13 @@ INDOOR = {"library", "museum", "aquarium", "indoorPlay"}
 INDOOR_NAMES = re.compile(r"\bindoor\b|\burban air\b|\bplay gym\b|\btrampoline\b", re.I)
 
 
+def mark_indoor(places: List[Dict[str, Any]]) -> None:
+    for p in places:
+        if INDOOR_NAMES.search(p["name"]["en"]):
+            p["setting"], p["rainyDayOK"] = "indoor", True
+
+
+
 # ------------------------------------------------------------------ tags → category
 
 def categorize(tags: Dict[str, str]) -> Optional[str]:
@@ -513,8 +520,6 @@ def make_place(el: Dict[str, Any], cat: str, lat: float, lon: float, city: Dict[
     if cat in ("waterPark", "pool") and tags.get("indoor") == "yes":
         setting = "indoor"
     if cat == "attraction" and re.search(r"cave|cavern", name_en, re.I):
-        setting = "indoor"
-    if INDOOR_NAMES.search(name_en):
         setting = "indoor"
     place: Dict[str, Any] = {
         "id": f"osm-{el['type']}-{el['id']}",

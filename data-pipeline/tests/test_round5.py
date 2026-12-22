@@ -83,3 +83,9 @@ class IndoorNameTests(unittest.TestCase):
             self.assertTrue(rx.search(n), n)
         for n in ("Zilker Metropolitan Park", "Jungle Gym Park"):
             self.assertFalse(rx.search(n), n)
+
+    def test_applies_to_places_from_an_earlier_bundle(self):
+        from kiddoscout_pipeline.osm_filter import mark_indoor
+        ps = [{"name": {"en": n}, "setting": "outdoor", "rainyDayOK": False} for n in ("Urban Air Adventure Park", "Zilker Metropolitan Park")]
+        mark_indoor(ps)
+        self.assertEqual([(p["setting"], p["rainyDayOK"]) for p in ps], [("indoor", True), ("outdoor", False)])
