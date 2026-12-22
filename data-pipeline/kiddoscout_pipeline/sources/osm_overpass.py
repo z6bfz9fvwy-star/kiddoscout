@@ -6,6 +6,7 @@ One query per build fetches POIs (``out center tags``) plus named park and schoo
 """
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import urllib.parse
@@ -55,6 +56,25 @@ def build_query(bbox: Sequence[float]) -> str:
 
 def cache_path(cache_dir: str, region_id: str) -> str:
     return os.path.join(cache_dir, f"osm-{region_id}.json")
+
+
+def snapshot_path(data_dir: str) -> str:
+    """Committed raw Overpass response, so a first run (no previous bundle, no cache) never publishes without OSM."""
+    return os.path.join(data_dir, "osm-snapshot.json.gz")
+
+
+def restore_snapshot(data_dir: str, cache_dir: str, region_id: str) -> Optional[str]:
+    """Unpack the snapshot into the cache; returns its OSM timestamp, or None when there is no snapshot."""
+    src = snapshot_path(data_dir)
+    if not os.path.exists(src):
+        return None
+    with gzip.open(src, "rb") as f:
+        raw = f.read()
+    stamp = json.loads(raw).get("osm3s", {}).get("timestamp_osm_base", "")
+    os.makedirs(cache_dir, exist_ok=True)
+    with open(cache_path(cache_dir, region_id), "wb") as f:
+        f.write(raw)
+    return stamp
 
 
 def download(ctx: SourceContext, bbox: Sequence[float], endpoints: Optional[List[str]] = None) -> bytes:

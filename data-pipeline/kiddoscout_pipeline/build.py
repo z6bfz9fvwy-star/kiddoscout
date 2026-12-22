@@ -57,6 +57,8 @@ def regression_errors(bundle: Dict[str, Any], prev: Optional[Dict[str, Any]], on
     nothing about this run and the source-count check is skipped."""
     errs = []
     ok_sources = [s for s in bundle["sources"] if s.get("kind") == "events" and s["ok"] and s["eventCount"] > 0]
+    if any(x.get("id") == "osm" and not x["eventCount"] for x in bundle["sources"]):
+        errs.append("no OpenStreetMap places")
     if not only and len(ok_sources) < MIN_OK_EVENT_SOURCES:
         errs.append(f"only {len(ok_sources)} event sources ok (< {MIN_OK_EVENT_SOURCES})")
     if prev:
@@ -575,7 +577,18 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
                 st.ok, st.fetchedAt = True, ps["fetchedAt"]
                 report.notes.append(f"{cfg['id']}: reused previous bundle (fetched {ps['fetchedAt']}, refresh every {cfg.get('refreshDays', 3)} d)")
             else:
-                osm_places, report.osm_stats = osm_overpass.fetch_places(cfg, ctx, region, region_id, cache_dir, today)
+                bootstrap = None
+                if not prev_osm and not refresh_osm and not offline and not fixtures \
+                        and not os.path.exists(osm_overpass.cache_path(cache_dir, region_id)):
+                    bootstrap = osm_overpass.restore_snapshot(data["dir"], cache_dir, region_id)
+                if bootstrap is not None:
+                    # First run: start from the committed snapshot instead of waiting on a busy Overpass.
+                    snap_ctx = SourceContext(fetcher=Fetcher(no_network=True), now=now, data_dir=data["dir"])
+                    osm_places, report.osm_stats = osm_overpass.fetch_places(cfg, snap_ctx, region, region_id, cache_dir, today)
+                    st.fetchedAt = fmt(parse_iso(bootstrap)) if bootstrap else generated
+                    report.notes.append(f"{cfg['id']}: first run, used committed snapshot ({bootstrap})")
+                else:
+                    osm_places, report.osm_stats = osm_overpass.fetch_places(cfg, ctx, region, region_id, cache_dir, today)
                 st.ok = True
         except Exception as ex:
             st.error = _short(ex)

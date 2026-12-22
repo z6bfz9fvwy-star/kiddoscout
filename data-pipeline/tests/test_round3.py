@@ -46,6 +46,9 @@ def raw(title, **kw):
     return r
 
 
+DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "austin-tx")
+
+
 class EnglishNamesTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -237,6 +240,22 @@ class OsmCacheFallbackTests(unittest.TestCase):
 
 
 class GateTests(unittest.TestCase):
+    def test_refuses_to_publish_without_osm_places(self):
+        src = [{"id": f"s{i}", "kind": "events", "ok": True, "eventCount": 5} for i in range(6)]
+        b = {"places": [{}] * 121, "events": [{}] * 10, "sources": src + [{"id": "osm", "kind": "places", "ok": False, "eventCount": 0}]}
+        self.assertEqual(regression_errors(b, None), ["no OpenStreetMap places"])
+        b["sources"][-1]["eventCount"] = 700
+        self.assertEqual(regression_errors(b, None), [])
+
+    def test_committed_osm_snapshot_is_usable(self):
+        from kiddoscout_pipeline.sources import osm_overpass
+        with tempfile.TemporaryDirectory() as d:
+            stamp = osm_overpass.restore_snapshot(DATA_DIR, d, "austin-tx")
+            self.assertRegex(stamp, r"^\d{4}-\d{2}-\d{2}T")
+            with open(osm_overpass.cache_path(d, "austin-tx"), encoding="utf-8") as f:
+                self.assertGreater(len(json.load(f)["elements"]), 2000)
+            self.assertIsNone(osm_overpass.restore_snapshot(d, d, "austin-tx"))
+
     def test_only_skips_source_count(self):
         b = {"places": [{}] * 10, "events": [{}] * 10, "sources": [{"kind": "events", "ok": True, "eventCount": 1}]}
         self.assertTrue(regression_errors(b, None))
