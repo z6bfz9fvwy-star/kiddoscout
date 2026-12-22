@@ -1140,7 +1140,7 @@
    "tips": [],
    "website": "https://www.austinaquarium.com/",
    "tags": [],
-   "featured": true,
+   "featured": false,
    "quality": 98,
    "sourceId": "curated",
    "addedAt": "2026-12-21",
@@ -1423,6 +1423,7 @@
    "name": {
     "en": "Elisabet Ney Museum"
    },
+   "temporarilyClosed": true,
    "summary": {
     "en": "Historic studio-museum of sculptor Elisabet Ney with free admission — currently closed for renovations.",
     "zh": "雕塑家 Elisabet Ney 的故居工作室博物馆，免费参观——目前闭馆装修。"

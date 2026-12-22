@@ -1,6 +1,7 @@
 """Text normalisation and inference helpers (pure functions, unit-tested)."""
 from __future__ import annotations
 
+import datetime as dt
 import html as htmllib
 import math
 import re
@@ -250,12 +251,23 @@ _TICKET_AGES = re.compile(
     r"|\bfree\s+(?:for\s+)?(?:(?:kids|children)\s+)?(?:" + _N + r"|under\s+\d{1,2})(?=\s*(?:[.,;)]|$))", re.I)
 
 
+_WORD_NUM = {w: i + 1 for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split())}
+_AGE_WORDS = re.compile(r"\b(ages? )(" + "|".join(_WORD_NUM) + r")\b")
+
+
+def recommended_ages(text: str) -> Optional[Tuple[Optional[int], Optional[int]]]:
+    """"Recommended for ages 3 and up": more telling than a calendar's all-ages tag."""
+    m = re.search(r"\b(?:recommended|best|suggested|intended|appropriate|designed) (?:for|ages?)\b[^.!?]{0,60}", text, re.I)
+    return parse_ages(m.group(0), keywords=False) if m else None
+
+
 def parse_ages(text: str, keywords: bool = True) -> Optional[Tuple[Optional[int], Optional[int]]]:
     """Return (minMonths, maxMonths) or None when nothing reliable is found.
     ``keywords=False`` only accepts explicit numbers/grades (no "babies", "teens" …)."""
     if not text:
         return None
     t = _TICKET_AGES.sub(" ", text.lower().replace("–", "-").replace("—", "-"))
+    t = _AGE_WORDS.sub(lambda m: m.group(1) + str(_WORD_NUM[m.group(2)]), t)
     m = re.search(r"\bunder (\d{1,2}) months?\b", t)
     if m:
         return 0, _cap(int(m.group(1)))
@@ -420,6 +432,118 @@ def infer_registration(text: str) -> str:
                  r"space is limited|first[- ]come|tickets? (will be )?(given|handed) out|arrive early", t):
         return "recommended"
     return "none"
+
+
+_NO_SIGNUP = re.compile(r"\bno (registration|tickets?|rsvp|reservations?|sign[- ]?up)\b|\b(registration|tickets?|reservations?) (is |are )?not (required|needed|necessary)|"
+                        r"\bdrop[- ]?ins?\b|\bwalk[- ]?ins? (are )?(welcome|only)", re.I)
+_TICKETED = re.compile(r"\b(needs?|must have|requires?) (a |their own )?tickets?\b|\bticketed\b|\btickets? (is |are )?(required|sold online)\b|"
+                       r"\bone ticket per\b|\btimed entry\b|\bper-?vehicle ticket|\bcamp\b.{0,60}\bregister", re.I)
+_MAYBE_TICKET = re.compile(r"\btickets? may be (required|needed)\b|\badvance tickets\b", re.I)
+
+
+def registration_policy(current: str, text: str) -> Tuple[str, bool]:
+    """(policy, stated). "none" without words saying so only means nobody mentions registration."""
+    if current == "required":
+        return current, True
+    if _NO_SIGNUP.search(text) and not _TICKETED.search(text):
+        return ("none" if current == "none" else current), True
+    if _TICKETED.search(text):
+        return "required", True
+    if current == "recommended" or _MAYBE_TICKET.search(text):
+        return "recommended", True
+    return "none", False
+
+
+_MON = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+_DATE_LIST = r"(?:(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}|\d{1,2})"
+
+
+def closed_dates(text: str, first: dt.date, last: dt.date) -> List[str]:
+    """Days a run says it is closed: "closed Christmas Day", "closed Dec 24, 25, 31 and Jan 1", "closed Dec 24–25"."""
+    out = set()
+
+    def add(month: int, day: int) -> None:
+        for y in range(first.year, last.year + 1):
+            try:
+                d = dt.date(y, month, day)
+            except ValueError:
+                continue
+            if first <= d <= last:
+                out.add(d)
+
+    for m in re.finditer(r"\bclosed (?:on )?([^.;)]*)", text, re.I):
+        part = m.group(1).lower().replace("–", "-").replace("—", "-")
+        for name, md in (("christmas eve", (12, 24)), ("christmas day", (12, 25)), ("new year's eve", (12, 31)), ("new year's day", (1, 1))):
+            if name in part.replace("’", "'"):
+                add(*md)
+        lead = re.match(r"\s*" + _DATE_LIST + r"(?:\s*(?:,|and|&|-|, and)\s*" + _DATE_LIST + r")*", part)
+        if not lead or not re.match(r"\s*[a-z]", part):
+            continue
+        month, prev, dash = None, None, False
+        for tok in re.findall(r"[a-z]{3,}|\d{1,2}|-", lead.group(0)):
+            if tok == "-":
+                dash = True
+            elif tok[:3] in _MON:
+                month = _MON[tok[:3]]
+            elif tok.isdigit() and month:
+                n = int(tok)
+                if dash and prev and prev[0] == month:
+                    for k in range(prev[1] + 1, n):
+                        add(month, k)
+                add(month, n)
+                prev, dash = (month, n), False
+    return [d.isoformat() for d in sorted(out)]
+
+
+_SELECT = re.compile(r"\b(select(ed)?|scheduled|certain) (dates|days|evenings|nights|weekends|operating days)\b|\bcheck the (\w+ )?(calendar|date)\b|\bnights a week\b", re.I)
+
+
+_RANGE = re.compile(r"(\d{1,2})(?::(\d{2}))?\s*([ap]\.?m\.?)?\s*[-–—]\s*(?:(\d{1,2})(?::(\d{2}))?\s*([ap]\.?m\.?)|(midnight|noon))", re.I)
+_FROM = re.compile(r"\b(?:from|gates open|doors open|opens?|starts?)(?: at)? (\d{1,2})(?::(\d{2}))?\s*([ap])\.?m", re.I)
+
+
+def daily_hours(text: str) -> Tuple[Optional[Dict[str, str]], List[str]]:
+    """Daily hours a run states ("5–10 p.m. every night", "from 6 p.m. nightly") and the parts of the day it covers.
+    Hours that differ between days are left out rather than simplified."""
+    def mins(h: str, m: Optional[str], ap: str) -> int:
+        return (int(h) % 12 + (12 if ap.lower().startswith("p") else 0)) * 60 + int(m or 0)
+
+    def hhmm(n: int) -> str:
+        return "%02d:%02d" % (n // 60 % 24, n % 60)
+
+    ranges = []
+    for m in _RANGE.finditer(text):
+        h1, m1, a1, h2, m2, a2, word = m.groups()
+        if not 1 <= int(h1) <= 12:
+            continue
+        end = (1440 if word.lower() == "midnight" else 720) if word else mins(h2, m2, a2)
+        start = mins(h1, m1, a1 or a2 or "p")
+        if not a1 and start >= end:
+            start = (start + 720) % 1440
+        if start < end:
+            ranges.append((start, end))
+    vary = len(set(ranges)) > 1 or re.search(r"\bhours vary\b", text, re.I)
+    if ranges and not vary:
+        start, end = ranges[0]
+        parts = [p for p, lo, hi in (("morning", 0, 720), ("afternoon", 720, 1020), ("evening", 1020, 1440)) if start < hi and end > lo]
+        return {"open": hhmm(start), "close": hhmm(end)}, parts
+    f = _FROM.search(text)
+    if f and not ranges:
+        start = mins(f.group(1), f.group(2), f.group(3))
+        return {"open": hhmm(start)}, ["evening"] if start >= 1020 else []
+    if not ranges and re.search(r"\bnightly\b|\bevery (night|evening)\b|\bdusk\b", text, re.I):
+        return None, ["evening"]
+    return None, []
+
+
+def stated_months(text: str) -> Optional[Tuple[int, int]]:
+    """"children 0–36 months": more exact than a word like "Baby" in the title."""
+    m = re.search(r"\b(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})\s*(?:months|mos?)\b", text, re.I)
+    return (int(m.group(1)), int(m.group(2))) if m and int(m.group(1)) < int(m.group(2)) else None
+
+
+def on_select_dates(text: str) -> bool:
+    return _SELECT.search(text) is not None
 
 
 # ------------------------------------------------------------------ categories

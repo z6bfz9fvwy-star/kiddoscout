@@ -120,6 +120,7 @@ def load_region_data(region_id: str, data_dir: str = DATA_DIR) -> Dict[str, Any]
         "sources": load_json(os.path.join(d, "sources.json"))["sources"],
         "places": opt("places.json", {"places": []})["places"],
         "venues": opt("venues.json", {"venues": []})["venues"],
+        "address_geo": opt("address-geo.json", {}),
         "featured": opt("featured.json", {}),
         "glossary": opt("glossary.zh.json", {}),
         "pard": opt("austin-pard.json", None),
@@ -199,6 +200,8 @@ def finalize_places(places: List[Dict[str, Any]], prev_places: Dict[str, Dict[st
             ph = photos[p["id"]]
             p["photo"] = {"path": "photos/" + ph["file"], "author": ph["author"], "license": ph["license"],
                           "sourceUrl": ph["sourceUrl"]}
+        if ";" in p["name"]["en"]:  # OSM lists alternative names in one field
+            p["name"]["en"] = p["name"]["en"].split(";")[-1].strip()
         p.setdefault("tips", [])
         p.setdefault("tags", [])
         p.setdefault("amenities", {})
@@ -305,7 +308,8 @@ class VenueMatcher:
                 if nz.haversine_m(lat, lon, p["geo"]["lat"], p["geo"]["lon"]) < 150 and \
                         (not name or nz.name_similar(name, p["name"]["en"])):
                     return self.from_place(p, name)
-            c = osm_filter.assign_city(lat, lon, self.cities)
+            # The city the source names beats the nearest city centre ("Bass Pro Shops Round Rock" sits closer to Georgetown).
+            c = self.city_for_name(raw.get("city", "")) or osm_filter.assign_city(lat, lon, self.cities)
             return Venue(name=name or c["en"], geo=GeoPoint(lat, lon), cityId=c["id"], areaId=c["areaId"],
                          address=self._address(raw, c))
         default_place = self.place_by_id.get(default.get("placeId", ""))
@@ -391,6 +395,13 @@ def to_event(raw: RawEvent, cfg: Dict[str, Any], matcher: VenueMatcher, glossary
             ages = {"minMonths": parsed[0], "maxMonths": parsed[1]}
         elif nz.mentions_all_ages(age_text + " " + text):
             ages = dict(nz.ALL_AGES)
+    months = None if explicit else nz.stated_months(text)
+    if months:
+        ages = {"minMonths": months[0], "maxMonths": months[1]}
+    elif not explicit and (not ages or ages == nz.ALL_AGES):
+        rec = nz.recommended_ages(text)
+        if rec:
+            ages = {"minMonths": rec[0], "maxMonths": rec[1]}
     price = raw.get("price")
     if price is None:
         default_free = cfg.get("free")
@@ -546,6 +557,40 @@ def merge_picks(events: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], int
                     e["agesEstimated"] = True
         drop.add(p["id"])
     return [e for e in events if e["id"] not in drop], len(drop)
+
+
+def annotate_events(events: List[Dict[str, Any]], address_geo: Dict[str, List[float]]) -> None:
+    """Facts parents plan around, read from the listing's own words: days a run is closed, whether it only plays on some
+    dates, whether anyone says how to get in. Also fills in coordinates for known street addresses."""
+    for e in events:
+        text = (e.get("summary") or {}).get("en", "")
+        policy, stated = nz.registration_policy(e.get("registration", "none"), text)
+        e["registration"] = policy
+        e.pop("registrationUnstated", None)
+        if not stated:
+            e["registrationUnstated"] = True
+        for k in ("closedDates", "selectDates", "dailyHours", "dayParts"):
+            e.pop(k, None)
+        first, last = e["start"][:10], (e.get("end") or e["start"])[:10]
+        if e["allDay"] and last > first:
+            closed = nz.closed_dates(text, dt.date.fromisoformat(first), dt.date.fromisoformat(last))
+            if closed:
+                e["closedDates"] = closed
+            hours, parts = nz.daily_hours(text)
+            if hours:
+                e["dailyHours"] = hours
+            if parts:
+                e["dayParts"] = parts
+            if nz.on_select_dates(text) or "performance" in e.get("categories", []):
+                e["selectDates"] = True
+        if e["sourceId"] == "long-center" and (e.get("end") or "")[11:16] == "23:59":
+            del e["end"]  # the calendar's placeholder, not when the show ends
+        v = e["venue"]
+        a = v.get("address") or {}
+        if not v.get("geo") and not v.get("placeId") and a.get("line1"):
+            g = address_geo.get((a["line1"] + ", " + a["city"]).lower())
+            if g:
+                v["geo"] = {"lat": g[0], "lon": g[1]}
 
 
 def apply_translations(events: List[Dict[str, Any]], prev: Optional[Dict[str, Any]], env: Dict[str, str],
@@ -762,6 +807,7 @@ def build_region(region_id: str, out_dir: str, previous_url: Optional[str] = Non
 
     events, removed = dedupe_events(all_events)
     events, merged = merge_picks(events)
+    annotate_events(events, data["address_geo"])
     removed += merged
     picks_cfg = next((c for c in data["sources"] if c.get("id") == "picks" and c.get("enabled", True)), None)
     if picks_cfg:
